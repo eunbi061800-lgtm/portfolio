@@ -1,0 +1,420 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>컨택트 · ATELIER DOYEON — 프로젝트 상담</title>
+<meta name="description" content="아틀리에 도연 프로젝트 상담. 관심 분야와 평형, 예산을 입력하면 브리프가 실시간으로 만들어집니다. 서울 성동구 스튜디오 방문 상담 예약.">
+<meta name="theme-color" content="#0B0D0C">
+<meta property="og:title" content="컨택트 · ATELIER DOYEON">
+<meta property="og:description" content="당신의 공간을, 한 편의 장면으로. 프로젝트 상담을 시작하세요.">
+<meta property="og:image" content="assets/poster-office.jpg">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%230B0D0C'/%3E%3Cpath d='M8 24V8h5l3 11 3-11h5v16' fill='none' stroke='%23C8A97E' stroke-width='1.3'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300;1,400&family=Noto+Serif+KR:wght@200;300;400&display=swap">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.css">
+<link rel="stylesheet" href="assets/css/site.css">
+</head>
+<body>
+<a class="skip" href="#main">본문으로 건너뛰기</a>
+<div class="progress" aria-hidden="true"><i></i></div>
+
+<header class="nav" id="nav">
+  <div class="wrap nav-inner">
+    <a class="brand" href="index.html" aria-label="아틀리에 도연 홈">
+      <span class="brand-mark">Atelier Doyeon</span>
+      <span class="brand-sub">Seoul</span>
+    </a>
+    <nav class="nav-links" aria-label="주요 메뉴">
+      <a href="index.html">Home</a>
+      <a href="about.html">Studio</a>
+      <a href="projects.html">Archive</a>
+      <a href="process.html">Process</a>
+      <a href="contact.html" class="active" aria-current="page">Contact</a>
+    </nav>
+    <div class="nav-right">
+      <a class="nav-cta" href="#consult">프로젝트 문의</a>
+      <button class="burger" aria-label="메뉴 열기" aria-expanded="false" aria-controls="menu"><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+
+<nav class="menu" id="menu" aria-label="모바일 메뉴">
+  <ol>
+    <li><a href="index.html"><span>01</span>Home</a></li>
+    <li><a href="about.html"><span>02</span>Studio</a></li>
+    <li><a href="projects.html"><span>03</span>Archive</a></li>
+    <li><a href="process.html"><span>04</span>Process</a></li>
+    <li><a href="contact.html"><span>05</span>Contact</a></li>
+  </ol>
+  <div class="menu-foot">
+    <p class="small">서울 성동구 연무장길 · Atelier Doyeon</p>
+    <a class="link-line" href="https://open.kakao.com/o/sUJMxbYi" target="_blank" rel="noopener">카톡 상담</a>
+  </div>
+</nav>
+
+<main id="main">
+
+  <!-- 01 · CONTACT HERO -->
+  <section class="page-hero" aria-labelledby="page-title">
+    <div class="bg"><img src="assets/entry.jpg" alt="" width="1600" height="1200"></div>
+    <div class="wrap">
+      <div class="crumb"><a href="index.html">Home</a><span>/</span><b>Contact</b></div>
+      <h1 class="h1" id="page-title">Contact<br><span class="kr-serif" style="font-size:.52em;color:rgba(244,241,234,.8)">당신의 공간을, 한 편의 장면으로</span></h1>
+      <p class="lede" style="margin-top:26px">상담은 대표 디자이너가 직접 진행합니다. 평면도 한 장과 원하는 분위기만 있으면 충분합니다.</p>
+      <div class="hero-meta">
+        <div>Response<b>24시간 이내</b></div>
+        <div>Consultation<b>90분 · 무료</b></div>
+        <div>Studio<b>성수동</b></div>
+        <div>Hours<b>월–금 10–19시</b></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 02 · INTERACTIVE FORM + LIVE BRIEF -->
+  <section class="section" id="consult" aria-labelledby="form-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <div data-reveal>
+          <p class="eyebrow">02 — Project Brief</p>
+          <h2 class="h2" id="form-title" style="margin-top:26px">세 가지만<br>알려주세요</h2>
+        </div>
+        <p class="lede" data-reveal="right">어떤 공간인지, 얼마쯤 생각하시는지, 언제 시작하고 싶은지. 나머지는 상담에서 함께 채웁니다.</p>
+      </div>
+
+      <div class="contact-grid" data-reveal="fade">
+        <form class="form" id="brief-form" novalidate>
+          <div class="f-field">
+            <label id="chips-label">관심 분야 <span style="color:var(--bronze)">*</span></label>
+            <div class="chips" role="group" aria-labelledby="chips-label">
+              <button type="button" class="chip-btn active" data-chip="주거 리모델링" aria-pressed="true">주거 리모델링</button>
+              <button type="button" class="chip-btn" data-chip="주거 신축·전체 인테리어" aria-pressed="false">주거 신축</button>
+              <button type="button" class="chip-btn" data-chip="상업·라운지" aria-pressed="false">상업·라운지</button>
+              <button type="button" class="chip-btn" data-chip="오피스" aria-pressed="false">오피스</button>
+              <button type="button" class="chip-btn" data-chip="스타일링·부분 시공" aria-pressed="false">스타일링</button>
+            </div>
+          </div>
+
+          <div class="f-row">
+            <div class="f-field">
+              <label for="f-name">이름 <span style="color:var(--bronze)">*</span></label>
+              <input id="f-name" name="name" type="text" placeholder="홍길동" autocomplete="name" required>
+            </div>
+            <div class="f-field">
+              <label for="f-phone">연락처 <span style="color:var(--bronze)">*</span></label>
+              <input id="f-phone" name="phone" type="tel" placeholder="010-0000-0000" autocomplete="tel" inputmode="tel" required>
+            </div>
+          </div>
+
+          <div class="f-row">
+            <div class="f-field">
+              <label for="f-area">평형</label>
+              <input id="f-area" name="area" type="text" placeholder="예: 32평" inputmode="numeric">
+            </div>
+            <div class="f-field">
+              <label for="f-budget">예산 범위</label>
+              <select id="f-budget" name="budget">
+                <option value="">선택해 주세요</option>
+                <option>5천만 원 이하</option>
+                <option>5천만 – 1억 원</option>
+                <option>1억 – 2억 원</option>
+                <option>2억 – 4억 원</option>
+                <option>4억 원 이상</option>
+                <option>아직 미정</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="f-row">
+            <div class="f-field">
+              <label for="f-when">시작 희망 시기</label>
+              <select id="f-when" name="when">
+                <option value="">선택해 주세요</option>
+                <option>1개월 이내</option>
+                <option>3개월 이내</option>
+                <option>6개월 이내</option>
+                <option>1년 이내</option>
+                <option>일정 미정</option>
+              </select>
+            </div>
+            <div class="f-field">
+              <label for="f-place">공간 위치</label>
+              <input id="f-place" name="place" type="text" placeholder="예: 성수동 아파트">
+            </div>
+          </div>
+
+          <div class="f-field">
+            <label for="f-msg">지금 공간에서 가장 불편한 것</label>
+            <textarea id="f-msg" name="msg" placeholder="예: 거실이 어둡고 수납이 부족합니다. 주방과 거실을 하나로 쓰고 싶어요."></textarea>
+          </div>
+
+          <div class="form-foot">
+            <p class="form-note">입력하신 내용은 상담 목적으로만 사용됩니다. 이 샘플 페이지는 서버로 전송되지 않으며, 브리프를 복사해 카카오톡으로 보내는 방식입니다.</p>
+            <button class="btn solid" type="submit">브리프 완성하기
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </button>
+          </div>
+        </form>
+
+        <aside class="brief" id="brief" aria-live="polite">
+          <p class="eyebrow">Live Brief</p>
+          <h3>상담 브리프</h3>
+          <p class="sub">입력하는 대로 이 카드가 채워집니다.</p>
+          <dl>
+            <div class="brow"><dt>관심 분야</dt><dd class="empty" id="b-chip">선택 전</dd></div>
+            <div class="brow"><dt>이름</dt><dd class="empty" id="b-name">—</dd></div>
+            <div class="brow"><dt>연락처</dt><dd class="empty" id="b-phone">—</dd></div>
+            <div class="brow"><dt>평형</dt><dd class="empty" id="b-area">—</dd></div>
+            <div class="brow"><dt>예산</dt><dd class="empty" id="b-budget">—</dd></div>
+            <div class="brow"><dt>시작 시기</dt><dd class="empty" id="b-when">—</dd></div>
+            <div class="brow"><dt>위치</dt><dd class="empty" id="b-place">—</dd></div>
+          </dl>
+          <p class="progress-note" id="b-progress">0 / 4 필수 항목 입력됨</p>
+          <div class="ready">
+            <div class="status"><b style="display:block;margin-bottom:6px">브리프가 준비되었습니다.</b>아래 문구를 복사해 도어릿 카카오톡으로 보내주세요. 확인 후 24시간 안에 회신드립니다.</div>
+            <button class="copy-btn" type="button" id="copy-btn">브리프 복사하기
+              <svg viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="1.3" aria-hidden="true"><rect x="9" y="9" width="11" height="11"/><path d="M5 15V5h10"/></svg>
+            </button>
+            <a class="btn dark" href="https://open.kakao.com/o/sUJMxbYi" target="_blank" rel="noopener" style="margin-top:14px;width:100%;justify-content:center">카카오톡으로 상담하기</a>
+          </div>
+          <div class="progress-note" style="border-top:1px solid var(--line-dark);padding-top:14px">
+            <a href="https://open.kakao.com/o/sUJMxbYi" target="_blank" rel="noopener" class="link-line" style="border-color:rgba(11,13,12,.2);font-size:10px;color:rgba(16,18,16,.6)">바로 카톡 상담 →</a>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- 03 · STUDIO INFO -->
+  <section class="section onyx-2" aria-labelledby="info-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <div data-reveal>
+          <p class="eyebrow">03 — Visit</p>
+          <h2 class="h2" id="info-title" style="margin-top:26px">성수동,<br>작업실에서 만나요</h2>
+        </div>
+        <p class="lede" data-reveal="right">상담은 예약제로 진행됩니다. 오시기 전에 평면도와 사진을 미리 보내주시면, 첫 대화의 밀도가 달라집니다.</p>
+      </div>
+
+      <div class="info-cards" data-stagger="120">
+        <article class="info-card">
+          <svg class="ic" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1" aria-hidden="true"><path d="M16 29s10-9.5 10-17a10 10 0 10-20 0c0 7.5 10 17 10 17z"/><circle cx="16" cy="12" r="3.4"/></svg>
+          <h4>Location</h4>
+          <p class="big">서울 성동구 연무장길 00<br>2층, 아틀리에 도연</p>
+          <p>2호선 성수역 3번 출구 도보 7분<br>건물 1층 카페를 지나 오른쪽 계단</p>
+        </article>
+        <article class="info-card">
+          <svg class="ic" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1" aria-hidden="true"><circle cx="16" cy="16" r="12"/><path d="M16 9v7l5 3"/></svg>
+          <h4>Hours</h4>
+          <p class="big">월–금 10:00 – 19:00<br>토요일 예약제</p>
+          <p>일요일·공휴일 휴무<br>현장 실측 상담은 평일 오후 권장</p>
+        </article>
+        <article class="info-card">
+          <svg class="ic" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1" aria-hidden="true"><rect x="5" y="10" width="22" height="15" rx="2"/><path d="M5 15h22M10 10V6h12v4"/></svg>
+          <h4>Parking &amp; Contact</h4>
+          <p class="big">주차 2대 · 사전 예약<br>02-0000-0000</p>
+          <p>건물 뒤편 지정 주차장<br>hello@atelierdoyeon.kr</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 04 · CHECKLIST -->
+  <section class="section ivory" aria-labelledby="check-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <div data-reveal>
+          <p class="eyebrow">04 — Before You Come</p>
+          <h2 class="h2" id="check-title" style="margin-top:26px">상담 전,<br>세 가지만</h2>
+        </div>
+        <p class="lede" data-reveal="right">준비가 완벽할 필요는 없습니다. 아래 세 가지가 있으면 첫 상담에서 절반은 결정됩니다. 눌러서 체크해 보세요.</p>
+      </div>
+
+      <div class="checklist" data-stagger="100">
+        <button class="check" type="button" aria-pressed="false">
+          <span class="box" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12l5 5L19 7"/></svg></span>
+          <span class="tx"><b>실측 도면 또는 평면도</b><span>관리사무소나 부동산에서 받은 평면도 사진이면 충분합니다. 없으면 현장에서 직접 실측합니다.</span></span>
+        </button>
+        <button class="check" type="button" aria-pressed="false">
+          <span class="box" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12l5 5L19 7"/></svg></span>
+          <span class="tx"><b>원하는 분위기 사진 3–5장</b><span>핀터레스트·인스타그램 캡처도 좋습니다. “이건 별로” 사진이 오히려 더 정확한 정보가 됩니다.</span></span>
+        </button>
+        <button class="check" type="button" aria-pressed="false">
+          <span class="box" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12l5 5L19 7"/></svg></span>
+          <span class="tx"><b>지금 가장 불편한 것 한 가지</b><span>“수납이 부족해요”, “아침에 거실이 어두워요”처럼 생활의 언어로 말해주세요. 그 문장이 설계의 출발점입니다.</span></span>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- 05 · SITEMAP -->
+  <section class="section tight" aria-labelledby="map-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <div data-reveal>
+          <p class="eyebrow">05 — Sitemap</p>
+          <h2 class="h2" id="map-title" style="margin-top:26px">다섯 페이지,<br>하나의 스튜디오</h2>
+        </div>
+        <p class="lede" data-reveal="right">아틀리에 도연의 모든 이야기. 원하는 페이지로 바로 이동하세요.</p>
+      </div>
+
+      <nav class="sitemap" aria-label="사이트맵">
+        <a href="index.html"><span class="no">01</span><span class="nm">Home</span><span class="kr">철학과 시그니처</span></a>
+        <a href="about.html"><span class="no">02</span><span class="nm">Studio</span><span class="kr">팀과 원칙</span></a>
+        <a href="projects.html"><span class="no">03</span><span class="nm">Archive</span><span class="kr">열 개의 공간</span></a>
+        <a href="process.html"><span class="no">04</span><span class="nm">Process</span><span class="kr">견적과 일정</span></a>
+        <a href="contact.html"><span class="no">05</span><span class="nm">Contact</span><span class="kr">상담 예약</span></a>
+      </nav>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer-top">
+      <div class="brand-col">
+        <span class="brand-mark">Atelier Doyeon</span>
+        <p class="footer-desc">빛과 재료, 그리고 오래 머무는 감각. 서울 성동구에서 주거·상업·오피스 공간을 설계하는 건축·인테리어 스튜디오입니다.</p>
+      </div>
+      <div>
+        <h4>Pages</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">Studio</a></li>
+          <li><a href="projects.html">Archive</a></li>
+          <li><a href="process.html">Process</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Studio</h4>
+        <ul>
+          <li>서울 성동구 연무장길 00</li>
+          <li>02-0000-0000</li>
+          <li>hello@atelierdoyeon.kr</li>
+          <li>월–금 10:00–19:00</li>
+        </ul>
+      </div>
+      <div>
+        <h4>Follow</h4>
+        <ul>
+          <li><a href="https://open.kakao.com/o/sUJMxbYi" target="_blank" rel="noopener">카카오톡 상담</a></li>
+          <li><a href="projects.html">Instagram</a></li>
+          <li><a href="about.html">Behance</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p class="biz">도어릿컴퍼니 · 대표 조은비 · 사업자등록번호 803-03-02733</p>
+      <p>© <span data-year>2026</span> ATELIER DOYEON — 브랜드·주소·연락처는 예시이며, 이 페이지는 <b style="font-weight:500;color:rgba(244,241,234,.6)">도어릿 DELUXE 5페이지·25섹션 제작 샘플</b>입니다.</p>
+    </div>
+  </div>
+</footer>
+
+<div class="dl-bar" role="complementary" aria-label="도어릿 제작 샘플 안내">
+  <span class="dot" aria-hidden="true"></span>
+  <span><b>Doorlit</b> <span class="sep">·</span> <span class="mid">DELUXE 5페이지·25섹션</span> <span class="long">제작 샘플</span></span>
+  <a class="cta" href="https://open.kakao.com/o/sUJMxbYi" target="_blank" rel="noopener">카톡 상담</a>
+</div>
+
+<script>
+document.addEventListener('DOMContentLoaded', function () {
+  var form = document.getElementById('brief-form');
+  var brief = document.getElementById('brief');
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip-btn'));
+  var selected = '주거 리모델링';
+  var fields = {
+    name: document.getElementById('f-name'),
+    phone: document.getElementById('f-phone'),
+    area: document.getElementById('f-area'),
+    budget: document.getElementById('f-budget'),
+    when: document.getElementById('f-when'),
+    place: document.getElementById('f-place'),
+    msg: document.getElementById('f-msg')
+  };
+  var map = { 'b-name': 'name', 'b-phone': 'phone', 'b-area': 'area', 'b-budget': 'budget', 'b-when': 'when', 'b-place': 'place' };
+
+  function briefText() {
+    var L = ['[아틀리에 도연 프로젝트 상담 브리프]', '· 관심 분야: ' + selected];
+    if (fields.name.value.trim()) L.push('· 이름: ' + fields.name.value.trim());
+    if (fields.phone.value.trim()) L.push('· 연락처: ' + fields.phone.value.trim());
+    if (fields.area.value.trim()) L.push('· 평형: ' + fields.area.value.trim());
+    if (fields.budget.value) L.push('· 예산: ' + fields.budget.value);
+    if (fields.when.value) L.push('· 시작 희망: ' + fields.when.value);
+    if (fields.place.value.trim()) L.push('· 위치: ' + fields.place.value.trim());
+    if (fields.msg.value.trim()) L.push('· 불편한 점: ' + fields.msg.value.trim());
+    L.push('', '도어릿 DELUXE 샘플 사이트에서 작성되었습니다.');
+    return L.join('\n');
+  }
+
+  function update(ready) {
+    var filled = 0;
+    Object.keys(map).forEach(function (id) {
+      var f = fields[map[id]];
+      var dd = document.getElementById(id);
+      var v = f.value.trim();
+      dd.textContent = v || '—';
+      dd.classList.toggle('empty', !v);
+      if (v) filled++;
+    });
+    document.getElementById('b-chip').textContent = selected;
+    document.getElementById('b-chip').classList.remove('empty');
+    var req = 0;
+    if (fields.name.value.trim()) req++;
+    if (fields.phone.value.trim()) req++;
+    if (fields.area.value.trim()) req++;
+    if (fields.budget.value) req++;
+    document.getElementById('b-progress').textContent = req + ' / 4 필수 항목 입력됨';
+    if (ready) brief.classList.add('ready');
+  }
+
+  chips.forEach(function (c) {
+    c.addEventListener('click', function () {
+      chips.forEach(function (x) { x.classList.toggle('active', x === c); x.setAttribute('aria-pressed', x === c ? 'true' : 'false'); });
+      selected = c.getAttribute('data-chip');
+      update(false);
+    });
+  });
+  Object.keys(fields).forEach(function (k) {
+    fields[k].addEventListener('input', function () { update(false); });
+    fields[k].addEventListener('change', function () { update(false); });
+  });
+
+  form.addEventListener('submit', function (e) {
+    e.preventDefault();
+    if (!fields.name.value.trim()) { fields.name.focus(); window.toast('이름을 입력해 주세요.'); return; }
+    if (!fields.phone.value.trim()) { fields.phone.focus(); window.toast('연락처를 입력해 주세요.'); return; }
+    update(true);
+    brief.scrollIntoView({ behavior: 'smooth', block: 'center' });
+    window.toast('브리프가 준비되었습니다. 복사해서 카톡으로 보내주세요.');
+  });
+
+  document.getElementById('copy-btn').addEventListener('click', function () {
+    var text = briefText();
+    function done() { window.toast('브리프를 복사했습니다.'); }
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(text).then(done).catch(function () { fallback(text); });
+    } else { fallback(text); }
+    function fallback(t) {
+      var ta = document.createElement('textarea');
+      ta.value = t; document.body.appendChild(ta); ta.select();
+      try { document.execCommand('copy'); done(); } catch (err) { window.toast('복사가 어렵다면 브리프를 직접 선택해 주세요.'); }
+      document.body.removeChild(ta);
+    }
+  });
+
+  document.querySelectorAll('.check').forEach(function (c) {
+    c.addEventListener('click', function () {
+      var on = c.getAttribute('aria-pressed') !== 'true';
+      c.setAttribute('aria-pressed', on ? 'true' : 'false');
+      c.classList.toggle('done', on);
+    });
+  });
+
+  update(false);
+});
+</script>
+<script src="assets/js/site.js" defer></script>
+</body>
+</html>
