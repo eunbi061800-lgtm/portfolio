@@ -665,9 +665,9 @@ input[type=range]::-webkit-slider-thumb:hover{transform:scale(1.1)}
 input[type=range]::-moz-range-thumb{width:24px;height:24px;border-radius:50%;background:var(--onyx);border:0;box-shadow:0 0 0 5px rgba(200,169,126,.28);cursor:grab}
 
 .ivory .sw{border-color:var(--line-dark)}
-.ivory .sw .nm{color:rgba(16,18,16,.66)}
+.ivory .sw .nm{color:rgba(16,18,16,.8)}
 .ivory .sw .nm small{color:rgba(16,18,16,.36)}
-.ivory .sw .desc{color:rgba(16,18,16,.46)}
+.ivory .sw .desc{color:rgba(16,18,16,.52)}
 .ivory .sw .chip{border-color:rgba(11,13,12,.16)}
 .ivory .sw .chip::after{border-color:rgba(255,255,255,.25)}
 .ivory .sw:hover .nm,.ivory .sw.active .nm{color:var(--ink)}

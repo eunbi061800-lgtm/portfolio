@@ -223,7 +223,7 @@
         <aside class="calc-result" aria-live="polite">
           <div class="grain-line" aria-hidden="true"></div>
           <p class="eyebrow">Estimated Budget</p>
-          <p class="amount" id="out-cost">1억 6,400만원<small>~</small></p>
+          <p class="amount" id="out-cost">1억 6,400만원</p>
           <p class="range" id="out-range">예상 범위 1억 5,100만 – 1억 7,700만원 · VAT 별도</p>
           <div class="sep"></div>
           <div class="rows">
@@ -412,7 +412,7 @@ document.addEventListener('DOMContentLoaded', function () {
     var total = t.unit * area * grade * t.factor;
     var weeks = Math.round((6 + area * 0.28) * (grade > 1.5 ? 1.3 : grade > 1 ? 1.15 : 1));
     var unit = total / area;
-    outCost.innerHTML = krw(total) + '<small>~</small>';
+    outCost.textContent = krw(total);
     outRange.textContent = '예상 범위 ' + krw(total * 0.92) + ' – ' + krw(total * 1.08) + ' · VAT 별도';
     outType.textContent = t.label;
     outArea.textContent = area + '평 · ' + Math.round(area * 3.3058) + '㎡';
