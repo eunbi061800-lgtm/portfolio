@@ -550,6 +550,12 @@ a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible,
 .work.is-hidden{display:none}
 .work.fade-in{animation:fadeUp .7s var(--ease) both}
 @keyframes fadeUp{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+@media(max-width:640px){
+  .showreel .controls{position:static;padding:16px 2px 2px;background:transparent}
+  .showreel .overlay{background:linear-gradient(180deg,rgba(11,13,12,.3),transparent 30%,transparent 72%,rgba(11,13,12,.45))}
+  .showreel .topline span:last-child{display:none}
+  .showreel .controls .cap b{font-size:20px}
+}
 @media(max-width:900px){
   .work-grid{grid-template-columns:1fr 1fr}
   .work,.work.w3,.work.w4{grid-column:span 1}
