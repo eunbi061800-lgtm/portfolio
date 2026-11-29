@@ -553,6 +553,7 @@ a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible,
 @media(max-width:640px){
   .showreel .controls{position:static;padding:16px 2px 2px;background:transparent}
   .showreel .overlay{background:linear-gradient(180deg,rgba(11,13,12,.3),transparent 30%,transparent 72%,rgba(11,13,12,.45))}
+  .showreel video{aspect-ratio:4/3}
   .showreel .topline span:last-child{display:none}
   .showreel .controls .cap b{font-size:20px}
 }
