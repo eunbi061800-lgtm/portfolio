@@ -9,6 +9,7 @@
   /* ---------- navigation ---------- */
   var nav = $('.nav');
   var progress = $('.progress i');
+  var atFooter = false;
   function onScroll() {
     var y = window.scrollY || document.documentElement.scrollTop;
     if (nav) nav.classList.toggle('scrolled', y > 24);
@@ -17,10 +18,21 @@
       progress.style.width = (h > 0 ? Math.min(100, (y / h) * 100) : 0) + '%';
     }
     var bar = $('.dl-bar');
-    if (bar) bar.classList.toggle('show', y > 320);
+    if (bar) bar.classList.toggle('show', y > 320 && !atFooter);
   }
   window.addEventListener('scroll', onScroll, { passive: true });
   onScroll();
+
+  /* hide the Doorlit bar while the footer is in view */
+  var footerEl = $('.footer');
+  if (footerEl && 'IntersectionObserver' in window) {
+    new IntersectionObserver(function (entries) {
+      entries.forEach(function (en) {
+        atFooter = en.isIntersecting;
+        onScroll();
+      });
+    }, { threshold: 0.02 }).observe(footerEl);
+  }
 
   /* mobile menu */
   var burger = $('.burger');
