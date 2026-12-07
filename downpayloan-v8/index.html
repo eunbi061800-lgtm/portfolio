@@ -162,8 +162,10 @@ section[id],main[id]{scroll-margin-top:calc(var(--hdr) + 14px)}
 .sec__d{margin-top:16px;font-size:15.5px;line-height:1.78;color:var(--sub)}
 .sec__head + .sec__body{margin-top:clamp(40px,5vw,60px)}
 .reveal{opacity:1}
-.js .reveal{opacity:0;transform:translateY(16px)}
-.js .reveal.is-in{opacity:1;transform:none;transition:opacity .7s ease,transform .7s cubic-bezier(.22,.7,.25,1)}
+@media (prefers-reduced-motion:no-preference){
+  .js .reveal.is-in{animation:riseIn .6s cubic-bezier(.22,.7,.25,1) both}
+}
+@keyframes riseIn{from{opacity:.35;transform:translateY(10px)}to{opacity:1;transform:none}}
 @media (prefers-reduced-motion:reduce){.js .reveal{opacity:1;transform:none}}
 
 /* ── 히어로 ───────────────────────────────────────────────── */
