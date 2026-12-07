@@ -575,7 +575,9 @@ body.is-locked .fab{opacity:0;visibility:hidden}
   background:#fff;border:1px solid var(--line);border-radius:12px;padding:8px 23px 8px 10px;
   box-shadow:0 18px 40px -22px rgba(15,37,68,.5);font-size:11.5px;font-weight:700;color:var(--navy);
   letter-spacing:-.025em;line-height:1.3;animation:bubbleIn .5s .8s both;
+  transition:opacity .25s ease,visibility .25s ease;
 }
+.fab__bubble.is-hidden{opacity:0;visibility:hidden}
 @keyframes bubbleIn{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
 @media (prefers-reduced-motion:reduce){.fab__bubble{animation:none}}
 .fab__bubble::after{content:"";position:absolute;right:22px;bottom:-5px;width:9px;height:9px;background:#fff;border-right:1px solid var(--line);border-bottom:1px solid var(--line);transform:rotate(45deg)}
@@ -2188,12 +2190,20 @@ body.is-locked .fab{opacity:0;visibility:hidden}
     if (chatState !== "ready") chatState = "fail";
   }, 6000);
 
-  /* ── 플로팅 말풍선 닫기 ─────────────────────────────────── */
+  /* ── 플로팅 말풍선: 첫 화면에서만 보이고 스크롤하면 물러남 ── */
   var bubble = document.getElementById("fabBubble");
   var bubbleX = document.getElementById("fabBubbleX");
+  var bubbleClosed = false;
   if (bubbleX && bubble) {
-    bubbleX.addEventListener("click", function () { bubble.style.display = "none"; });
+    bubbleX.addEventListener("click", function () {
+      bubbleClosed = true;
+      bubble.classList.add("is-hidden");
+    });
   }
+  window.addEventListener("scroll", function () {
+    if (!bubble || bubbleClosed) return;
+    bubble.classList.toggle("is-hidden", (window.pageYOffset || 0) > 620);
+  }, { passive: true });
 })();
 </script>
 </body>
