@@ -1705,14 +1705,15 @@ body.is-locked{overflow:hidden}
 
   document.addEventListener("keydown", function (e) {
     if (e.key === "Escape") {
+      var openModal0 = document.querySelector(".modal.is-open");
+      if (openModal0) { e.preventDefault(); closeModal(openModal0); return; }
       if (sheet.classList.contains("is-open")) { e.preventDefault(); closeSheet(); return; }
-      var openModal = document.querySelector(".modal.is-open");
-      if (openModal) { e.preventDefault(); closeModal(openModal); return; }
       setMenu(false);
+      return;
     }
+    var topModal = document.querySelector(".modal.is-open");
+    if (topModal) { trapFocus(topModal.querySelector(".modal__pn"), e); return; }
     if (sheet.classList.contains("is-open")) trapFocus(sheetPanel, e);
-    var m = document.querySelector(".modal.is-open");
-    if (m) trapFocus(m.querySelector(".modal__pn"), e);
   });
 
   /* ── 모달 (이용약관 · 개인정보처리방침) ──────────────── */
