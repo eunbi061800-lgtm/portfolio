@@ -198,7 +198,8 @@ section[id],main[id]{scroll-margin-top:calc(var(--hdr) + 16px)}
 .badge svg{width:13px;height:13px;color:var(--blue);flex:0 0 auto}
 .hero__cta{display:grid;grid-template-columns:1fr 1fr;gap:9px;margin-top:26px}
 @media (max-width:359px){.hero__cta{grid-template-columns:1fr}}
-.hero__cta .btn{padding:16px 12px;font-size:15px}
+.hero__cta .btn{padding:16px 12px;font-size:15px;white-space:nowrap}
+@media (max-width:430px){.hero__cta .btn{font-size:13.5px;padding:15px 8px;gap:6px}.hero__cta .btn svg{width:14px;height:14px}}
 .hero__cta .btn--ghost{font-variant-numeric:tabular-nums}
 .hero__note{display:flex;align-items:flex-start;gap:6px;margin-top:14px;font-size:12px;line-height:1.55;color:var(--sub-2)}
 .hero__note svg{width:13px;height:13px;flex:0 0 auto;margin-top:2px}
