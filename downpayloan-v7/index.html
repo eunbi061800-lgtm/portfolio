@@ -316,17 +316,13 @@ section[id],main[id],div[id="top"]{scroll-margin-top:calc(var(--hdr-h) + 10px)}
   border:1px solid #E1E9F8;
 }
 .pdetail[hidden]{display:none}
-.pdetail__top{display:flex;align-items:flex-start;gap:10px}
-.pdetail__no{
-  font-size:30px;font-weight:800;letter-spacing:-.06em;line-height:1;
-  color:#D3E0F8;
-}
+.pdetail__top{display:flex;align-items:flex-start;justify-content:space-between;gap:10px}
 .pdetail__kick{display:block;font-size:10px;font-weight:800;letter-spacing:.12em;color:var(--blue)}
 .pdetail__h{margin-top:3px;font-size:17.5px;font-weight:800;color:var(--navy);letter-spacing:-.04em}
 .pdetail__amt{
   margin-left:auto;text-align:right;font-size:10.5px;font-weight:700;color:var(--sub);line-height:1.4;flex:0 0 auto;
 }
-.pdetail__amt b{display:block;font-size:15px;font-weight:800;color:var(--blue);letter-spacing:-.04em}
+.pdetail__amt b{display:block;font-size:14px;font-weight:800;color:var(--blue);letter-spacing:-.04em}
 .pdetail__lead{
   display:flex;gap:6px;margin-top:12px;font-size:13px;font-weight:700;color:var(--navy);
   background:#fff;border:1px solid #DFE8F8;border-radius:10px;padding:9px 11px;
@@ -860,7 +856,6 @@ body.is-locked{overflow:hidden}
 
         <article class="pdetail" id="pdet-1" role="tabpanel" aria-labelledby="ptab-1" tabindex="0">
           <div class="pdetail__top">
-            <span class="pdetail__no" aria-hidden="true">01</span>
             <div>
               <span class="pdetail__kick">PERSONAL · 잔여한도</span>
               <h3 class="pdetail__h">신용카드 소지자 대출</h3>
@@ -884,7 +879,6 @@ body.is-locked{overflow:hidden}
 
         <article class="pdetail" id="pdet-2" role="tabpanel" aria-labelledby="ptab-2" tabindex="0" hidden>
           <div class="pdetail__top">
-            <span class="pdetail__no" aria-hidden="true">02</span>
             <div>
               <span class="pdetail__kick">PAY · 대납</span>
               <h3 class="pdetail__h">신용카드 대납 대출</h3>
@@ -908,7 +902,6 @@ body.is-locked{overflow:hidden}
 
         <article class="pdetail" id="pdet-3" role="tabpanel" aria-labelledby="ptab-3" tabindex="0" hidden>
           <div class="pdetail__top">
-            <span class="pdetail__no" aria-hidden="true">03</span>
             <div>
               <span class="pdetail__kick">CORP · 잔여한도</span>
               <h3 class="pdetail__h">법인카드 소지자 대출</h3>
@@ -932,7 +925,6 @@ body.is-locked{overflow:hidden}
 
         <article class="pdetail" id="pdet-4" role="tabpanel" aria-labelledby="ptab-4" tabindex="0" hidden>
           <div class="pdetail__top">
-            <span class="pdetail__no" aria-hidden="true">04</span>
             <div>
               <span class="pdetail__kick">CORP PAY · 대납</span>
               <h3 class="pdetail__h">법인카드 대납 대출</h3>
