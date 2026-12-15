@@ -49,7 +49,7 @@
     font-family:var(--sans);font-weight:400;font-size:16px;line-height:1.8;
     letter-spacing:-.01em;-webkit-font-smoothing:antialiased;
     word-break:keep-all;overflow-wrap:break-word;
-    padding-bottom:calc(var(--bar) + env(safe-area-inset-bottom));
+    padding-bottom:0;
     overflow-x:hidden;
   }
   img{max-width:100%;display:block}
@@ -562,7 +562,7 @@
   .form-foot{margin-top:14px;font-size:11px;line-height:1.75;color:#A6A197;text-align:center;letter-spacing:.02em}
 
   /* ---------- footer ---------- */
-  .foot{background:var(--obsidian);color:rgba(255,255,255,.52);padding:64px 0 72px;font-size:12px;line-height:1.95}
+  .foot{background:var(--obsidian);color:rgba(255,255,255,.52);padding:64px 0 calc(104px + env(safe-area-inset-bottom));font-size:12px;line-height:1.95}
   .foot-top{
     display:flex;justify-content:space-between;gap:60px;flex-wrap:wrap;align-items:flex-start;
     padding-bottom:38px;border-bottom:1px solid var(--line-dark);
@@ -587,11 +587,11 @@
     position:fixed;left:50%;bottom:calc(16px + env(safe-area-inset-bottom));transform:translateX(-50%);z-index:160;
     width:calc(100% - 48px);max-width:840px;padding:7px;
     border-radius:12px;
-    background:linear-gradient(180deg,rgba(24,26,29,.90) 0%,rgba(16,17,19,.94) 100%);
+    background:linear-gradient(180deg,rgba(33,35,39,.86) 0%,rgba(20,21,24,.93) 100%);
     -webkit-backdrop-filter:blur(20px) saturate(140%);
     backdrop-filter:blur(20px) saturate(140%);
-    border:1px solid rgba(196,167,117,.32);
-    box-shadow:0 28px 52px -26px rgba(16,17,19,.55),0 4px 12px rgba(16,17,19,.16),inset 0 1px 0 rgba(255,255,255,.06);
+    border:1px solid rgba(196,167,117,.34);
+    box-shadow:0 28px 52px -26px rgba(10,11,13,.6),0 4px 12px rgba(10,11,13,.2),inset 0 1px 0 rgba(255,255,255,.09);
   }
   .quickbar-in{display:flex;align-items:center;gap:0;height:58px}
   .qb{
@@ -807,7 +807,7 @@
     .agree{font-size:11px;margin-top:18px;gap:9px;line-height:1.7}
     .form-foot{font-size:10px;margin-top:11px}
 
-    .foot{padding:40px 0 40px}
+    .foot{padding:40px 0 calc(96px + env(safe-area-inset-bottom))}
     .foot-top{flex-direction:column;gap:26px;padding-bottom:24px}
     .foot-brand .b{font-size:17px}
     .foot-brand .l{font-size:7.6px;margin-top:8px}
