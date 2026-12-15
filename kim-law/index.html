@@ -760,7 +760,7 @@ body.menu-open .burger span:nth-child(3){transform:translateY(-7px) rotate(-45de
   .case__bar i{transition:none}
 }
 </style>
-<noscript><style>[data-reveal],.fx{opacity:1!important;transform:none!important}.case__bar i{width:var(--w,0)}</style></noscript>
+<noscript><style>[data-reveal],.fx{opacity:1!important;transform:none!important}</style></noscript>
 </head>
 <body>
 
@@ -1055,9 +1055,9 @@ body.menu-open .burger span:nth-child(3){transform:translateY(-7px) rotate(-45de
         </dl>
         <div class="case__rate">
           <span class="case__rate-l">감면율</span>
-          <strong class="case__rate-v"><span class="count" data-target="86" data-decimals="0">0</span><span>%</span></strong>
+          <strong class="case__rate-v"><span class="count" data-target="86" data-decimals="0">86</span><span>%</span></strong>
         </div>
-        <div class="case__bar"><i data-w="86"></i></div>
+        <div class="case__bar"><i data-w="86" style="width:86%"></i></div>
       </article>
 
       <article class="case" data-reveal style="--d:.1s" data-case>
@@ -1075,9 +1075,9 @@ body.menu-open .burger span:nth-child(3){transform:translateY(-7px) rotate(-45de
         </dl>
         <div class="case__rate">
           <span class="case__rate-l">감면율</span>
-          <strong class="case__rate-v"><span class="count" data-target="94.39" data-decimals="2">0</span><span>%</span></strong>
+          <strong class="case__rate-v"><span class="count" data-target="94.39" data-decimals="2">94.39</span><span>%</span></strong>
         </div>
-        <div class="case__bar"><i data-w="94.39"></i></div>
+        <div class="case__bar"><i data-w="94.39" style="width:94.39%"></i></div>
       </article>
 
       <article class="case" data-reveal style="--d:.2s" data-case>
@@ -1095,9 +1095,9 @@ body.menu-open .burger span:nth-child(3){transform:translateY(-7px) rotate(-45de
         </dl>
         <div class="case__rate">
           <span class="case__rate-l">면책율</span>
-          <strong class="case__rate-v"><span class="count" data-target="100" data-decimals="0">0</span><span>%</span></strong>
+          <strong class="case__rate-v"><span class="count" data-target="100" data-decimals="0">100</span><span>%</span></strong>
         </div>
-        <div class="case__bar case__bar--full"><i data-w="100"></i></div>
+        <div class="case__bar case__bar--full"><i data-w="100" style="width:100%"></i></div>
       </article>
     </div>
   </div>
@@ -1297,6 +1297,12 @@ body.menu-open .burger span:nth-child(3){transform:translateY(-7px) rotate(-45de
       if (num) num.textContent = parseFloat(num.getAttribute('data-target')).toFixed(parseInt(num.getAttribute('data-decimals'),10) || 0);
     });
   } else {
+    caseCards.forEach(function(c){
+      var bar = c.querySelector('.case__bar i');
+      if (bar) bar.style.width = '0%';
+      var num = c.querySelector('.count');
+      if (num) num.textContent = '0';
+    });
     var co = new IntersectionObserver(function(entries){
       entries.forEach(function(en){
         if (en.isIntersecting){ runCase(en.target); co.unobserve(en.target); }
