@@ -695,6 +695,10 @@ body.menu-open .mnav{opacity:1;visibility:visible;transform:none}
 /* =========================================================
    RESPONSIVE
    ========================================================= */
+/* PC 전용: 히어로 인물 누끼 크기만 축소(616→505px, 약 18%) — 우측 여백 확보. 하단 바 밀착(bottom:0)·우측 정렬·모바일 규칙은 그대로 */
+@media (min-width:901px){
+  .hero__fig{width:min(505px,50vw,calc((100svh - 150px) * .8211))}
+}
 @media (max-width:1180px) and (min-width:901px){
   .hero__copy{max-width:min(600px,calc(100vw - min(620px,50vw) - 106px))}
 }
