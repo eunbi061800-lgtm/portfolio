@@ -73,6 +73,7 @@
 }
 *,*::before,*::after{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+section[id]{scroll-margin-top:calc(var(--hdr) + 12px)}
 body{
   margin:0;background:var(--white);color:var(--ink);
   font-family:'Pretendard',-apple-system,BlinkMacSystemFont,'Apple SD Gothic Neo','Malgun Gothic',system-ui,sans-serif;
@@ -1159,11 +1160,11 @@ body.menu-open .mnav a{transform:none;opacity:1}
           <div class="form__grid">
             <div class="field">
               <label for="f-name">성함<span class="req">*</span></label>
-              <input type="text" id="f-name" name="성함" placeholder="성함을 입력해 주세요" required>
+              <input type="text" id="f-name" name="성함" placeholder="성함을 입력해 주세요" autocomplete="name" required>
             </div>
             <div class="field">
               <label for="f-tel">연락처<span class="req">*</span></label>
-              <input type="tel" id="f-tel" name="연락처" placeholder="연락처를 입력해 주세요" required>
+              <input type="tel" id="f-tel" name="연락처" placeholder="연락처를 입력해 주세요" inputmode="tel" autocomplete="tel" required>
             </div>
             <div class="field field--full">
               <label for="f-area">상담 분야<span class="req">*</span></label>
