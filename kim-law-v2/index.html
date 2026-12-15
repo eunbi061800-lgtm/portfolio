@@ -1516,6 +1516,8 @@ body.menu-open .mnav{opacity:1;visibility:visible;transform:none}
         rest = rest.replace(/\s+$/, '');
         ta.value = rest ? rest + '\n\n──────────\n' + b : b;
         ta.setAttribute('data-auto', b);
+        ta.style.height = 'auto';
+        ta.style.height = Math.min(ta.scrollHeight + 2, 320) + 'px';
         ta.classList.remove('is-flash');
         void ta.offsetWidth;
         window.setTimeout(function(){ ta.classList.add('is-flash'); }, 700);
