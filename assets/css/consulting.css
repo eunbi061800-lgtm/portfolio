@@ -580,6 +580,10 @@
 
 .c-quote .field select {
   background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 8'%3E%3Cpath d='M1 1.5 6 6.5l5-5' fill='none' stroke='%23f2f4f6' stroke-width='1.2' stroke-linecap='round'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 16px center;
+  background-size: 12px 8px;
+  padding-right: 40px;
 }
 
 .c-quote .field select option {
@@ -595,7 +599,7 @@
 .c-quote .field select:focus,
 .c-quote .field textarea:focus {
   border-color: rgba(242, 244, 246, 0.7);
-  background: rgba(242, 244, 246, 0.1);
+  background-color: rgba(242, 244, 246, 0.1);
 }
 
 .c-quote .check {
@@ -1042,6 +1046,7 @@
 
 .price-note .quote-points {
   margin-top: 16px;
+  color: rgba(17, 26, 38, 0.72);
 }
 
 /* 견적 + 위치 병합 섹션 */
