@@ -363,14 +363,8 @@ body.menu-open .mnav{opacity:1;visibility:visible;transform:none}
   font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--muted);
 }
 .pro__name b{font-family:var(--serif);font-size:19px;font-weight:600;letter-spacing:.04em;color:var(--navy);text-transform:none}
-.pro__body{padding-top:6px}
-.pro__quote{
-  font-family:var(--serif);font-size:clamp(19px,2.1vw,25px);line-height:1.72;letter-spacing:-.03em;
-  color:var(--navy);font-weight:500;margin-bottom:6px;
-}
-.pro__quote span{color:var(--gold)}
-.pro__rule{width:56px;height:1px;background:var(--gold);margin:26px 0 8px}
-.pro__cols{display:grid;grid-template-columns:1fr 1fr;gap:clamp(26px,3.4vw,52px);margin-top:26px}
+.pro__body{padding-top:0}
+.pro__cols{display:grid;grid-template-columns:1fr 1fr;gap:clamp(26px,3.4vw,52px);margin-top:0}
 .cv__h{
   display:flex;align-items:baseline;gap:10px;padding-bottom:14px;border-bottom:1px solid var(--ink);
 }
@@ -509,9 +503,8 @@ body.menu-open .mnav{opacity:1;visibility:visible;transform:none}
 .case__rate-v span:last-child{font-size:20px;font-weight:600;margin-left:2px}
 .case__bar{position:relative;height:2px;background:rgba(255,255,255,.14);margin-top:14px;overflow:hidden}
 .case__bar i{
-  display:block;height:100%;width:0;
+  display:block;height:100%;width:100%;
   background:linear-gradient(90deg,#9C7A3B 0%,var(--gold-light) 60%,#E7D2A8 100%);
-  transition:width 1.9s var(--ease);
 }
 
 /* =========================================================
@@ -682,9 +675,7 @@ body.menu-open .mnav{opacity:1;visibility:visible;transform:none}
   .pro__fig .ph{aspect-ratio:3/3.5}
   .pro__fig::before{left:14px;right:-10px;top:14px;bottom:-14px}
   .pro__name{margin-top:18px;justify-content:center;padding-left:0}
-  .pro__quote{font-size:19px;line-height:1.7}
-  .pro__rule{margin:18px auto 4px}
-  .pro__cols{grid-template-columns:1fr;gap:26px;margin-top:22px}
+  .pro__cols{grid-template-columns:1fr;gap:26px;margin-top:0}
 
   .str__grid{grid-template-columns:1fr;gap:22px}
   .str__fig{min-height:250px}
@@ -863,9 +854,6 @@ body.menu-open .mnav{opacity:1;visibility:visible;transform:none}
       </figure>
 
       <div class="pro__body">
-        <p class="pro__quote" data-reveal>빚은 숫자일 뿐,<br>당신의 일상은 <span>그대로 남아야 합니다.</span></p>
-        <div class="pro__rule" data-reveal></div>
-
         <div class="pro__cols">
           <div data-reveal>
             <div class="cv__h"><b>경력</b><small>CAREER 09</small></div>
@@ -875,7 +863,7 @@ body.menu-open .mnav{opacity:1;visibility:visible;transform:none}
               <li><span>03</span>경기도 시흥경찰서 민원상담 변호사</li>
               <li><span>04</span>경기도 용인도시공사 자문변호사</li>
               <li><span>05</span>주식회사 봄코리아 자문변호사</li>
-              <li><span>06</span>대한변호사 협회 채권, 추심 변호사회 변호사</li>
+              <li><span>06</span>대한변호사협회 채권, 추심 변호사회 변호사</li>
               <li><span>07</span>법무법인 율림 소속변호사</li>
               <li><span>08</span>법률사무소 중앙 대표변호사</li>
               <li class="is-key"><span>09</span>김인규 법률사무소 대표변호사</li>
@@ -885,7 +873,7 @@ body.menu-open .mnav{opacity:1;visibility:visible;transform:none}
           <div data-reveal style="--d:.1s">
             <div class="cv__h"><b>학력</b><small>EDUCATION 05</small></div>
             <ul class="cv__list" data-stagger>
-              <li><span>01</span>대원외국어 고등학교</li>
+              <li><span>01</span>대원외국어고등학교</li>
               <li><span>02</span>성균관대학교 법과대학 법학과</li>
               <li><span>03</span>성균관대학교 대학원 석사과정</li>
               <li><span>04</span>동아대학교 대학원 석사과정</li>
@@ -1006,7 +994,6 @@ body.menu-open .mnav{opacity:1;visibility:visible;transform:none}
     <header class="shead" data-reveal>
       <div class="shead__meta"><span class="shead__no">05</span><span class="shead__lbl">CASE STUDY</span><span class="shead__line"></span></div>
       <h2 class="shead__title">실제 해결 사례</h2>
-      <p class="shead__sub">김인규 법률사무소가 함께한 실제 진행 결과입니다.</p>
     </header>
 
     <div class="cases__grid">
@@ -1153,7 +1140,7 @@ body.menu-open .mnav{opacity:1;visibility:visible;transform:none}
             오시는 길 · 문의
           </div>
           <dl>
-            <div><dt>주소</dt><dd>경기도 안산시 단원구 광덕서로 86, 2층 209호<br>(고잔동, 안산법즈타운)</dd></div>
+            <div><dt>주소</dt><dd>경기도 안산시 단원구 광덕서로 86, 2층 209호<br>(고잔동, 안산법조타운)</dd></div>
             <div><dt>이메일</dt><dd><a href="mailto:lawcash1@naver.com">lawcash1@naver.com</a></dd></div>
           </dl>
         </div>
@@ -1188,7 +1175,7 @@ body.menu-open .mnav{opacity:1;visibility:visible;transform:none}
       <div><b>사업자등록번호</b><span>601-02-78377</span></div>
       <div><b>대표전화</b><span>1551-3611</span></div>
       <div><b>이메일</b><span>lawcash1@naver.com</span></div>
-      <div><b>주소</b><span>경기도 안산시 단원구 광덕서로 86, 2층 209호(고잔동, 안산법즈타운)</span></div>
+      <div><b>주소</b><span>경기도 안산시 단원구 광덕서로 86, 2층 209호(고잔동, 안산법조타운)</span></div>
     </div>
 
     <div class="ftr__copy">© 2026 김인규 법률사무소. All rights reserved.</div>
@@ -1239,52 +1226,18 @@ body.menu-open .mnav{opacity:1;visibility:visible;transform:none}
     revealEls.forEach(function(el){ ro.observe(el); });
   }
 
-  /* 3. case gauge + count up */
-  function easeOutCubic(t){ return 1 - Math.pow(1 - t, 3); }
-  function finalFor(num){
-    var target = parseFloat(num.getAttribute('data-target'));
-    var dec = parseInt(num.getAttribute('data-decimals'), 10) || 0;
-    return { target: target, dec: dec, text: target.toFixed(dec) };
-  }
-  function runCase(card){
-    var bar = card.querySelector('.case__bar i');
-    var num = card.querySelector('.count');
-    if (bar) requestAnimationFrame(function(){ bar.style.width = bar.getAttribute('data-w') + '%'; });
-    if (!num) return;
-    var f = finalFor(num);
-    if (reduce){ num.textContent = f.text; return; }
-    var dur = 1800, t0 = null;
-    function step(ts){
-      if (t0 === null) t0 = ts;
-      var p = Math.min((ts - t0) / dur, 1);
-      num.textContent = (f.target * easeOutCubic(p)).toFixed(f.dec);
-      if (p < 1) requestAnimationFrame(step);
-      else num.textContent = f.text;
+  /* 3. case gauge — 최종 수치와 프로그레스 폭은 HTML에 그대로 있고, JS는 값을 바꾸지 않는다 */
+  document.querySelectorAll('[data-case]').forEach(function(c){
+    var bar = c.querySelector('.case__bar i');
+    var w = bar && bar.getAttribute('data-w');
+    if (w) bar.style.width = w + '%';
+    var num = c.querySelector('.count');
+    if (num){
+      var t = parseFloat(num.getAttribute('data-target'));
+      var d = parseInt(num.getAttribute('data-decimals'), 10) || 0;
+      if (!isNaN(t)) num.textContent = t.toFixed(d);
     }
-    setTimeout(function(){ requestAnimationFrame(step); }, 240);
-  }
-  var caseCards = document.querySelectorAll('[data-case]');
-  if (!hasIO || reduce){
-    caseCards.forEach(function(c){
-      var bar = c.querySelector('.case__bar i');
-      if (bar) bar.style.width = bar.getAttribute('data-w') + '%';
-      var num = c.querySelector('.count');
-      if (num) num.textContent = finalFor(num).text;
-    });
-  } else {
-    caseCards.forEach(function(c){
-      var bar = c.querySelector('.case__bar i');
-      if (bar) bar.style.width = '0%';
-      var num = c.querySelector('.count');
-      if (num) num.textContent = (0).toFixed(parseInt(num.getAttribute('data-decimals'), 10) || 0);
-    });
-    var co = new IntersectionObserver(function(entries){
-      entries.forEach(function(en){
-        if (en.isIntersecting){ runCase(en.target); co.unobserve(en.target); }
-      });
-    }, { threshold: 0.28 });
-    caseCards.forEach(function(c){ co.observe(c); });
-  }
+  });
 
   /* 4. sticky header + active nav + hero drift */
   var hdr = document.getElementById('hdr');
