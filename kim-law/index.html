@@ -635,7 +635,7 @@ body.menu-open .burger span:nth-child(3){transform:translateY(-7px) rotate(-45de
   }
   .hero .hero__in{
     display:flex;flex-direction:column;flex:1 1 auto;min-height:0;
-    grid-template-columns:none;gap:0;padding-bottom:var(--bar-h);
+    grid-template-columns:none;gap:0;padding-bottom:calc(var(--bar-h) + env(safe-area-inset-bottom));
   }
   .hero__copy{align-self:stretch;padding:0;max-width:none;flex:0 0 auto}
   .hero__figure{
