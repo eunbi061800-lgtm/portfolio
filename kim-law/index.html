@@ -234,7 +234,7 @@ body.menu-open .burger span:nth-child(3){transform:translateY(-7px) rotate(-45de
 .hero__rings{position:absolute;inset:0;z-index:0;pointer-events:none;overflow:hidden}
 .hero__rings i{
   position:absolute;border-radius:50%;border:1px solid rgba(255,255,255,.55);
-  opacity:.85;
+  opacity:.6;
 }
 .hero__rings .r1{width:560px;height:560px;right:-90px;bottom:-140px}
 .hero__rings .r2{width:760px;height:760px;right:-190px;bottom:-250px;border-color:rgba(255,255,255,.38)}
@@ -249,14 +249,7 @@ body.menu-open .burger span:nth-child(3){transform:translateY(-7px) rotate(-45de
   position:relative;z-index:2;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.94fr);
   gap:32px;align-items:end;
 }
-.hero__copy{padding:10px 0 96px;max-width:620px}
-.hero__tag{
-  display:inline-flex;align-items:center;gap:9px;height:30px;padding:0 14px 0 12px;margin-bottom:20px;
-  border-radius:999px;background:rgba(255,255,255,.62);border:1px solid rgba(255,255,255,.85);
-  -webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);
-  font-size:12px;font-weight:700;letter-spacing:.02em;color:#17527E;
-}
-.hero__tag b{display:inline-block;width:6px;height:6px;border-radius:50%;background:#17527E}
+.hero__copy{align-self:center;padding:0 0 0;max-width:600px}
 .hero h1{
   font-size:clamp(34px,3.55vw,54px);font-weight:800;line-height:1.24;letter-spacing:-.05em;color:#fff;
   text-shadow:0 2px 3px rgba(10,44,70,.16),0 12px 42px rgba(10,44,70,.3);
@@ -265,19 +258,16 @@ body.menu-open .burger span:nth-child(3){transform:translateY(-7px) rotate(-45de
   margin-top:16px;font-size:clamp(15.5px,1.3vw,18.5px);font-weight:600;line-height:1.6;letter-spacing:-.025em;
   color:#123D63;text-shadow:0 1px 0 rgba(255,255,255,.5);
 }
-.hero__cta{display:flex;flex-wrap:wrap;gap:11px;margin-top:24px}
-.hero__cta .btn{height:54px;padding:0 26px;font-size:15.5px}
-
-.hero__cv{margin-top:26px;max-width:452px}
+.hero__cv{margin-top:28px;max-width:464px}
 .hero__cv-t{
   display:flex;align-items:baseline;gap:9px;padding-bottom:9px;margin-bottom:2px;
-  border-bottom:1px solid rgba(12,42,71,.22);
-  font-size:14px;font-weight:600;letter-spacing:-.02em;color:rgba(12,42,71,.66);
+  border-bottom:1px solid rgba(12,42,71,.2);
+  font-size:13.5px;font-weight:600;letter-spacing:-.01em;color:rgba(12,42,71,.62);
 }
-.hero__cv-t b{font-size:21px;font-weight:800;letter-spacing:-.04em;color:var(--navy)}
+.hero__cv-t b{font-size:21px;font-weight:800;letter-spacing:-.045em;color:var(--navy)}
 .hero__cv-list li{
-  position:relative;padding:9px 0 9px 16px;font-size:14.2px;font-weight:500;letter-spacing:-.025em;
-  color:#12365A;border-bottom:1px solid rgba(12,42,71,.13);
+  position:relative;padding:9px 0 9px 16px;font-size:14.2px;font-weight:500;line-height:1.45;letter-spacing:-.02em;
+  color:#12365A;border-bottom:1px solid rgba(12,42,71,.12);
 }
 .hero__cv-list li::before{
   content:"";position:absolute;left:1px;top:50%;width:5px;height:5px;margin-top:-2.5px;border-radius:50%;
@@ -287,14 +277,20 @@ body.menu-open .burger span:nth-child(3){transform:translateY(-7px) rotate(-45de
 
 .hero__figure{
   position:relative;align-self:end;display:flex;justify-content:flex-end;align-items:flex-end;
-  margin:0 -8px -1px 0;
+  margin:0 -8px -1px 0;isolation:isolate;
+}
+.hero__figure::before{
+  content:"";position:absolute;z-index:-1;left:52%;top:50%;width:116%;aspect-ratio:1;
+  transform:translate(-50%,-50%);border-radius:50%;pointer-events:none;
+  background:radial-gradient(50% 50% at 50% 50%,rgba(255,255,255,.55) 0%,rgba(255,255,255,.22) 44%,rgba(255,255,255,0) 72%);
 }
 .hero__figure picture{display:contents}
 .hero__figure img{
-  width:100%;max-width:505px;height:auto;
+  width:100%;max-width:520px;height:auto;
+  max-height:calc(100svh - var(--hdr-h) - 4px);
+  object-fit:contain;object-position:bottom right;
   transform:translateZ(0);
-  -webkit-mask-image:linear-gradient(180deg,#000 0 90%,rgba(0,0,0,.55) 97%,transparent 100%);
-  mask-image:linear-gradient(180deg,#000 0 90%,rgba(0,0,0,.55) 97%,transparent 100%);
+  filter:drop-shadow(0 20px 28px rgba(10,44,70,.12));
 }
 
 
@@ -488,8 +484,10 @@ body.menu-open .burger span:nth-child(3){transform:translateY(-7px) rotate(-45de
 .case__bar i{
   position:absolute;inset:0 auto 0 0;width:0;border-radius:999px;
   background:linear-gradient(90deg,#2A86B8,#6FC0EA);
-  transition:width 1.9s var(--ease);
+  transform:scaleX(0);transform-origin:left center;
+  transition:transform 1.6s var(--ease) .12s;
 }
+.case.is-in .case__bar i{transform:scaleX(1)}
 .case__bar--full i{background:linear-gradient(90deg,#B98D28,#E3C170)}
 
 /* =========================================================
@@ -630,13 +628,28 @@ body.menu-open .burger span:nth-child(3){transform:translateY(-7px) rotate(-45de
   .hdr__tel{display:none}
   .burger{display:block}
   .mnav{display:flex}
-  .hero{padding-top:calc(var(--hdr-h) + 14px);min-height:0}
-  .hero__in{grid-template-columns:1fr;gap:0}
-  .hero__copy{padding:0 0 0;max-width:none}
-  .hero__figure{margin:6px -4px -1px;justify-content:center}
-  .hero__figure img{max-width:520px;margin-bottom:-1px;width:100%}
-  .hero__rings .r1{width:420px;height:420px;right:-140px;bottom:-200px}
-  .hero__rings .r2{display:none}
+  .hero{
+    padding-top:calc(var(--hdr-h) + 24px);
+    min-height:100svh;height:100svh;max-height:100svh;
+    display:flex;flex-direction:column;
+  }
+  .hero .hero__in{
+    display:flex;flex-direction:column;flex:1 1 auto;min-height:0;
+    grid-template-columns:none;gap:0;padding-bottom:var(--bar-h);
+  }
+  .hero__copy{align-self:stretch;padding:0;max-width:none;flex:0 0 auto}
+  .hero__figure{
+    flex:1 1 auto;min-height:0;margin:10px 0 0 0;align-self:stretch;
+    justify-content:flex-end;align-items:flex-end;
+  }
+  .hero__figure::before{left:56%;top:56%;width:120%}
+  .hero__figure img{
+    width:100%;height:100%;max-width:none;max-height:100%;
+    object-fit:contain;object-position:bottom right;
+    filter:drop-shadow(0 14px 22px rgba(10,44,70,.12));
+  }
+  .hero__rings .r1{width:420px;height:420px;right:-140px;bottom:-120px}
+  .hero__rings .r2{width:600px;height:600px;right:-220px;bottom:-190px}
   .hero__rings .r3{display:none}
   .cv__cols{grid-template-columns:1fr}
   .cv__top{gap:18px}
@@ -646,18 +659,14 @@ body.menu-open .burger span:nth-child(3){transform:translateY(-7px) rotate(-45de
   .wrap{padding:0 20px}
   .brand{font-size:18.5px}
   .brand span{font-size:12.5px}
-  .hero__copy{padding-top:4px;padding-bottom:0}
-  .hero__tag{height:29px;font-size:11px;margin-bottom:18px;padding:0 13px}
-  .hero h1{font-size:clamp(30px,8.6vw,40px);line-height:1.24;letter-spacing:-.045em}
-  .hero__sub{margin-top:14px;font-size:14.6px;line-height:1.6}
-  .hero__cta{margin-top:20px;gap:8px}
-  .hero__cta .btn{flex:1 1 0;height:50px;font-size:14.2px;padding:0 10px;gap:6px}
-  .hero__cta .btn svg{width:16px;height:16px}
-  .hero__cv{margin-top:20px}
-  .hero__cv-t{font-size:12px;padding-bottom:8px;gap:7px}
-  .hero__cv-t b{font-size:17px}
-  .hero__cv-list li{font-size:13px;padding:8px 0 8px 14px}
-  .hero__figure img{max-width:330px}
+  .hero__copy{padding:0}
+  .hero h1{font-size:clamp(28px,8.2vw,38px);line-height:1.22;letter-spacing:-.05em}
+  .hero__sub{margin-top:14px;font-size:14.2px;font-weight:600;line-height:1.55;letter-spacing:-.03em}
+  .hero__cv{margin-top:16px;max-width:none}
+  .hero__cv-t{font-size:11.5px;line-height:1.2;padding-bottom:7px;gap:7px;letter-spacing:-.01em}
+  .hero__cv-t b{font-size:18px}
+  .hero__cv-list li{font-size:12.9px;line-height:1.4;padding:7px 0 7px 13px}
+  .hero__figure{margin:0}
   .hero__glow{inset:auto -30% -8% 10%;height:58%}
   .sec-head{margin-bottom:32px;gap:11px}
   .sec-title{font-size:clamp(22px,6.2vw,28px)}
@@ -705,16 +714,22 @@ body.menu-open .burger span:nth-child(3){transform:translateY(-7px) rotate(-45de
   .bbar a{font-size:13px;gap:7px;letter-spacing:-.03em}
   .bbar svg{width:16px;height:16px}
 }
-@media (max-width:400px){
+@media (max-width:374px){
   .wrap{padding:0 16px}
-  .hero h1{font-size:30px}
-  .hero__figure img{max-width:300px}
+  .hero{padding-top:calc(var(--hdr-h) + 10px)}
+  .hero h1{font-size:27px}
+  .hero__cv-list li{font-size:12.4px;padding:6px 0 6px 12px}
+  .hero__figure{margin:0}
   .bbar a{font-size:12px;gap:5px}
   .bbar svg{width:15px;height:15px}
   .case__rate-v{font-size:25px}
 }
 @media (min-width:901px){
   .hero{min-height:100svh}
+  .hero__figure img{
+    -webkit-mask-image:linear-gradient(180deg,#000 0 calc(100% - 66px),rgba(0,0,0,.4) calc(100% - 24px),rgba(0,0,0,0) 100%);
+    mask-image:linear-gradient(180deg,#000 0 calc(100% - 66px),rgba(0,0,0,.4) calc(100% - 24px),rgba(0,0,0,0) 100%);
+  }
   /* desktop: 3-colour bar fixed to the bottom */
   .bbar{padding:0 24px;pointer-events:none}
   .bbar__in{
@@ -728,26 +743,21 @@ body.menu-open .burger span:nth-child(3){transform:translateY(-7px) rotate(-45de
 }
 
 @media (min-width:1600px){
-  .hero__figure img{max-width:560px}
+  .hero__figure img{max-width:600px}
 }
 @media (min-width:901px) and (max-height:770px){
   .hero h1{font-size:clamp(30px,3vw,40px)}
-  .hero__cv{margin-top:14px}
+  .hero__cv{margin-top:18px}
   .hero__cv-list li{padding:6px 0;font-size:13.4px}
-  .hero__copy{padding-bottom:78px}
 }
 @media (min-width:901px) and (max-height:880px){
   .hero{padding-top:calc(var(--hdr-h) + 12px)}
-  .hero__tag{height:28px;margin-bottom:14px;font-size:11.5px}
   .hero h1{font-size:clamp(32px,3.2vw,46px);line-height:1.22}
   .hero__sub{margin-top:12px;font-size:16.5px}
-  .hero__cta{margin-top:18px}
-  .hero__cta .btn{height:50px}
-  .hero__cv{margin-top:18px}
+  .hero__cv{margin-top:20px}
   .hero__cv-t{padding-bottom:7px}
   .hero__cv-list li{padding:7px 0;font-size:13.8px}
-  .hero__copy{padding-bottom:86px}
-  .hero__figure img{max-width:430px}
+  .hero__figure img{max-width:460px}
 }
 
 /* =========================================================
@@ -757,10 +767,10 @@ body.menu-open .burger span:nth-child(3){transform:translateY(-7px) rotate(-45de
   html{scroll-behavior:auto}
   *,*::before,*::after{animation-duration:.001ms!important;animation-iteration-count:1!important;transition-duration:.001ms!important}
   .fx,[data-reveal]{opacity:1!important;transform:none!important}
-  .case__bar i{transition:none}
+  .case__bar i{transition:none;transform:none!important}
 }
 </style>
-<noscript><style>[data-reveal],.fx{opacity:1!important;transform:none!important}</style></noscript>
+<noscript><style>[data-reveal],.fx{opacity:1!important;transform:none!important}.case__bar i{transform:none!important}</style></noscript>
 </head>
 <body>
 
@@ -805,38 +815,26 @@ body.menu-open .burger span:nth-child(3){transform:translateY(-7px) rotate(-45de
 
   <div class="wrap hero__in">
     <div class="hero__copy">
-      <span class="hero__tag fx d1"><b></b>개인회생 · 개인파산 전문 상담</span>
-      <h1 class="fx d2">
+      <h1 class="fx d1">
         빚 때문에 당신의 일상까지<br>
         포기하지 마세요.
       </h1>
-      <p class="hero__sub fx d3">김인규 법률사무소가 개인회생·개인파산의 길을 함께합니다.</p>
+      <p class="hero__sub fx d2">김인규 법률사무소가 개인회생·개인파산의 길을 함께합니다.</p>
 
-      <div class="hero__cta fx d4">
-        <a href="#consult" class="btn btn--gold">
-          무료 상담 신청하기
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
-        </a>
-        <a href="https://pf.kakao.com/_bDSxmX" target="_blank" rel="noopener" class="btn btn--ghost">
-          <svg viewBox="0 0 24 24" aria-hidden="true" style="width:19px;height:19px;color:#3A1D1D"><path d="M12 3.4c-4.7 0-8.5 3-8.5 6.8 0 2.4 1.6 4.5 4 5.7-.2.9-.7 2.9-1.3 3.5-.1.1 0 .3.2.3.8-.3 3.1-1.6 4.1-2.3.5.1 1 .1 1.5.1 4.7 0 8.5-3 8.5-6.8s-3.8-6.8-8.5-6.8z" fill="currentColor"/></svg>
-          카카오톡 상담
-        </a>
-      </div>
-
-      <div class="hero__cv fx d5">
+      <div class="hero__cv fx d3">
         <p class="hero__cv-t"><small>대표변호사</small> <b>김인규</b></p>
         <ul class="hero__cv-list">
           <li>경기도 안산시청 법률상담 변호사</li>
           <li>경기도 광명시청 법률상담 변호사</li>
           <li>경기도 시흥경찰서 민원상담 변호사</li>
           <li>경기도 용인도시공사 자문변호사</li>
-          <li>대한변호사 협회 채권, 추심 변호사회 변호사</li>
+          <li>대한변호사협회 채권, 추심 변호사회 변호사</li>
           <li>김인규 법률사무소 대표변호사</li>
         </ul>
       </div>
     </div>
 
-    <figure class="hero__figure fx d4">
+    <figure class="hero__figure fx d3">
       <picture><source srcset="images/lawyer-cutout.webp" type="image/webp"><img src="images/lawyer-cutout.png" width="931" height="1134" alt="팔짱을 낀 김인규 대표변호사" fetchpriority="high"></picture>
     </figure>
   </div>
@@ -907,7 +905,7 @@ body.menu-open .burger span:nth-child(3){transform:translateY(-7px) rotate(-45de
             <li>경기도 시흥경찰서 민원상담 변호사</li>
             <li>경기도 용인도시공사 자문변호사</li>
             <li>주식회사 봄코리아 자문변호사</li>
-            <li>대한변호사 협회 채권, 추심 변호사회 변호사</li>
+            <li>대한변호사협회 채권, 추심 변호사회 변호사</li>
             <li>법무법인 율림 소속변호사</li>
             <li>김인규 법률사무소 대표변호사</li>
             <li>법률사무소 중앙 대표변호사</li>
@@ -917,7 +915,7 @@ body.menu-open .burger span:nth-child(3){transform:translateY(-7px) rotate(-45de
         <div class="cv__block" data-reveal>
           <div class="cv__h"><b>학력</b><span>EDUCATION</span><i></i></div>
           <ul class="cv__list" data-stagger>
-            <li>대원외국어 고등학교</li>
+            <li>대원외국어고등학교</li>
             <li>성균관대학교 법과대학 법학과</li>
             <li>성균관대학교 대학원 석사과정</li>
             <li>동아대학교 대학원 석사과정</li>
@@ -1183,7 +1181,7 @@ body.menu-open .burger span:nth-child(3){transform:translateY(-7px) rotate(-45de
             오시는 길 · 문의
           </div>
           <dl>
-            <dt>주소</dt><dd>경기도 안산시 단원구 광덕서로 86, 2층 209호<br>(고잔동, 안산법즈타운)</dd>
+            <dt>주소</dt><dd>경기도 안산시 단원구 광덕서로 86, 2층 209호<br>(고잔동, 안산법조타운)</dd>
             <dt>이메일</dt><dd><a href="mailto:lawcash1@naver.com">lawcash1@naver.com</a></dd>
           </dl>
         </div>
@@ -1218,7 +1216,7 @@ body.menu-open .burger span:nth-child(3){transform:translateY(-7px) rotate(-45de
       <div><b>사업자등록번호</b><span>601-02-78377</span></div>
       <div><b>대표전화</b><span>1551-3611</span></div>
       <div><b>이메일</b><span>lawcash1@naver.com</span></div>
-      <div><b>주소</b><span>경기도 안산시 단원구 광덕서로 86, 2층 209호(고잔동, 안산법즈타운)</span></div>
+      <div><b>주소</b><span>경기도 안산시 단원구 광덕서로 86, 2층 209호(고잔동, 안산법조타운)</span></div>
     </div>
 
     <div class="ftr__copy">© 2026 김인규 법률사무소. All rights reserved.</div>
@@ -1268,46 +1266,16 @@ body.menu-open .burger span:nth-child(3){transform:translateY(-7px) rotate(-45de
     revealEls.forEach(function(el){ ro.observe(el); });
   }
 
-  /* ---------- 3. case progress + count up ---------- */
-  function easeOutCubic(t){ return 1 - Math.pow(1 - t, 3); }
-  function runCase(card){
-    var bar = card.querySelector('.case__bar i');
-    var num = card.querySelector('.count');
-    if (bar) { requestAnimationFrame(function(){ bar.style.width = bar.getAttribute('data-w') + '%'; }); }
-    if (!num) return;
-    var target = parseFloat(num.getAttribute('data-target'));
-    var dec = parseInt(num.getAttribute('data-decimals'), 10) || 0;
-    if (reduce){ num.textContent = target.toFixed(dec); return; }
-    var dur = 1900, t0 = null;
-    function step(ts){
-      if (t0 === null) t0 = ts;
-      var p = Math.min((ts - t0) / dur, 1);
-      num.textContent = (target * easeOutCubic(p)).toFixed(dec);
-      if (p < 1) requestAnimationFrame(step);
-      else num.textContent = target.toFixed(dec);
-    }
-    setTimeout(function(){ requestAnimationFrame(step); }, 280);
-  }
+  /* ---------- 3. case progress reveal (감면율 수치는 처음부터 실제 값) ---------- */
   var caseCards = document.querySelectorAll('[data-case]');
   if (!('IntersectionObserver' in window) || reduce) {
-    caseCards.forEach(function(c){
-      var bar = c.querySelector('.case__bar i');
-      if (bar) bar.style.width = bar.getAttribute('data-w') + '%';
-      var num = c.querySelector('.count');
-      if (num) num.textContent = parseFloat(num.getAttribute('data-target')).toFixed(parseInt(num.getAttribute('data-decimals'),10) || 0);
-    });
+    caseCards.forEach(function(c){ c.classList.add('is-in'); });
   } else {
-    caseCards.forEach(function(c){
-      var bar = c.querySelector('.case__bar i');
-      if (bar) bar.style.width = '0%';
-      var num = c.querySelector('.count');
-      if (num) num.textContent = '0';
-    });
     var co = new IntersectionObserver(function(entries){
       entries.forEach(function(en){
-        if (en.isIntersecting){ runCase(en.target); co.unobserve(en.target); }
+        if (en.isIntersecting){ en.target.classList.add('is-in'); co.unobserve(en.target); }
       });
-    }, { threshold: 0.3 });
+    }, { threshold: 0.2 });
     caseCards.forEach(function(c){ co.observe(c); });
   }
 
