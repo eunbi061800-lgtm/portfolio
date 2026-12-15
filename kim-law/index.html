@@ -20,7 +20,7 @@
 <meta name="twitter:title" content="김인규 법률사무소 | 개인회생·개인파산 상담">
 <meta name="twitter:description" content="빚 때문에 당신의 일상까지 포기하지 마세요. 김인규 법률사무소가 개인회생·개인파산의 길을 함께합니다.">
 <meta name="twitter:image" content="images/lawyer-cutout.png">
-<meta name="theme-color" content="#8FCFF0">
+<meta name="theme-color" content="#D4DFEC">
 <meta name="format-detection" content="telephone=no">
 <link rel="preload" as="font" type="font/woff2" href="fonts/Pretendard-Regular.woff2" crossorigin>
 <link rel="preload" as="font" type="font/woff2" href="fonts/Pretendard-Bold.woff2" crossorigin>
@@ -221,29 +221,30 @@ body.menu-open .burger span:nth-child(3){transform:translateY(-7px) rotate(-45de
 .hero{
   position:relative;overflow:hidden;isolation:isolate;
   background:
-    radial-gradient(120% 80% at 78% 8%,#A9DCF6 0%,rgba(169,220,246,0) 55%),
-    linear-gradient(170deg,#6BBEE9 0%,#82C9EE 24%,#A7DAF4 48%,#CBEAFA 70%,#EFF8FD 100%);
-  padding-top:calc(var(--hdr-h) + 26px);
+    radial-gradient(72% 56% at 78% 6%,rgba(255,255,255,.58) 0%,rgba(255,255,255,0) 62%),
+    radial-gradient(92% 62% at 6% 104%,rgba(250,252,254,.88) 0%,rgba(250,252,254,0) 62%),
+    linear-gradient(165deg,#C9D6E5 0%,#D6E0EC 22%,#E3EAF3 46%,#EFF3F9 72%,#F7F9FC 100%);
+  padding-top:calc(var(--hdr-h) + 30px);
   min-height:min(880px,100svh);
   display:flex;align-items:stretch;
 }
 .hero__glow{
   position:absolute;inset:auto -6% -10% 40%;height:74%;z-index:0;pointer-events:none;
-  background:radial-gradient(50% 50% at 52% 46%,rgba(255,255,255,.75) 0%,rgba(255,255,255,.34) 42%,rgba(255,255,255,0) 72%);
+  background:radial-gradient(50% 50% at 52% 46%,rgba(255,255,255,.62) 0%,rgba(255,255,255,.26) 42%,rgba(255,255,255,0) 72%);
 }
 .hero__rings{position:absolute;inset:0;z-index:0;pointer-events:none;overflow:hidden}
 .hero__rings i{
-  position:absolute;border-radius:50%;border:1px solid rgba(255,255,255,.55);
-  opacity:.6;
+  position:absolute;border-radius:50%;border:1px solid rgba(255,255,255,.72);
+  opacity:.55;
 }
 .hero__rings .r1{width:560px;height:560px;right:-90px;bottom:-140px}
-.hero__rings .r2{width:760px;height:760px;right:-190px;bottom:-250px;border-color:rgba(255,255,255,.38)}
-.hero__rings .r3{width:340px;height:340px;left:-120px;top:6%;border-color:rgba(255,255,255,.4)}
+.hero__rings .r2{width:760px;height:760px;right:-190px;bottom:-250px;border-color:rgba(255,255,255,.5)}
+.hero__rings .r3{width:340px;height:340px;left:-120px;top:6%;border-color:rgba(255,255,255,.62)}
 .hero__wave{
   position:absolute;left:0;right:0;bottom:0;height:190px;z-index:0;pointer-events:none;
   background:
-    radial-gradient(90% 130% at 8% 130%,rgba(239,248,253,.95) 0%,rgba(239,248,253,0) 62%),
-    radial-gradient(70% 120% at 62% 148%,rgba(239,248,253,.85) 0%,rgba(239,248,253,0) 60%);
+    radial-gradient(90% 130% at 8% 130%,rgba(247,249,252,.95) 0%,rgba(247,249,252,0) 62%),
+    radial-gradient(70% 120% at 62% 148%,rgba(247,249,252,.8) 0%,rgba(247,249,252,0) 60%);
 }
 .hero__in{
   position:relative;z-index:2;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.94fr);
@@ -251,33 +252,33 @@ body.menu-open .burger span:nth-child(3){transform:translateY(-7px) rotate(-45de
 }
 .hero__copy{align-self:center;padding:0 0 0;max-width:600px}
 .hero h1{
-  font-size:clamp(34px,3.55vw,54px);font-weight:800;line-height:1.24;letter-spacing:-.05em;color:#fff;
-  text-shadow:0 2px 3px rgba(10,44,70,.16),0 12px 42px rgba(10,44,70,.3);
+  font-size:clamp(34px,3.55vw,54px);font-weight:800;line-height:1.24;letter-spacing:-.05em;color:#0D1F38;
+  text-shadow:0 1px 0 rgba(255,255,255,.45);
 }
 .hero__sub{
   margin-top:16px;font-size:clamp(15.5px,1.3vw,18.5px);font-weight:600;line-height:1.6;letter-spacing:-.025em;
-  color:#123D63;text-shadow:0 1px 0 rgba(255,255,255,.5);
+  color:#203F5E;text-shadow:0 1px 0 rgba(255,255,255,.45);
 }
 .hero__cv{margin-top:28px;max-width:464px}
 .hero__cv-t{
   display:flex;align-items:baseline;gap:9px;padding-bottom:9px;margin-bottom:2px;
-  border-bottom:1px solid rgba(12,42,71,.2);
-  font-size:13.5px;font-weight:600;letter-spacing:-.01em;color:rgba(12,42,71,.62);
+  border-bottom:1px solid rgba(13,31,56,.22);
+  font-size:13.5px;font-weight:600;letter-spacing:-.01em;color:rgba(13,31,56,.6);
 }
-.hero__cv-t b{font-size:21px;font-weight:800;letter-spacing:-.045em;color:var(--navy)}
+.hero__cv-t b{font-size:21px;font-weight:800;letter-spacing:-.045em;color:#0D1F38}
 .hero__cv-list li{
   position:relative;padding:9px 0 9px 16px;font-size:14.2px;font-weight:500;line-height:1.45;letter-spacing:-.02em;
-  color:#12365A;border-bottom:1px solid rgba(12,42,71,.12);
+  color:#1B3A59;border-bottom:1px solid rgba(13,31,56,.13);
 }
 .hero__cv-list li::before{
   content:"";position:absolute;left:1px;top:50%;width:5px;height:5px;margin-top:-2.5px;border-radius:50%;
-  background:rgba(18,54,90,.55);
+  background:rgba(13,31,56,.5);
 }
 .hero__cv-list li:last-child{border-bottom:0}
 
 .hero__figure{
   position:relative;align-self:end;display:flex;justify-content:flex-end;align-items:flex-end;
-  margin:0 -8px -1px 0;isolation:isolate;
+  margin:0 -8px -16px 0;isolation:isolate;
 }
 .hero__figure::before{
   content:"";position:absolute;z-index:-1;left:52%;top:50%;width:116%;aspect-ratio:1;
@@ -343,7 +344,7 @@ body.menu-open .burger span:nth-child(3){transform:translateY(-7px) rotate(-45de
 }
 .cv__top{
   display:flex;align-items:center;gap:clamp(20px,3vw,34px);
-  padding:clamp(26px,3vw,38px) clamp(24px,3vw,40px);
+  padding:clamp(22px,2.4vw,30px) clamp(24px,3vw,40px);
   background:linear-gradient(120deg,#0C2A47 0%,#153F68 58%,#1E5484 100%);
   position:relative;overflow:hidden;
 }
@@ -355,11 +356,6 @@ body.menu-open .burger span:nth-child(3){transform:translateY(-7px) rotate(-45de
   content:"";position:absolute;right:-140px;top:-150px;width:460px;height:460px;border-radius:50%;
   border:1px solid rgba(255,255,255,.1);
 }
-.cv__photo{
-  flex:0 0 auto;width:92px;height:92px;border-radius:50%;overflow:hidden;margin:0;
-  border:2px solid rgba(255,255,255,.5);box-shadow:0 14px 30px -16px rgba(0,0,0,.6);position:relative;z-index:1;
-}
-.cv__photo img{width:100%;height:100%;object-fit:cover;object-position:50% 22%}
 .cv__id{position:relative;z-index:1}
 .cv__id .eyebrow{color:rgba(190,228,247,.85);margin-bottom:9px}
 .cv__id .eyebrow::before{background:currentColor}
@@ -629,17 +625,17 @@ body.menu-open .burger span:nth-child(3){transform:translateY(-7px) rotate(-45de
   .burger{display:block}
   .mnav{display:flex}
   .hero{
-    padding-top:calc(var(--hdr-h) + 24px);
+    padding-top:calc(var(--hdr-h) + 28px);
     min-height:100svh;height:100svh;max-height:100svh;
     display:flex;flex-direction:column;
   }
   .hero .hero__in{
     display:flex;flex-direction:column;flex:1 1 auto;min-height:0;
-    grid-template-columns:none;gap:0;padding-bottom:calc(var(--bar-h) + env(safe-area-inset-bottom));
+    grid-template-columns:none;gap:0;padding-bottom:calc(var(--bar-h) - 12px + env(safe-area-inset-bottom));
   }
   .hero__copy{align-self:stretch;padding:0;max-width:none;flex:0 0 auto}
   .hero__figure{
-    flex:1 1 auto;min-height:0;margin:10px 0 0 0;align-self:stretch;
+    flex:1 1 auto;min-height:0;margin:-10px -10px 0 0;align-self:stretch;
     justify-content:flex-end;align-items:flex-end;
   }
   .hero__figure::before{left:56%;top:56%;width:120%}
@@ -666,7 +662,7 @@ body.menu-open .burger span:nth-child(3){transform:translateY(-7px) rotate(-45de
   .hero__cv-t{font-size:11.5px;line-height:1.2;padding-bottom:7px;gap:7px;letter-spacing:-.01em}
   .hero__cv-t b{font-size:18px}
   .hero__cv-list li{font-size:12.9px;line-height:1.4;padding:7px 0 7px 13px}
-  .hero__figure{margin:0}
+  .hero__figure{margin:-12px -12px 0 0}
   .hero__glow{inset:auto -30% -8% 10%;height:58%}
   .sec-head{margin-bottom:32px;gap:11px}
   .sec-title{font-size:clamp(22px,6.2vw,28px)}
@@ -680,7 +676,6 @@ body.menu-open .burger span:nth-child(3){transform:translateY(-7px) rotate(-45de
   .cv__top{flex-direction:row;align-items:center;padding:20px 18px;gap:14px}
   .cv__id .eyebrow{font-size:9.5px;letter-spacing:.16em;white-space:nowrap;gap:8px}
   .cv__id .eyebrow::before{width:14px}
-  .cv__photo{width:58px;height:58px}
   .cv__name{font-size:15px}
   .cv__block{padding:22px 20px}
   .cv__list li{font-size:13.8px;padding:7px 0 7px 14px}
@@ -719,17 +714,13 @@ body.menu-open .burger span:nth-child(3){transform:translateY(-7px) rotate(-45de
   .hero{padding-top:calc(var(--hdr-h) + 10px)}
   .hero h1{font-size:27px}
   .hero__cv-list li{font-size:12.4px;padding:6px 0 6px 12px}
-  .hero__figure{margin:0}
+  .hero__figure{margin:-10px -10px 0 0}
   .bbar a{font-size:12px;gap:5px}
   .bbar svg{width:15px;height:15px}
   .case__rate-v{font-size:25px}
 }
 @media (min-width:901px){
   .hero{min-height:100svh}
-  .hero__figure img{
-    -webkit-mask-image:linear-gradient(180deg,#000 0 calc(100% - 66px),rgba(0,0,0,.4) calc(100% - 24px),rgba(0,0,0,0) 100%);
-    mask-image:linear-gradient(180deg,#000 0 calc(100% - 66px),rgba(0,0,0,.4) calc(100% - 24px),rgba(0,0,0,0) 100%);
-  }
   /* desktop: 3-colour bar fixed to the bottom */
   .bbar{padding:0 24px;pointer-events:none}
   .bbar__in{
@@ -887,9 +878,6 @@ body.menu-open .burger span:nth-child(3){transform:translateY(-7px) rotate(-45de
 
     <div class="cv">
       <div class="cv__top" data-reveal>
-        <figure class="cv__photo">
-          <img src="images/lawyer-profile.jpg" alt="김인규 대표변호사" loading="lazy" width="1365" height="2048">
-        </figure>
         <div class="cv__id">
           <span class="eyebrow">REPRESENTATIVE ATTORNEY</span>
           <p class="cv__name">대표변호사 <b>김인규</b></p>
