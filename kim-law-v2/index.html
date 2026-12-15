@@ -339,6 +339,32 @@ body.menu-open .mnav{opacity:1;visibility:visible;transform:none}
 }
 .emp__fig figcaption span{font-size:10px;font-weight:600;letter-spacing:.3em;color:var(--gold-ink)}
 
+/* 자가진단 — 선택 상태 · 결과 카드 */
+.emp__item{position:relative;cursor:pointer;-webkit-tap-highlight-color:transparent}
+.emp__cb{position:absolute;width:1px;height:1px;margin:0;padding:0;opacity:0;pointer-events:none}
+.emp__txt{display:block;font-size:16.5px;font-weight:500;line-height:1.6;color:var(--ink);transition:color .35s var(--ease)}
+.emp__item:has(.emp__cb:focus-visible){background:rgba(255,255,255,.92);box-shadow:inset 0 0 0 1px rgba(181,144,75,.55)}
+.emp__item.is-on{background:rgba(255,255,255,.92);padding-left:12px}
+.emp__item.is-on .emp__txt{color:var(--navy);font-weight:600}
+.emp__item.is-on .emp__ck{background:var(--gold);border-color:var(--gold);color:#fff}
+.emp__result{
+  position:relative;margin-top:24px;padding:22px 24px;
+  background:#fff;border:1px solid rgba(181,144,75,.38);
+  box-shadow:0 22px 46px -34px rgba(11,24,44,.5);
+  opacity:0;transform:translateY(12px);
+  transition:opacity .5s var(--ease),transform .5s var(--ease);
+}
+.emp__result::before{content:"";position:absolute;left:0;top:0;bottom:0;width:3px;background:linear-gradient(180deg,var(--gold-light),var(--gold))}
+.emp__result.is-on{opacity:1;transform:none}
+.emp__result-k{font-size:10px;font-weight:600;letter-spacing:.3em;color:var(--gold-ink)}
+.emp__result-t{margin-top:11px;font-family:var(--serif);font-size:17px;font-weight:600;line-height:1.62;letter-spacing:-.02em;color:var(--navy)}
+.emp__result-t b{color:var(--gold-ink);font-weight:700;font-feature-settings:"tnum" 1;white-space:nowrap}
+.emp__result-t .emp__em{color:var(--navy);font-weight:700}
+.emp__result-s{margin-top:8px;font-size:13px;line-height:1.65;color:#666D7B}
+.emp__result-btn{margin-top:18px;width:100%;height:52px;font-size:14px}
+.emp__result-btn svg{transition:transform .4s var(--ease)}
+.emp__result-btn:hover svg{transform:translateX(3px)}
+
 /* =========================================================
    02 PROFILE
    ========================================================= */
@@ -534,6 +560,8 @@ body.menu-open .mnav{opacity:1;visibility:visible;transform:none}
   background-repeat:no-repeat;background-position:right 14px center;background-size:16px;padding-right:40px;
 }
 .field textarea{resize:vertical;min-height:112px;line-height:1.7}
+.field textarea.is-flash{border-color:var(--gold);background:#FFFDF9;animation:msgFlash 1.9s var(--ease)}
+@keyframes msgFlash{0%,100%{box-shadow:0 0 0 0 rgba(181,144,75,0)}30%{box-shadow:0 0 0 4px rgba(181,144,75,.24)}70%{box-shadow:0 0 0 4px rgba(181,144,75,.14)}}
 .agree{
   grid-column:1/-1;display:grid;grid-template-columns:auto 1fr;gap:11px;align-items:start;
   margin-top:4px;padding:15px 16px;background:var(--stone);border:1px solid var(--line);cursor:pointer;
@@ -757,7 +785,10 @@ body.menu-open .mnav{opacity:1;visibility:visible;transform:none}
 
   .emp__grid{grid-template-columns:1fr;gap:30px}
   .emp__item{padding:20px 2px;grid-template-columns:auto 1fr auto;gap:12px}
-  .emp__item p{font-size:15px}
+  .emp__item.is-on{padding-left:10px}
+  .emp__item p,.emp__txt{font-size:15px}
+  .emp__result{padding:20px 18px;margin-top:20px}
+  .emp__result-t{font-size:16px}
   .emp__note{margin-top:22px;font-size:14px}
   .emp__fig{order:-1;width:100%}
 
@@ -911,27 +942,41 @@ body.menu-open .mnav{opacity:1;visibility:visible;transform:none}
 
     <div class="emp__grid">
       <div class="emp__list" data-stagger="80">
-        <div class="emp__item" data-reveal>
+        <label class="emp__item" data-reveal data-emp>
+          <input class="emp__cb" type="checkbox" value="매월 대출금과 카드대금이 부담되시나요?">
           <span class="emp__no">i</span>
-          <p>매월 대출금과 카드대금이 부담되시나요?</p>
+          <span class="emp__txt">매월 대출금과 카드대금이 부담되시나요?</span>
           <span class="emp__ck" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 12.5l4.6 4.6L19.6 6.6"/></svg></span>
-        </div>
-        <div class="emp__item" data-reveal>
+        </label>
+        <label class="emp__item" data-reveal data-emp>
+          <input class="emp__cb" type="checkbox" value="계속되는 채권추심과 독촉에 지치셨나요?">
           <span class="emp__no">ii</span>
-          <p>계속되는 채권추심과 독촉에 지치셨나요?</p>
+          <span class="emp__txt">계속되는 채권추심과 독촉에 지치셨나요?</span>
           <span class="emp__ck" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 12.5l4.6 4.6L19.6 6.6"/></svg></span>
-        </div>
-        <div class="emp__item" data-reveal>
+        </label>
+        <label class="emp__item" data-reveal data-emp>
+          <input class="emp__cb" type="checkbox" value="기존 채무를 갚기 위해 또다시 대출받고 계신가요?">
           <span class="emp__no">iii</span>
-          <p>기존 채무를 갚기 위해 또다시 대출받고 계신가요?</p>
+          <span class="emp__txt">기존 채무를 갚기 위해 또다시 대출받고 계신가요?</span>
           <span class="emp__ck" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 12.5l4.6 4.6L19.6 6.6"/></svg></span>
-        </div>
-        <div class="emp__item" data-reveal>
+        </label>
+        <label class="emp__item" data-reveal data-emp>
+          <input class="emp__cb" type="checkbox" value="개인회생을 하고 싶지만 어디서부터 시작할지 모르시나요?">
           <span class="emp__no">iv</span>
-          <p>개인회생을 하고 싶지만 어디서부터 시작할지 모르시나요?</p>
+          <span class="emp__txt">개인회생을 하고 싶지만 어디서부터 시작할지 모르시나요?</span>
           <span class="emp__ck" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 12.5l4.6 4.6L19.6 6.6"/></svg></span>
-        </div>
+        </label>
         <p class="emp__note" data-reveal><i aria-hidden="true"></i><span>지금의 어려움에서 <b>벗어날 수 있는 방법</b>을 알아보세요.</span></p>
+
+        <div class="emp__result" id="empResult" hidden>
+          <p class="emp__result-k">SELF CHECK</p>
+          <p class="emp__result-t">선택하신 <b id="empNum">0</b>가지 항목에 해당하신다면 <b class="emp__em">개인회생·개인파산</b> 상담 대상입니다.</p>
+          <p class="emp__result-s">선택하신 내용은 상담 신청서의 문의 내용에 자동으로 정리됩니다.</p>
+          <button type="button" class="btn btn--gold emp__result-btn" id="empGo">
+            상담 신청으로 이어가기
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+          </button>
+        </div>
       </div>
 
       <figure class="emp__fig" data-reveal="right">
@@ -1409,6 +1454,79 @@ body.menu-open .mnav{opacity:1;visibility:visible;transform:none}
     }, { rootMargin: '-42% 0px -52% 0px', threshold: 0 });
     sections.forEach(function(s){ if (s) so.observe(s); });
   }
+
+  /* 4-4. 자가진단 체크 → 결과 카드 → 상담 폼 문의 내용 자동 입력 */
+  (function(){
+    var items = Array.prototype.slice.call(document.querySelectorAll('.emp__item[data-emp]'));
+    var card = document.getElementById('empResult');
+    var num = document.getElementById('empNum');
+    var go = document.getElementById('empGo');
+    var ta = document.getElementById('f-msg');
+    if (!items.length || !card) return;
+
+    var MARK = '[자가진단 체크]';
+    function picked(){
+      return items.filter(function(el){
+        var c = el.querySelector('input');
+        return c && c.checked;
+      }).map(function(el){
+        return el.querySelector('input').value;
+      });
+    }
+    function paint(){
+      var p = picked();
+      items.forEach(function(el){
+        var c = el.querySelector('input');
+        el.classList.toggle('is-on', !!(c && c.checked));
+      });
+      if (num) num.textContent = p.length;
+      if (!p.length){
+        card.classList.remove('is-on');
+        window.setTimeout(function(){ if (!picked().length) card.hidden = true; }, 420);
+        return;
+      }
+      if (card.hidden){
+        card.hidden = false;
+        void card.offsetWidth;
+        window.requestAnimationFrame(function(){ card.classList.add('is-on'); });
+      } else {
+        card.classList.add('is-on');
+      }
+    }
+    function block(list){
+      return MARK + ' ' + list.length + '가지\n' +
+        list.map(function(t, i){ return '  ' + (i + 1) + '. ' + t; }).join('\n') +
+        '\n  → 개인회생·개인파산 상담을 희망합니다.';
+    }
+
+    items.forEach(function(el){
+      var c = el.querySelector('input');
+      if (c) c.addEventListener('change', paint);
+    });
+    paint();
+
+    if (go) go.addEventListener('click', function(){
+      var p = picked();
+      if (!p.length) return;
+      if (ta){
+        var b = block(p);
+        var prev = ta.getAttribute('data-auto') || '';
+        var rest = ta.value;
+        if (prev && rest.indexOf(prev) !== -1) rest = rest.replace(prev, '');
+        rest = rest.replace(/\s+$/, '');
+        ta.value = rest ? rest + '\n\n──────────\n' + b : b;
+        ta.setAttribute('data-auto', b);
+        ta.classList.remove('is-flash');
+        void ta.offsetWidth;
+        window.setTimeout(function(){ ta.classList.add('is-flash'); }, 700);
+        window.setTimeout(function(){ ta.classList.remove('is-flash'); }, 2700);
+      }
+      var anchor = (ta && ta.closest('.field')) || document.getElementById('consult');
+      if (anchor && anchor.scrollIntoView){
+        anchor.scrollIntoView({ behavior: reduce ? 'auto' : 'smooth', block: 'center' });
+      }
+    });
+  })();
 
   /* 5. mobile menu */
   var burger = document.getElementById('burger');
