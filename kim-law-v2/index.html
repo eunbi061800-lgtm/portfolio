@@ -216,15 +216,14 @@ body.menu-open .mnav{opacity:1;visibility:visible;transform:none}
 }
 .hero__bg::after{
   content:"";position:absolute;inset:0;
-  background:linear-gradient(180deg,rgba(247,246,242,0) 55%,rgba(247,246,242,.85) 100%);
+  background:linear-gradient(180deg,rgba(247,246,242,0) 62%,rgba(247,246,242,.6) 100%);
 }
 .hero__in{
-  position:relative;display:grid;grid-template-columns:minmax(0,1.08fr) minmax(0,.92fr);
-  gap:52px;align-items:center;
-  padding-top:calc(var(--hdr) + 46px);padding-bottom:64px;
-  min-height:min(724px,calc(100vh - 0px));
+  position:relative;display:flex;flex-direction:column;justify-content:center;
+  padding-top:calc(var(--hdr) + 38px);padding-bottom:0;
+  min-height:calc(100svh - var(--bar));
 }
-.hero__copy{position:relative;z-index:2}
+.hero__copy{position:relative;z-index:2;max-width:620px}
 .kicker{
   display:inline-flex;align-items:center;gap:12px;margin-bottom:26px;
   font-size:11.5px;font-weight:600;letter-spacing:.26em;color:var(--gold-ink);
@@ -240,31 +239,46 @@ body.menu-open .mnav{opacity:1;visibility:visible;transform:none}
   content:"";position:absolute;left:0;right:6px;bottom:0;height:1px;
   background:linear-gradient(90deg,var(--gold) 0%,rgba(181,144,75,.35) 62%,rgba(181,144,75,0) 100%);
 }
-.hero__sub{margin-top:22px;font-size:16px;line-height:1.8;color:#5B6270;max-width:30em}
-.hero__cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:34px}
-.hero__fig{position:relative;z-index:1}
+.hero__sub{margin-top:20px;font-size:16px;line-height:1.8;color:#5B6270;max-width:30em}
+.hero__cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:32px}
+.hero__fig{
+  position:absolute;z-index:1;bottom:0;margin:0;
+  right:min(0px,calc((1240px - 100vw) / 2));
+  width:min(620px,50vw,calc((100svh - 150px) * .8211));
+}
 .hero__portrait{position:relative;display:block}
 .hero__portrait::before{
-  content:"";position:absolute;left:50%;top:42%;transform:translate(-50%,-50%);
-  width:112%;aspect-ratio:1/1;border-radius:50%;pointer-events:none;z-index:0;
+  content:"";position:absolute;left:50%;top:40%;transform:translate(-50%,-50%);
+  width:120%;aspect-ratio:1/1;border-radius:50%;pointer-events:none;z-index:0;
   background:radial-gradient(circle,
     rgba(186,150,84,.20) 0%,
-    rgba(186,150,84,.12) 44%,
-    rgba(186,150,84,.05) 62%,
+    rgba(186,150,84,.11) 46%,
+    rgba(186,150,84,.04) 64%,
     rgba(186,150,84,0) 78%);
 }
 .hero__portrait picture{display:block;position:relative;z-index:1}
 .hero__portrait img{
   display:block;width:100%;height:auto;
   filter:saturate(.94) contrast(1.02);
-  -webkit-mask-image:linear-gradient(180deg,#000 0%,#000 84%,rgba(0,0,0,.55) 93%,rgba(0,0,0,0) 100%);
-  mask-image:linear-gradient(180deg,#000 0%,#000 84%,rgba(0,0,0,.55) 93%,rgba(0,0,0,0) 100%);
 }
-.hero__cap{
-  display:flex;align-items:baseline;gap:10px;justify-content:flex-end;
-  margin-top:16px;font-size:11px;letter-spacing:.22em;color:var(--muted);text-transform:uppercase;
+
+/* hero 주요 약력 */
+.hero__cv{margin-top:38px;max-width:560px}
+.hero__cv-h{display:flex;align-items:baseline;gap:12px;padding-bottom:11px;border-bottom:1px solid rgba(181,144,75,.52)}
+.hero__cv-h b{font-family:var(--serif);font-size:14.5px;font-weight:600;color:var(--navy);letter-spacing:-.01em}
+.hero__cv-h small{margin-left:auto;font-size:8.5px;font-weight:600;letter-spacing:.26em;color:var(--muted)}
+.hero__cv-list li{
+  display:grid;grid-template-columns:24px 1fr;gap:10px;align-items:start;
+  padding:9px 0;border-bottom:1px solid rgba(181,144,75,.15);
+  font-size:13.5px;line-height:1.5;color:#565D6B;
 }
-.hero__cap b{font-family:var(--serif);font-size:14px;letter-spacing:.06em;color:var(--navy);text-transform:none}
+.hero__cv-list li span{
+  font-family:var(--sans);font-size:9.5px;font-weight:600;letter-spacing:.06em;color:var(--gold-ink);
+  padding-top:2px;font-feature-settings:"tnum" 1;
+}
+.hero__cv-list li.is-key{color:var(--navy);font-weight:600}
+.hero__cv-list li.is-key span{color:var(--gold-ink)}
+.hero__sign{display:none}
 
 /* =========================================================
    SECTION SHELL
@@ -329,36 +343,43 @@ body.menu-open .mnav{opacity:1;visibility:visible;transform:none}
    02 PROFILE
    ========================================================= */
 .pro{background:var(--white)}
-.pro__grid{display:grid;grid-template-columns:minmax(0,400px) minmax(0,1fr);gap:clamp(38px,5vw,84px);align-items:start}
-.pro__fig{position:relative}
-.pro__fig::before{
-  content:"";position:absolute;left:20px;right:-18px;top:20px;bottom:-18px;
-  border:1px solid rgba(181,144,75,.34);pointer-events:none;
+.pro__grid{
+  position:relative;display:grid;grid-template-columns:1fr 1fr;
+  gap:clamp(40px,5.6vw,92px);align-items:start;
+  padding-top:clamp(22px,2.4vw,34px);border-top:1px solid var(--navy);
 }
-.pro__fig .ph{position:relative;overflow:hidden;aspect-ratio:3/3.9;background:var(--stone-2)}
-.pro__fig img{width:100%;height:100%;object-fit:cover;object-position:50% 12%;filter:saturate(.93)}
-.pro__name{
-  display:flex;align-items:baseline;gap:10px;margin-top:26px;padding-left:20px;
-  font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--muted);
+.pro__grid::before{
+  content:"";position:absolute;left:50%;top:0;bottom:0;width:1px;pointer-events:none;
+  background:linear-gradient(180deg,rgba(181,144,75,.42) 0%,rgba(181,144,75,.14) 70%,rgba(181,144,75,0) 100%);
 }
-.pro__name b{font-family:var(--serif);font-size:19px;font-weight:600;letter-spacing:.04em;color:var(--navy);text-transform:none}
-.pro__body{padding-top:0}
-.pro__cols{display:grid;grid-template-columns:1fr 1fr;gap:clamp(26px,3.4vw,52px);margin-top:0}
 .cv__h{
-  display:flex;align-items:baseline;gap:10px;padding-bottom:14px;border-bottom:1px solid var(--ink);
+  display:flex;align-items:baseline;gap:14px;padding-bottom:16px;
+  border-bottom:1px solid rgba(181,144,75,.55);
 }
-.cv__h b{font-family:var(--serif);font-size:17px;font-weight:600;color:var(--navy);letter-spacing:-.01em}
+.cv__h b{font-family:var(--serif);font-size:20px;font-weight:600;color:var(--navy);letter-spacing:-.02em}
 .cv__h small{margin-left:auto;font-size:9.5px;font-weight:600;letter-spacing:.26em;color:var(--muted)}
 .cv__list li{
-  display:grid;grid-template-columns:26px 1fr;gap:10px;align-items:start;
-  padding:11px 0;border-bottom:1px solid var(--line);
-  font-size:13.8px;line-height:1.6;color:#565D6B;
+  display:grid;grid-template-columns:34px 1fr;gap:14px;align-items:start;
+  padding:14px 2px;border-bottom:1px solid var(--line);
+  font-size:15px;line-height:1.6;color:#4F5665;
+  transition:background-color .4s var(--ease),border-color .4s var(--ease),padding-left .4s var(--ease);
 }
 .cv__list li span{
-  font-family:var(--sans);font-size:10px;font-weight:600;letter-spacing:.06em;color:var(--gold-ink);
-  padding-top:3px;font-feature-settings:"tnum" 1;
+  font-family:var(--serif);font-size:11.5px;font-weight:500;letter-spacing:.08em;color:var(--gold-ink);
+  padding-top:4px;font-feature-settings:"tnum" 1;
 }
-.cv__list li.is-key{color:var(--navy);font-weight:600}
+.cv__list li:hover{background:rgba(181,144,75,.055);border-bottom-color:rgba(181,144,75,.4)}
+.cv__list li.is-key{
+  color:var(--navy);font-weight:600;background:rgba(181,144,75,.07);
+  box-shadow:inset 2px 0 0 var(--gold);padding-left:14px;border-bottom-color:rgba(181,144,75,.45);
+}
+.cv__list li.is-key span{color:var(--gold-ink)}
+.pro__sign{
+  display:flex;align-items:baseline;justify-content:flex-end;gap:10px;
+  margin-top:30px;padding-top:20px;border-top:1px solid rgba(181,144,75,.32);
+  font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--muted);
+}
+.pro__sign b{font-family:var(--serif);font-size:17px;font-weight:600;letter-spacing:.05em;color:var(--navy);text-transform:none}
 
 /* =========================================================
    03 STRENGTH
@@ -597,37 +618,53 @@ body.menu-open .mnav{opacity:1;visibility:visible;transform:none}
    RESPONSIVE
    ========================================================= */
 @media (max-width:1180px) and (min-width:901px){
-  .hero__in{gap:36px}
+  .hero__copy{max-width:min(600px,calc(100vw - min(620px,50vw) - 106px))}
 }
 @media (min-width:901px) and (max-height:820px){
-  .hero__in{padding-top:calc(var(--hdr) + 18px);padding-bottom:22px;min-height:0}
-  .hero__portrait{max-width:calc((100vh - 250px) * .8211);margin:0 auto}
+  .hero__in{padding-top:calc(var(--hdr) + 22px);padding-bottom:0}
+  .hero__h{font-size:clamp(26px,3vw,42px)}
+  .kicker{margin-bottom:18px}
+  .hero__cta{margin-top:24px}
+  .hero__cv{margin-top:24px}
+  .hero__cv-list li{padding:7px 0}
 }
 @media (max-width:1080px){
   .nav{display:none}
   .hdr__tel{display:none}
   .burger{display:block;margin-left:auto}
   .mnav{display:flex}
-  .hero__in{grid-template-columns:minmax(0,1.06fr) minmax(0,.94fr);gap:40px}
 }
 @media (max-width:900px){
   :root{--hdr:66px;--bar:62px}
   .wrap{padding:0 22px}
   .hero__in{
-    grid-template-columns:1fr;gap:26px;
-    padding-top:calc(var(--hdr) + 26px);padding-bottom:40px;min-height:0;
+    display:flex;flex-direction:column;justify-content:space-between;gap:12px;
+    padding-top:calc(var(--hdr) + 16px);padding-bottom:0;min-height:calc(100svh - var(--bar));
   }
-  .hero__copy{order:1}
-  .hero__fig{order:2;display:grid;grid-template-columns:minmax(0,1fr);gap:0}
-  .hero__portrait{width:100%;max-width:326px;margin:0 auto}
-  .hero__cap{display:none}
-  .kicker{margin-bottom:16px;font-size:10.5px;letter-spacing:.2em}
-  .hero__h{font-size:clamp(23px,6.6vw,30px);line-height:1.44}
-  .hero__sub{margin-top:14px;font-size:14px;line-height:1.7;max-width:26em}
-  .hero__cta{display:grid;grid-template-columns:1.06fr .94fr;margin-top:20px;gap:8px}
+  .hero__copy{max-width:none}
+  .hero__fig{
+    position:relative;right:auto;bottom:auto;align-self:flex-end;
+    width:min(64%,260px);margin:0 -22px 0 0;
+  }
+  .hero__sign{
+    display:flex;position:absolute;left:22px;bottom:12px;z-index:2;
+    align-items:baseline;gap:8px;padding-top:9px;border-top:1px solid rgba(181,144,75,.45);
+    font-size:9.5px;letter-spacing:.2em;color:var(--muted);text-transform:uppercase;
+  }
+  .hero__sign b{font-family:var(--serif);font-size:15px;font-weight:600;letter-spacing:.05em;color:var(--navy);text-transform:none}
+  .kicker{margin-bottom:12px;font-size:10.5px;letter-spacing:.2em}
+  .hero__h{font-size:clamp(21px,5.9vw,25px);line-height:1.42}
+  .hero__sub{margin-top:10px;font-size:13px;line-height:1.62;max-width:24em}
+  .hero__cta{display:grid;grid-template-columns:1.06fr .94fr;margin-top:12px;gap:8px}
   .btn{height:50px;padding:0 20px;font-size:14px}
-  .hero__cta .btn{width:100%;padding:0 8px;font-size:13.5px;letter-spacing:-.01em;gap:7px}
+  .hero__cta .btn{width:100%;height:42px;padding:0 8px;font-size:12.5px;letter-spacing:-.01em;gap:7px}
   .hero__cta .btn svg{width:15px;height:15px}
+  .hero__cv{margin-top:14px;max-width:none}
+  .hero__cv-h{padding-bottom:7px}
+  .hero__cv-h b{font-size:12.5px}
+  .hero__cv-h small{font-size:7.5px;letter-spacing:.18em}
+  .hero__cv-list li{font-size:12px;padding:5px 0;grid-template-columns:17px 1fr;gap:8px;line-height:1.45}
+  .hero__cv-list li span{font-size:8px;padding-top:2px}
   [data-reveal="left"],[data-reveal="right"]{transform:translateY(24px)}
 
   .s{padding:clamp(56px,11vw,84px) 0}
@@ -642,12 +679,14 @@ body.menu-open .mnav{opacity:1;visibility:visible;transform:none}
   .emp__note{margin-top:22px;font-size:14px}
   .emp__fig{order:-1;width:100%}
 
-  .pro__grid{grid-template-columns:1fr;gap:28px}
-  .pro__fig{max-width:400px;margin:0 auto}
-  .pro__fig .ph{aspect-ratio:3/3.5}
-  .pro__fig::before{left:14px;right:-10px;top:14px;bottom:-14px}
-  .pro__name{margin-top:18px;justify-content:center;padding-left:0}
-  .pro__cols{grid-template-columns:1fr;gap:26px;margin-top:0}
+  .pro__grid{grid-template-columns:1fr;gap:38px;padding-top:22px}
+  .pro__grid::before{left:0;right:0;top:auto;bottom:auto;width:auto;height:1px;transform:none;
+    background:linear-gradient(90deg,rgba(181,144,75,.4),rgba(181,144,75,.08));display:none}
+  .cv__h{padding-bottom:13px}
+  .cv__h b{font-size:18px}
+  .cv__list li{font-size:14px;padding:12px 2px;grid-template-columns:28px 1fr;gap:12px}
+  .cv__list li.is-key{padding-left:10px}
+  .pro__sign{margin-top:24px;justify-content:flex-start}
 
   .str__grid{grid-template-columns:1fr;gap:22px}
   .str__fig{min-height:250px}
@@ -672,7 +711,7 @@ body.menu-open .mnav{opacity:1;visibility:visible;transform:none}
   .side{padding:20px}
 }
 @media (min-width:601px) and (max-width:900px){
-  .hero__portrait{max-width:380px}
+  .hero__fig{width:min(52%,340px)}
 }
 @media (max-width:420px){
   .hero__cta .btn{font-size:13px}
@@ -749,14 +788,27 @@ body.menu-open .mnav{opacity:1;visibility:visible;transform:none}
           카카오톡 상담
         </a>
       </div>
+
+      <div class="hero__cv fx d5">
+        <div class="hero__cv-h"><b>주요 약력</b><small>CAREER HIGHLIGHTS</small></div>
+        <ul class="hero__cv-list">
+          <li class="is-key"><span>01</span>김인규 법률사무소 대표변호사</li>
+          <li><span>02</span>법률사무소 중앙 대표변호사</li>
+          <li><span>03</span>법무법인 율림 소속변호사</li>
+          <li><span>04</span>대한변호사협회 채권, 추심 변호사회 변호사</li>
+          <li><span>05</span>경기도 안산시청 법률상담 변호사</li>
+          <li><span>06</span>성균관대학교 대학원 박사과정</li>
+        </ul>
+      </div>
     </div>
 
     <figure class="hero__fig fx d3">
       <div class="hero__portrait">
         <picture><source srcset="images/lawyer-cutout.webp" type="image/webp"><img src="images/lawyer-cutout.png" width="931" height="1134" alt="팔짱을 낀 김인규 대표변호사" fetchpriority="high"></picture>
       </div>
-      <figcaption class="hero__cap"><span>대표변호사</span><b>김인규</b></figcaption>
     </figure>
+
+    <p class="hero__sign"><span>대표변호사</span><b>김인규</b></p>
   </div>
 </section>
 
@@ -811,39 +863,31 @@ body.menu-open .mnav{opacity:1;visibility:visible;transform:none}
     </header>
 
     <div class="pro__grid">
-      <figure class="pro__fig" data-reveal="left">
-        <div class="ph"><img src="images/lawyer-profile.jpg" alt="김인규 대표변호사" loading="lazy" width="1365" height="2048"></div>
-        <figcaption class="pro__name"><span>대표변호사</span><b>김인규</b></figcaption>
-      </figure>
+      <div class="pro__col">
+        <div class="cv__h"><b>경력</b><small>CAREER 09</small></div>
+        <ul class="cv__list" data-stagger>
+          <li><span>01</span>경기도 안산시청 법률상담 변호사</li>
+          <li><span>02</span>경기도 광명시청 법률상담 변호사</li>
+          <li><span>03</span>경기도 시흥경찰서 민원상담 변호사</li>
+          <li><span>04</span>경기도 용인도시공사 자문변호사</li>
+          <li><span>05</span>주식회사 봄코리아 자문변호사</li>
+          <li><span>06</span>대한변호사협회 채권, 추심 변호사회 변호사</li>
+          <li><span>07</span>법무법인 율림 소속변호사</li>
+          <li><span>08</span>법률사무소 중앙 대표변호사</li>
+          <li class="is-key"><span>09</span>김인규 법률사무소 대표변호사</li>
+        </ul>
+      </div>
 
-      <div class="pro__body">
-        <div class="pro__cols">
-          <div data-reveal>
-            <div class="cv__h"><b>경력</b><small>CAREER 09</small></div>
-            <ul class="cv__list" data-stagger>
-              <li><span>01</span>경기도 안산시청 법률상담 변호사</li>
-              <li><span>02</span>경기도 광명시청 법률상담 변호사</li>
-              <li><span>03</span>경기도 시흥경찰서 민원상담 변호사</li>
-              <li><span>04</span>경기도 용인도시공사 자문변호사</li>
-              <li><span>05</span>주식회사 봄코리아 자문변호사</li>
-              <li><span>06</span>대한변호사협회 채권, 추심 변호사회 변호사</li>
-              <li><span>07</span>법무법인 율림 소속변호사</li>
-              <li><span>08</span>법률사무소 중앙 대표변호사</li>
-              <li class="is-key"><span>09</span>김인규 법률사무소 대표변호사</li>
-            </ul>
-          </div>
-
-          <div data-reveal style="--d:.1s">
-            <div class="cv__h"><b>학력</b><small>EDUCATION 05</small></div>
-            <ul class="cv__list" data-stagger>
-              <li><span>01</span>대원외국어고등학교</li>
-              <li><span>02</span>성균관대학교 법과대학 법학과</li>
-              <li><span>03</span>성균관대학교 대학원 석사과정</li>
-              <li><span>04</span>동아대학교 대학원 석사과정</li>
-              <li><span>05</span>성균관대학교 대학원 박사과정</li>
-            </ul>
-          </div>
-        </div>
+      <div class="pro__col">
+        <div class="cv__h"><b>학력</b><small>EDUCATION 05</small></div>
+        <ul class="cv__list" data-stagger>
+          <li><span>01</span>대원외국어고등학교</li>
+          <li><span>02</span>성균관대학교 법과대학 법학과</li>
+          <li><span>03</span>성균관대학교 대학원 석사과정</li>
+          <li><span>04</span>동아대학교 대학원 석사과정</li>
+          <li><span>05</span>성균관대학교 대학원 박사과정</li>
+        </ul>
+        <p class="pro__sign"><span>대표변호사</span><b>김인규</b></p>
       </div>
     </div>
   </div>
