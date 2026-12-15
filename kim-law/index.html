@@ -22,7 +22,6 @@
 <meta name="twitter:image" content="images/lawyer-cutout.png">
 <meta name="theme-color" content="#8FCFF0">
 <meta name="format-detection" content="telephone=no">
-<link rel="preload" as="image" href="images/lawyer-cutout.png" fetchpriority="high">
 <link rel="preload" as="font" type="font/woff2" href="fonts/Pretendard-Regular.woff2" crossorigin>
 <link rel="preload" as="font" type="font/woff2" href="fonts/Pretendard-Bold.woff2" crossorigin>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230C2A47'/%3E%3Ctext x='16' y='22' font-family='sans-serif' font-size='15' font-weight='700' fill='%23BEE4F7' text-anchor='middle'%3E%E9%87%91%3C/text%3E%3C/svg%3E">
@@ -290,6 +289,7 @@ body.menu-open .burger span:nth-child(3){transform:translateY(-7px) rotate(-45de
   position:relative;align-self:end;display:flex;justify-content:flex-end;align-items:flex-end;
   margin:0 -8px -1px 0;
 }
+.hero__figure picture{display:contents}
 .hero__figure img{
   width:100%;max-width:505px;height:auto;
   transform:translateZ(0);
@@ -837,7 +837,7 @@ body.menu-open .burger span:nth-child(3){transform:translateY(-7px) rotate(-45de
     </div>
 
     <figure class="hero__figure fx d4">
-      <img src="images/lawyer-cutout.png" width="931" height="1134" alt="팔짱을 낀 김인규 대표변호사" fetchpriority="high">
+      <picture><source srcset="images/lawyer-cutout.webp" type="image/webp"><img src="images/lawyer-cutout.png" width="931" height="1134" alt="팔짱을 낀 김인규 대표변호사" fetchpriority="high"></picture>
     </figure>
   </div>
 
