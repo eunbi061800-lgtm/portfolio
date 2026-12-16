@@ -7,18 +7,15 @@
 <title>도어릿 리뉴얼 시안 v2 | 홈페이지 제작 · 정찰제 30,000원부터</title>
 <meta name="description" content="하청·외주 없는 1인 웹 스튜디오 도어릿. 정찰제 30,000원부터, 월 유지비 0원 자체 코딩, 업종별 라이브 샘플 14종. 예상 비용 계산기와 무료 AI 노출 진단.">
 <meta name="theme-color" content="#0F172A">
-<meta property="og:title" content="도어릿 | 검색되고 문의 오는 홈페이지">
+<meta property="og:title" content="도어릿 | 거품은 빼고, 손님이 찾아오는 홈페이지">
 <meta property="og:description" content="정찰제 30,000원부터 · 업종별 라이브 샘플 14종 · 예상 비용 계산기 · 무료 AI 노출 진단">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23FACC15'/%3E%3Crect x='14' y='7' width='4' height='18' rx='2' fill='%230F172A'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.css">
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/fonts-archive/Paperlogy/Paperlogy.css">
-<link rel="preload" as="font" type="font/woff2" crossorigin href="https://cdn.jsdelivr.net/gh/fonts-archive/Paperlogy/Paperlogy-8ExtraBold.woff2">
-<link rel="preload" as="font" type="font/woff2" crossorigin href="https://cdn.jsdelivr.net/gh/fonts-archive/Paperlogy/Paperlogy-7Bold.woff2">
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/fonts-archive/GmarketSans/GmarketSans.css">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/wanteddev/wanted-sans@v1.0.3/packages/wanted-sans/fonts/webfonts/variable/split/WantedSansVariable.min.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap">
 <style>
 /* ========== 0. BASE ========== */
 :root{
@@ -41,10 +38,10 @@
   --radius-s:12px;
   --radius-m:18px;
   --radius-l:26px;
-  --font:'Pretendard Variable',Pretendard,'SUITE Variable',SUITE,-apple-system,BlinkMacSystemFont,'Apple SD Gothic Neo','Malgun Gothic',sans-serif;
-  --font-disp:'Paperlogy','Pretendard Variable',Pretendard,-apple-system,BlinkMacSystemFont,'Apple SD Gothic Neo','Malgun Gothic',sans-serif;
-  --font-en:'Space Grotesk','Paperlogy','Pretendard Variable',Pretendard,sans-serif;
-  --font-soft:'Gmarket Sans','Pretendard Variable',Pretendard,sans-serif;
+  --font:'Wanted Sans Variable','Pretendard Variable',Pretendard,-apple-system,BlinkMacSystemFont,'Apple SD Gothic Neo','Malgun Gothic',sans-serif;
+  --font-disp:'Wanted Sans Variable','Pretendard Variable',Pretendard,-apple-system,BlinkMacSystemFont,'Apple SD Gothic Neo','Malgun Gothic',sans-serif;
+  --font-en:'Plus Jakarta Sans','Space Grotesk','Wanted Sans Variable',sans-serif;
+  --font-soft:'Wanted Sans Variable','Pretendard Variable',Pretendard,sans-serif;
   --shadow-m:0 18px 44px rgba(15,23,42,.10);
   --shadow-l:0 34px 90px rgba(8,14,26,.34);
   --ease:cubic-bezier(.22,1,.36,1);
@@ -69,9 +66,8 @@ strong,b{font-weight:700}
 .sec>.wrap{position:relative;z-index:2}
 .sec::before,.sec::after{pointer-events:none}
 .sec-inner{position:relative;z-index:2;padding:clamp(56px,7vw,96px) 0 clamp(64px,8vw,110px)}
-.band{position:relative;z-index:1;height:clamp(88px,10vw,136px)}
-.band--tall{height:clamp(128px,15vw,204px)}
-.band--to-yellow{background:linear-gradient(180deg,#0B1120 0%,#4B3F10 46%,#D9A812 80%,var(--yellow) 100%)}
+.band{position:relative;z-index:1;height:clamp(76px,8.5vw,116px);background:none}
+.band--tall{height:clamp(96px,11vw,152px)}
 
 /* ---------- density helpers: big section numeral, dot fields ---------- */
 .sec-mark{
@@ -123,8 +119,8 @@ strong,b{font-weight:700}
 .eyebrow.on-light{color:var(--amber)}
 .eyebrow.on-ink{color:rgba(15,23,42,.62)}
 h2.h2{
-  margin:0 0 16px;font-family:var(--font-disp);font-size:clamp(30px,4vw,50px);line-height:1.19;
-  font-weight:800;letter-spacing:-.042em;
+  margin:0 0 16px;font-family:var(--font-disp);font-size:clamp(30px,4vw,50px);line-height:1.15;
+  font-weight:800;letter-spacing:-.035em;
 }
 h3,h4,.pcard h3,.step-head h3,.seo-card h3,.calc h3,.geo-card h3,.aidemo .ad-copy h3,.faq-q{font-family:var(--font-disp);letter-spacing:-.035em}
 .lede{margin:0;font-size:clamp(14.5px,1.3vw,16.5px);line-height:1.78;color:var(--ink-2);max-width:46em;letter-spacing:-.006em}
@@ -265,7 +261,7 @@ h3,h4,.pcard h3,.step-head h3,.seo-card h3,.calc h3,.geo-card h3,.aidemo .ad-cop
 @keyframes tagPulse{0%,100%{box-shadow:0 0 0 4px rgba(250,204,21,.16)}50%{box-shadow:0 0 0 8px rgba(250,204,21,.04)}}
 .hero h1{
   margin:0 0 24px;color:#fff;font-family:var(--font-disp);
-  font-size:clamp(33px,5vw,64px);line-height:1.13;font-weight:800;letter-spacing:-.048em;
+  font-size:clamp(34px,4.9vw,62px);line-height:1.15;font-weight:800;letter-spacing:-.035em;
 }
 .hline{display:block;overflow:hidden;padding-bottom:.1em;margin-bottom:-.1em}
 .hline>span{display:block;transform:translateY(118%);opacity:0;animation:lineUp 1.05s var(--ease) forwards;animation-delay:calc(var(--i) * .14s + .1s)}
@@ -371,12 +367,14 @@ h3,h4,.pcard h3,.step-head h3,.seo-card h3,.calc h3,.geo-card h3,.aidemo .ad-cop
   to{background-position:8% -4%,92% 6%}
 }
 .facts-marquee{
-  position:absolute;left:0;right:0;top:clamp(30px,5vw,64px);z-index:0;overflow:hidden;
-  pointer-events:none;user-select:none;
+  position:absolute;left:0;right:0;top:0;height:clamp(96px,11vw,152px);z-index:0;overflow:hidden;
+  display:flex;align-items:center;pointer-events:none;user-select:none;
+  -webkit-mask-image:linear-gradient(90deg,transparent,#000 12%,#000 88%,transparent);
+  mask-image:linear-gradient(90deg,transparent,#000 12%,#000 88%,transparent);
 }
 .facts-marquee div{
   display:flex;gap:40px;white-space:nowrap;width:max-content;
-  font-family:var(--font-disp);font-size:clamp(58px,11vw,150px);font-weight:800;letter-spacing:-.05em;
+  font-family:var(--font-disp);font-size:clamp(40px,5.4vw,72px);font-weight:800;letter-spacing:-.045em;
   color:rgba(15,23,42,.055);line-height:1;
   animation:marquee 42s linear infinite;
 }
@@ -414,8 +412,7 @@ h3,h4,.pcard h3,.step-head h3,.seo-card h3,.calc h3,.geo-card h3,.aidemo .ad-cop
 
 /* ========== 5. PORTFOLIO ========== */
 .portfolio{background:var(--charcoal);color:#fff}
-.portfolio-band{background:linear-gradient(180deg,var(--yellow) 0%,#A3830C 38%,#32342A 70%,var(--charcoal) 100%)}
-.portfolio-band.band--tall{height:clamp(150px,19vw,252px)}
+
 .portfolio::before{
   content:"";position:absolute;z-index:0;width:900px;height:900px;left:-320px;top:30%;border-radius:50%;
   background:radial-gradient(circle,rgba(250,204,21,.10),transparent 62%);
@@ -703,8 +700,7 @@ html.pfmodal-open,html.pfmodal-open body{overflow:hidden}
 
 /* ========== 7. PRICING ========== */
 .pricing{background:var(--warm);color:var(--ink)}
-.pricing-band{background:linear-gradient(180deg,var(--charcoal) 0%,#1B2333 44%,#8C95A6 82%,var(--warm) 100%)}
-.pricing-band.band--tall{height:clamp(110px,13vw,164px)}
+
 .price-row{display:grid;grid-template-columns:repeat(5,1fr);gap:11px;margin-top:clamp(28px,4vw,44px)}
 .pcard-p{
   position:relative;display:flex;flex-direction:column;padding:20px 18px;border-radius:18px;
@@ -802,8 +798,7 @@ html.pfmodal-open,html.pfmodal-open body{overflow:hidden}
   background-repeat:no-repeat;
   color:#fff;
 }
-.geo-band{background:linear-gradient(180deg,var(--warm) 0%,#9AA6B8 38%,#2B3550 74%,var(--navy) 100%)}
-.geo-band.band--tall{height:clamp(96px,11vw,140px)}
+
 
 .geo-grid{display:grid;grid-template-columns:1.02fr .98fr;gap:clamp(26px,4vw,56px);align-items:start}
 .geo .h2{max-width:16em}
@@ -847,8 +842,7 @@ html.pfmodal-open,html.pfmodal-open body{overflow:hidden}
 
 /* ========== 9. SEO / FAQ (white) ========== */
 .seo{background:#fff;color:var(--ink)}
-.seo-band{background:linear-gradient(180deg,var(--navy) 0%,#2A3550 46%,#B9C4D4 84%,#fff 100%)}
-.seo-band.band--tall{height:clamp(96px,11vw,140px)}
+
 .seo-cards{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:clamp(26px,3.6vw,38px) 0 clamp(34px,5vw,54px)}
 .seo-card{padding:22px 20px;border-radius:18px;border:1px solid var(--line);background:var(--warm);transition:transform .3s var(--ease),box-shadow .3s}
 .seo-card:hover{transform:translateY(-4px);box-shadow:var(--shadow-m)}
@@ -974,12 +968,12 @@ html.pfmodal-open,html.pfmodal-open body{overflow:hidden}
   .totop{right:16px;bottom:84px;bottom:calc(84px + env(safe-area-inset-bottom,0px));width:44px;height:44px}
 }
 @media (max-width:420px){
-  .hero h1{font-size:28px;line-height:1.28;letter-spacing:-.038em}
+  .hero h1{font-size:28px;line-height:1.2;letter-spacing:-.035em}
   .float-chip--a{display:none}
 }
 @media (max-width:640px){
-  .hero h1{line-height:1.4}
-  .hline{padding-bottom:.12em;margin-bottom:0}
+  .hero h1{line-height:1.2}
+  .hline{padding-bottom:.14em;margin-bottom:-.02em}
   .hero__lines{display:none}
 }
 @media (prefers-reduced-motion:reduce){
@@ -1034,11 +1028,11 @@ html.pfmodal-open,html.pfmodal-open body{overflow:hidden}
       <div class="hero-copy">
         <span class="hero-tag"><i></i>하청·외주 없는 1인 웹 스튜디오</span>
         <h1>
-          <span class="hline" style="--i:0"><span>만들고 끝이 아니라,</span></span>
-          <span class="hline" style="--i:1"><span><em>검색되고 문의 오는</em></span></span>
-          <span class="hline" style="--i:2"><span>홈페이지</span></span>
+          <span class="hline" style="--i:0"><span>거품은 빼고,</span></span>
+          <span class="hline" style="--i:1"><span><em>손님이 찾아오는</em></span></span>
+          <span class="hline" style="--i:2"><span>홈페이지.</span></span>
         </h1>
-        <p class="sub">기획서 없어도 됩니다. 업종 맞춤 설계부터 검색 등록까지, 대표가 1:1로 직접 만듭니다. 정찰제 30,000원부터.</p>
+        <p class="sub">1섹션 3만 원부터 10패이지까지 정찰제. 기획서 없어도 1:1로 맞춰, 검색 등록까지 한 번에 끝냅니다.</p>
         <div class="hero-cta">
           <a class="btn btn--yellow" href="#pricing">예상 비용 계산하기
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M13 6l6 6-6 6" stroke-linecap="round" stroke-linejoin="round"/></svg>
@@ -1691,7 +1685,7 @@ html.pfmodal-open,html.pfmodal-open body{overflow:hidden}
       <div class="f-top">
         <div>
           <div class="f-brand"><span class="logo-mark"></span>DOORLIT</div>
-          <p>만들고 끝이 아니라, 검색되고 문의 오는 홈페이지.<br>하청·외주 없는 1인 웹 스튜디오 도어릿입니다.</p>
+          <p>거품은 빼고, 손님이 찾아오는 홈페이지.<br>하청·외주 없는 1인 웹 스튜디오 도어릿입니다.</p>
         </div>
         <div class="f-links">
           <a href="#portfolio">포트폴리오</a>
@@ -1869,8 +1863,7 @@ html.pfmodal-open,html.pfmodal-open body{overflow:hidden}
   function updateHeader(){
     var y = window.pageYOffset + 34, theme = 'dark';
     for (var i=0;i<themed.length;i++){
-      var band = themed[i].querySelector('.band');
-      var pt = themed[i].offsetTop + (band ? band.offsetHeight * 0.5 : 0);
+      var pt = themed[i].offsetTop;
       if (pt <= y) theme = themed[i].getAttribute('data-nav-theme');
     }
     if (header.getAttribute('data-theme') !== theme) header.setAttribute('data-theme', theme);
