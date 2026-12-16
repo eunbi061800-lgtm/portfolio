@@ -22,7 +22,7 @@ f.addEventListener('load', function(){
   }
   w.scrollTo(0, y);
 });
-f.src = 'index.html';
+f.src = 'index.html' + (q.get('v') ? '?cv=' + q.get('v') : '');
 </script>
 </body>
 </html>
