@@ -467,8 +467,8 @@ h3,h4,.pcard h3,.step-head h3,.seo-card h3,.calc h3,.geo-card h3,.aidemo .ad-cop
 .pcard--more:hover{transform:none;box-shadow:none;border-color:rgba(250,204,21,.45)}
 .pcard--more::before{display:none}
 .pcard-more{
-  display:flex;flex-direction:column;align-items:flex-start;justify-content:center;gap:8px;width:100%;height:100%;
-  min-height:180px;padding:26px 24px;text-align:left;color:#fff;
+  display:flex;flex-direction:column;align-items:flex-start;justify-content:flex-start;gap:8px;width:100%;height:100%;
+  min-height:180px;padding:28px 24px 24px;text-align:left;color:#fff;
   transition:background-color .3s var(--ease);
 }
 .pcard-more:hover{background:rgba(250,204,21,.055)}
@@ -480,8 +480,10 @@ h3,h4,.pcard h3,.step-head h3,.seo-card h3,.calc h3,.geo-card h3,.aidemo .ad-cop
 .pcard-more:hover .pm-plus{transform:rotate(90deg)}
 .pcard-more strong{font-family:var(--font-disp);font-size:16.5px;font-weight:700;letter-spacing:-.03em}
 .pcard-more small{font-size:12.5px;line-height:1.65;color:rgba(255,255,255,.55)}
-.pm-link{margin-top:16px;font-size:12.5px;font-weight:700;color:var(--yellow);display:inline-flex;align-items:center;gap:6px}
+.pm-link{margin-top:auto;padding-top:18px;font-size:12.5px;font-weight:700;color:var(--yellow);display:inline-flex;align-items:center;gap:6px}
 .pm-cats{display:flex;flex-wrap:wrap;gap:6px;margin-top:2px}
+.pm-count{margin-top:2px;font-family:var(--font-en);font-size:34px;font-weight:700;letter-spacing:-.05em;line-height:1;color:rgba(255,255,255,.14)}
+.pm-count small{font-family:var(--font-body,inherit);font-size:11px;letter-spacing:.14em;margin-left:4px;color:rgba(255,255,255,.3)}
 .pm-cats span{padding:5px 10px;border-radius:999px;border:1px solid rgba(255,255,255,.15);background:rgba(255,255,255,.03);font-size:11px;font-weight:600;color:rgba(255,255,255,.6)}
 .pcard--more span.pm-arrow{font-family:var(--font-en)}
 .pgrid[data-n="1"] .pcard--more{grid-column:span 2}
@@ -1159,6 +1161,7 @@ h3,h4,.pcard h3,.step-head h3,.seo-card h3,.calc h3,.geo-card h3,.aidemo .ad-cop
           <strong>다른 업종도 같은 방식으로</strong>
           <small>탭을 누르면 업종별로만 보이고, 필요할 때만 전체로 펼칩니다.</small>
           <span class="pm-cats"><span>음식·카페</span><span>인테리어</span><span>교육</span><span>세무</span><span>펫살롱</span><span>+9</span></span>
+          <span class="pm-count">14<small>LIVE SAMPLES</small></span>
           <span class="pm-link">전체 6종 펼쳐 보기 <span class="pm-arrow" aria-hidden="true">→</span></span>
         </button>
       </article>
