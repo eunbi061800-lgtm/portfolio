@@ -14,8 +14,8 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.css">
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/wanteddev/wanted-sans@v1.0.3/packages/wanted-sans/fonts/webfonts/variable/split/WantedSansVariable.min.css">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/sun-typeface/SUIT@2/fonts/variable/woff2/SUIT-Variable.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap">
 <style>
 /* ========== 0. BASE ========== */
 :root{
@@ -38,10 +38,11 @@
   --radius-s:12px;
   --radius-m:18px;
   --radius-l:26px;
-  --font:'Wanted Sans Variable','Pretendard Variable',Pretendard,-apple-system,BlinkMacSystemFont,'Apple SD Gothic Neo','Malgun Gothic',sans-serif;
-  --font-disp:'Wanted Sans Variable','Pretendard Variable',Pretendard,-apple-system,BlinkMacSystemFont,'Apple SD Gothic Neo','Malgun Gothic',sans-serif;
-  --font-en:'Plus Jakarta Sans','Space Grotesk','Wanted Sans Variable',sans-serif;
-  --font-soft:'Wanted Sans Variable','Pretendard Variable',Pretendard,sans-serif;
+  --font:'SUIT Variable','Pretendard Variable',Pretendard,-apple-system,BlinkMacSystemFont,'Apple SD Gothic Neo','Malgun Gothic',sans-serif;
+  --font-disp:'SUIT Variable','Pretendard Variable',Pretendard,-apple-system,BlinkMacSystemFont,'Apple SD Gothic Neo','Malgun Gothic',sans-serif;
+  --font-en:'Plus Jakarta Sans','SUIT Variable','Pretendard Variable',sans-serif;
+  --font-serif:'Instrument Serif','SUIT Variable',Georgia,serif;
+  --font-soft:'SUIT Variable','Pretendard Variable',Pretendard,sans-serif;
   --shadow-m:0 18px 44px rgba(15,23,42,.10);
   --shadow-l:0 34px 90px rgba(8,14,26,.34);
   --ease:cubic-bezier(.22,1,.36,1);
@@ -71,9 +72,9 @@ strong,b{font-weight:700}
 
 /* ---------- density helpers: big section numeral, dot fields ---------- */
 .sec-mark{
-  position:absolute;right:0;top:-6px;z-index:1;pointer-events:none;user-select:none;
-  font-family:var(--font-en);font-weight:700;font-size:clamp(56px,8.4vw,122px);
-  line-height:.76;letter-spacing:-.055em;color:rgba(255,255,255,.07);
+  position:absolute;right:2px;top:-14px;z-index:1;pointer-events:none;user-select:none;
+  font-family:var(--font-serif);font-style:italic;font-weight:400;font-size:clamp(64px,9.4vw,136px);
+  line-height:.76;letter-spacing:-.02em;color:rgba(255,255,255,.08);
 }
 .sec-mark--light{color:rgba(15,23,42,.055)}
 .sec-mark--yellow{color:rgba(15,23,42,.09)}
@@ -118,6 +119,10 @@ strong,b{font-weight:700}
 .eyebrow::after{content:"";width:4px;height:4px;border-radius:50%;background:currentColor;opacity:.5}
 .eyebrow.on-light{color:var(--amber)}
 .eyebrow.on-ink{color:rgba(15,23,42,.62)}
+.eyebrow i{
+  font-family:var(--font-serif);font-style:italic;font-weight:400;font-size:1.72em;line-height:.8;
+  letter-spacing:0;text-transform:none;margin-left:-3px;margin-right:1px;padding-bottom:.06em;
+}
 h2.h2{
   margin:0 0 16px;font-family:var(--font-disp);font-size:clamp(30px,4vw,50px);line-height:1.15;
   font-weight:800;letter-spacing:-.035em;
@@ -164,8 +169,13 @@ h3,h4,.pcard h3,.step-head h3,.seo-card h3,.calc h3,.geo-card h3,.aidemo .ad-cop
 .tlink:hover{gap:11px;opacity:.75}
 
 /* reveal */
-.rv{opacity:0;transform:translateY(20px);transition:opacity .7s var(--ease),transform .7s var(--ease)}
+.rv{opacity:0;transform:translateY(38px) scale(.985);will-change:transform,opacity;
+  transition:opacity .78s cubic-bezier(.16,1,.3,1),transform .92s cubic-bezier(.16,1,.3,1)}
 .rv.in{opacity:1;transform:none}
+/* scroll progress */
+.spbar{position:fixed;left:0;right:0;top:0;height:2px;z-index:130;pointer-events:none;
+  transform-origin:0 50%;transform:scaleX(0);
+  background:linear-gradient(90deg,#FACC15,#FDE68A 58%,#fff);box-shadow:0 0 14px rgba(250,204,21,.55)}
 
 /* ========== 2. HEADER ========== */
 .site-header{
@@ -178,7 +188,7 @@ h3,h4,.pcard h3,.step-head h3,.seo-card h3,.calc h3,.geo-card h3,.aidemo .ad-cop
 .site-header.is-stuck{background:rgba(255,255,255,.87);backdrop-filter:blur(16px) saturate(1.4);border-bottom-color:rgba(15,23,42,.08);box-shadow:0 8px 30px rgba(15,23,42,.06);color:var(--ink)}
 .site-header.is-stuck[data-theme="dark"]{background:rgba(10,17,30,.72);border-bottom-color:rgba(255,255,255,.08);color:#fff;box-shadow:0 8px 30px rgba(0,0,0,.25)}
 .hd{display:flex;align-items:center;gap:22px;height:68px}
-.brand{display:flex;align-items:center;gap:10px;font-family:var(--font-disp);font-size:16px;font-weight:800;letter-spacing:.14em}
+.brand{display:flex;align-items:center;gap:10px;font-family:var(--font-en);font-size:16px;font-weight:800;letter-spacing:.16em}
 .logo-mark{
   width:26px;height:26px;border-radius:8px;flex:none;position:relative;
   background:linear-gradient(145deg,#FFD836,#F5B207);
@@ -228,11 +238,9 @@ h3,h4,.pcard h3,.step-head h3,.seo-card h3,.calc h3,.geo-card h3,.aidemo .ad-cop
 @keyframes gridPan{from{background-position:0 0,0 0}to{background-position:118px 0,0 118px}}
 .hero__beam{position:absolute;border-radius:50%;filter:blur(30px);mix-blend-mode:screen;will-change:transform,opacity}
 .hero__beam--1{left:48%;top:-28%;width:380px;height:600px;background:linear-gradient(122deg,rgba(250,204,21,.22),rgba(250,204,21,0) 68%);transform:rotate(-16deg);animation:beamA 17s ease-in-out infinite}
-.hero__beam--2{left:12%;top:-20%;width:300px;height:540px;background:linear-gradient(118deg,rgba(96,165,250,.18),rgba(96,165,250,0) 70%);transform:rotate(13deg);animation:beamB 22s ease-in-out infinite}
-.hero__beam--3{right:-8%;bottom:-26%;width:460px;height:460px;background:radial-gradient(circle,rgba(250,204,21,.16),transparent 66%);animation:beamC 19s ease-in-out infinite}
+.hero__beam--2{left:12%;top:-20%;width:300px;height:540px;background:linear-gradient(118deg,rgba(96,165,250,.16),rgba(96,165,250,0) 70%);transform:rotate(13deg);animation:beamB 22s ease-in-out infinite}
 @keyframes beamA{0%,100%{transform:rotate(-16deg) translate3d(0,0,0);opacity:.42}50%{transform:rotate(-12deg) translate3d(-42px,32px,0);opacity:.78}}
 @keyframes beamB{0%,100%{transform:rotate(13deg) translate3d(0,0,0);opacity:.34}50%{transform:rotate(16deg) translate3d(36px,26px,0);opacity:.62}}
-@keyframes beamC{0%,100%{transform:translate3d(0,0,0) scale(1)}50%{transform:translate3d(-30px,-24px,0) scale(1.09)}}
 .hero__lines{position:absolute;inset:0}
 .hero__lines i{position:absolute;top:-12%;width:1px;height:124%;background:linear-gradient(180deg,transparent,rgba(250,204,21,.6),rgba(250,204,21,0));opacity:0;animation:lineDrift 9s linear infinite}
 .hero__lines i:nth-child(1){left:25%}
@@ -241,7 +249,7 @@ h3,h4,.pcard h3,.step-head h3,.seo-card h3,.calc h3,.geo-card h3,.aidemo .ad-cop
 @keyframes lineDrift{0%{transform:translateY(-16%) scaleY(.86);opacity:0}28%{opacity:.6}100%{transform:translateY(16%) scaleY(1);opacity:0}}
 .hero__glow{
   position:absolute;z-index:0;width:760px;height:760px;right:-180px;top:-260px;border-radius:50%;
-  background:radial-gradient(circle,rgba(250,204,21,.20),rgba(250,204,21,0) 62%);
+  background:radial-gradient(circle,rgba(250,204,21,.15),rgba(250,204,21,0) 62%);
   filter:blur(10px);animation:float 14s ease-in-out infinite;
 }
 .hero__glow--2{
@@ -269,6 +277,12 @@ h3,h4,.pcard h3,.step-head h3,.seo-card h3,.calc h3,.geo-card h3,.aidemo .ad-cop
 .hero h1 em{
   font-style:normal;position:relative;display:inline-block;color:var(--yellow);white-space:nowrap;
 }
+.type-text{display:inline-block;min-height:1em;vertical-align:bottom}
+.type-cursor{
+  display:inline-block;width:.06em;min-width:3px;height:.84em;margin-left:.08em;border-radius:2px;vertical-align:-.06em;
+  background:var(--yellow);box-shadow:0 0 18px rgba(250,204,21,.6);animation:caretBlink .84s steps(2) infinite;
+}
+@keyframes caretBlink{0%,49%{opacity:1}50%,100%{opacity:0}}
 .hero h1 em::after{
   content:"";position:absolute;left:0;right:0;bottom:-.01em;height:.12em;border-radius:99px;
   background:linear-gradient(100deg,rgba(250,204,21,.92) 0%,rgba(250,204,21,.34) 42%,rgba(255,255,255,.95) 52%,rgba(250,204,21,.34) 62%,rgba(250,204,21,.92) 100%);
@@ -288,11 +302,7 @@ h3,h4,.pcard h3,.step-head h3,.seo-card h3,.calc h3,.geo-card h3,.aidemo .ad-cop
 
 /* hero visual */
 .hero-visual{position:relative;padding:10px 0 54px 22px}
-.hero-visual::before{
-  content:"";position:absolute;inset:-8% -14% 0 -16%;z-index:0;
-  background:radial-gradient(circle at 58% 48%,rgba(250,204,21,.17),transparent 62%);
-  filter:blur(8px);animation:float 17s ease-in-out infinite;
-}
+.hero-visual::before{display:none}
 .hero-visual::after{
   content:"";position:absolute;right:-7%;top:-9%;width:172px;height:172px;border-radius:50%;
   border:1px dashed rgba(250,204,21,.3);z-index:1;opacity:.7;animation:spinSlow 46s linear infinite;
@@ -332,7 +342,7 @@ h3,h4,.pcard h3,.step-head h3,.seo-card h3,.calc h3,.geo-card h3,.aidemo .ad-cop
 .hero-scroll{
   position:absolute;left:50%;bottom:16px;transform:translateX(-50%);z-index:3;
   display:flex;flex-direction:column;align-items:center;gap:7px;
-  font-family:var(--font-en);font-size:10px;letter-spacing:.34em;color:rgba(255,255,255,.34);text-transform:uppercase;
+  font-family:var(--font-serif);font-style:italic;font-size:15px;letter-spacing:.02em;color:rgba(255,255,255,.42);
 }
 .hero-scroll i{display:block;width:1px;height:34px;background:linear-gradient(180deg,rgba(255,255,255,.42),transparent);animation:drop 2.2s var(--ease) infinite}
 @keyframes drop{0%{transform:scaleY(.2);transform-origin:top;opacity:0}40%{opacity:1}100%{transform:scaleY(1);transform-origin:top;opacity:0}}
@@ -360,6 +370,7 @@ h3,h4,.pcard h3,.step-head h3,.seo-card h3,.calc h3,.geo-card h3,.aidemo .ad-cop
     radial-gradient(40% 34% at 90% 72%,rgba(245,158,11,.34),transparent 66%);
   background-repeat:no-repeat;
   color:var(--navy);
+  padding-bottom:clamp(56px,7vw,96px);
   animation:sheenBg 20s ease-in-out infinite alternate;
 }
 @keyframes sheenBg{
@@ -367,16 +378,16 @@ h3,h4,.pcard h3,.step-head h3,.seo-card h3,.calc h3,.geo-card h3,.aidemo .ad-cop
   to{background-position:8% -4%,92% 6%}
 }
 .facts-marquee{
-  position:absolute;left:0;right:0;top:0;height:clamp(96px,11vw,152px);z-index:0;overflow:hidden;
+  position:relative;z-index:1;height:clamp(88px,10vw,136px);overflow:hidden;
   display:flex;align-items:center;pointer-events:none;user-select:none;
-  -webkit-mask-image:linear-gradient(90deg,transparent,#000 12%,#000 88%,transparent);
-  mask-image:linear-gradient(90deg,transparent,#000 12%,#000 88%,transparent);
+  -webkit-mask-image:linear-gradient(90deg,transparent,#000 10%,#000 90%,transparent);
+  mask-image:linear-gradient(90deg,transparent,#000 10%,#000 90%,transparent);
 }
 .facts-marquee div{
-  display:flex;gap:40px;white-space:nowrap;width:max-content;
-  font-family:var(--font-disp);font-size:clamp(40px,5.4vw,72px);font-weight:800;letter-spacing:-.045em;
-  color:rgba(15,23,42,.055);line-height:1;
-  animation:marquee 42s linear infinite;
+  display:flex;align-items:center;gap:clamp(20px,2.6vw,38px);white-space:nowrap;width:max-content;
+  font-family:var(--font-disp);font-size:clamp(30px,3.7vw,54px);font-weight:800;letter-spacing:-.03em;
+  color:rgba(15,23,42,.085);line-height:1.1;
+  animation:marquee 46s linear infinite;
 }
 @keyframes marquee{from{transform:translateX(0)}to{transform:translateX(-50%)}}
 .facts .wrap{position:relative;z-index:2}
@@ -391,7 +402,9 @@ h3,h4,.pcard h3,.step-head h3,.seo-card h3,.calc h3,.geo-card h3,.aidemo .ad-cop
 .facts-grid li+li{padding-left:26px}
 .facts-grid li:last-child{border-right:0}
 .f-label{display:block;font-family:var(--font-en);font-size:11.5px;font-weight:600;letter-spacing:.2em;text-transform:uppercase;color:rgba(15,23,42,.58);margin-bottom:14px}
-.f-num{display:block;font-family:var(--font-disp);font-size:clamp(34px,4.6vw,58px);font-weight:800;letter-spacing:-.055em;line-height:1.05;font-variant-numeric:tabular-nums;margin-bottom:12px;white-space:nowrap}
+.f-num{display:block;font-family:var(--font-en);font-size:clamp(34px,4.6vw,58px);font-weight:800;letter-spacing:-.055em;line-height:1.05;font-variant-numeric:tabular-nums;margin-bottom:12px;white-space:nowrap;transform-origin:left center}
+.f-num.done{animation:numPop .5s cubic-bezier(.34,1.56,.64,1)}
+@keyframes numPop{0%{transform:scale(1)}42%{transform:scale(1.065)}100%{transform:scale(1)}}
 .f-num small{font-family:var(--font-disp);font-size:.38em;font-weight:600;letter-spacing:0;margin-left:2px}
 .facts-grid p{margin:0;font-size:13.5px;line-height:1.6;color:rgba(15,23,42,.66);max-width:20em}
 .facts-foot{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:14px;margin-top:26px}
@@ -473,7 +486,7 @@ h3,h4,.pcard h3,.step-head h3,.seo-card h3,.calc h3,.geo-card h3,.aidemo .ad-cop
 .pcard h3{margin:0 0 6px;font-size:18.5px;font-weight:800;letter-spacing:-.035em;color:#fff}
 .pcard-desc{margin:0 0 14px;font-size:13px;line-height:1.55;color:rgba(255,255,255,.55);min-height:2.9em}
 .pcard-foot{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-top:auto;padding-top:12px;border-top:1px solid rgba(255,255,255,.09)}
-.pcard-foot .price{font-family:var(--font-disp);font-size:15.5px;font-weight:800;letter-spacing:-.03em;color:var(--yellow);font-variant-numeric:tabular-nums}
+.pcard-foot .price{font-family:var(--font-en);font-size:15.5px;font-weight:800;letter-spacing:-.03em;color:var(--yellow);font-variant-numeric:tabular-nums}
 .pcard-foot .plan{font-family:var(--font-en);font-size:11px;letter-spacing:.04em;color:rgba(255,255,255,.44)}
 @media (max-width:960px){
   .pf-showcase{grid-template-columns:repeat(2,minmax(0,1fr))}
@@ -536,7 +549,7 @@ html.pfmodal-open,html.pfmodal-open body{overflow:hidden}
 .pfmodal__grid{margin-top:clamp(16px,2vw,22px)}
 
 .pfrest{margin-top:clamp(26px,3.4vw,40px);padding-top:clamp(22px,2.6vw,30px);border-top:1px solid rgba(255,255,255,.1)}
-.pfrest__kicker{margin:0 0 8px;font-family:var(--font-en);font-size:10.5px;font-weight:600;letter-spacing:.18em;color:var(--yellow)}
+.pfrest__kicker{margin:0 0 8px;font-family:var(--font-serif);font-style:italic;font-weight:400;font-size:15px;letter-spacing:.02em;color:var(--yellow)}
 .pfrest__head h3{margin:0 0 6px;font-size:clamp(18px,2vw,22px);font-weight:800;letter-spacing:-.03em;color:#fff}
 .pfrest__head p{margin:0;font-size:13px;line-height:1.65;color:rgba(255,255,255,.55)}
 .pfrest__list{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin:16px 0 0;padding:0;list-style:none}
@@ -599,7 +612,7 @@ html.pfmodal-open,html.pfmodal-open body{overflow:hidden}
 }
 .bubble.a{align-self:flex-start;background:rgba(255,255,255,.10);color:rgba(255,255,255,.9);border-bottom-left-radius:4px}
 .bubble.b{align-self:flex-end;background:var(--yellow);color:var(--navy);font-weight:600;border-bottom-right-radius:4px}
-.scene.play .bubble{animation:bubbleIn .55s var(--ease) forwards;animation-delay:var(--d)}
+.scene.play .bubble{animation:bubbleIn .5s cubic-bezier(.34,1.44,.64,1) forwards;animation-delay:var(--d)}
 @keyframes bubbleIn{to{opacity:1;transform:none}}
 .memo{margin-top:14px;padding:12px;border-radius:12px;border:1px dashed rgba(250,204,21,.34);background:rgba(250,204,21,.05)}
 .memo-t{font-size:10px;font-weight:800;letter-spacing:.2em;color:rgba(250,204,21,.8);margin:0 0 9px}
@@ -608,7 +621,7 @@ html.pfmodal-open,html.pfmodal-open body{overflow:hidden}
   padding:5px 10px;border-radius:6px;background:rgba(255,255,255,.08);color:#fff;
   font-size:11px;font-weight:700;opacity:0;transform:translateY(6px);
 }
-.scene.play .memo-chips span{animation:bubbleIn .45s var(--ease) forwards;animation-delay:var(--d)}
+.scene.play .memo-chips span{animation:bubbleIn .42s cubic-bezier(.34,1.44,.64,1) forwards;animation-delay:var(--d)}
 .memo-chips small{font-size:10.5px;color:rgba(255,255,255,.4);margin-left:2px;font-weight:500}
 
 /* scene 02 design */
@@ -618,7 +631,7 @@ html.pfmodal-open,html.pfmodal-open body{overflow:hidden}
   background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.1);font-size:11.5px;font-weight:600;color:rgba(255,255,255,.78);
   opacity:0;transform:translateY(8px);
 }
-.scene.play .kit{animation:bubbleIn .5s var(--ease) forwards;animation-delay:var(--d)}
+.scene.play .kit{animation:bubbleIn .45s cubic-bezier(.34,1.44,.64,1) forwards;animation-delay:var(--d)}
 .kit i{width:8px;height:8px;border-radius:3px;background:var(--yellow)}
 .design-card{
   position:relative;border-radius:12px;padding:14px;background:#fff;color:var(--navy);
@@ -646,11 +659,11 @@ html.pfmodal-open,html.pfmodal-open body{overflow:hidden}
 .editor-bar em{margin-left:6px;font-size:10.5px;font-style:normal;color:rgba(255,255,255,.42);font-weight:600;letter-spacing:.04em}
 .code{padding:12px 13px 15px;font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:11.5px;line-height:1.85;color:#C9D6E5}
 .cl{display:block;width:0;overflow:hidden;white-space:nowrap;border-right:0}
-.scene.play .cl{animation:type var(--dur,1.1s) steps(30,end) forwards;animation-delay:var(--d)}
+.scene.play .cl{animation:type var(--dur,1.1s) steps(28,end) forwards;animation-delay:var(--d)}
 @keyframes type{to{width:100%}}
 .cl .k{color:#C792EA}.cl .s{color:#E2B96B}.cl .f{color:#82AAFF}.cl .n{color:#F78C6C}.cl .c{color:#5C6B84}
 .caret{display:inline-block;width:6px;height:12px;background:var(--yellow);vertical-align:-1px;opacity:0}
-.scene.play .caret{animation:blink 1s steps(2) infinite;animation-delay:3.2s}
+.scene.play .caret{animation:blink .85s steps(2) infinite;animation-delay:3.05s}
 @keyframes blink{0%,49%{opacity:1}50%,100%{opacity:0}}
 .badges{display:flex;flex-wrap:wrap;gap:6px;margin-top:12px}
 .badges span{
@@ -659,7 +672,7 @@ html.pfmodal-open,html.pfmodal-open body{overflow:hidden}
   border:1px solid rgba(255,255,255,.08);opacity:0;transform:translateY(6px);
 }
 .badges span::before{content:"○";font-size:8px;color:rgba(255,255,255,.3)}
-.scene.play .badges span{animation:okIn .45s var(--ease) forwards;animation-delay:var(--d)}
+.scene.play .badges span{animation:okIn .46s cubic-bezier(.34,1.5,.64,1) forwards;animation-delay:var(--d)}
 .scene.play .badges span::before{content:"✓";color:var(--yellow)}
 @keyframes okIn{to{opacity:1;transform:none}}
 
@@ -671,7 +684,7 @@ html.pfmodal-open,html.pfmodal-open body{overflow:hidden}
   padding:5px 10px;border-radius:6px;background:rgba(37,99,235,.16);border:1px solid rgba(96,165,250,.28);
   color:#BFD8FF;font-size:10.5px;font-weight:700;opacity:0;transform:translateY(8px);
 }
-.scene.play .kws span{animation:bubbleIn .45s var(--ease) forwards;animation-delay:var(--d)}
+.scene.play .kws span{animation:bubbleIn .42s cubic-bezier(.34,1.44,.64,1) forwards;animation-delay:var(--d)}
 .serp{margin-top:6px;padding:11px 12px;border-radius:9px;background:rgba(255,255,255,.94);color:var(--navy);box-shadow:0 10px 24px rgba(0,0,0,.3)}
 .serp .maybe{font-size:9.5px;color:#5B6474;letter-spacing:.02em}
 .serp .st{font-size:13px;font-weight:800;color:#1A3F8F;line-height:1.4;margin:2px 0 3px}
@@ -682,7 +695,7 @@ html.pfmodal-open,html.pfmodal-open body{overflow:hidden}
   background:rgba(16,185,129,.1);border:1px solid rgba(16,185,129,.26);color:#8FE3C4;
   opacity:0;transform:translateY(6px);
 }
-.scene.play .tags code{animation:okIn .4s var(--ease) forwards;animation-delay:var(--d)}
+.scene.play .tags code{animation:okIn .4s cubic-bezier(.34,1.5,.64,1) forwards;animation-delay:var(--d)}
 .regs{display:flex;flex-wrap:wrap;gap:7px;margin-top:12px}
 .reg{
   display:flex;align-items:center;gap:7px;padding:6px 10px;border-radius:8px;
@@ -692,7 +705,7 @@ html.pfmodal-open,html.pfmodal-open body{overflow:hidden}
 .reg i{width:15px;height:15px;border-radius:50%;display:grid;place-items:center;font-size:9px;background:#fff;color:#0B1120;font-weight:900}
 .reg.done i{background:var(--yellow)}
 .reg small{color:rgba(255,255,255,.45);font-weight:500}
-.scene.play .reg{animation:okIn .45s var(--ease) forwards;animation-delay:var(--d)}
+.scene.play .reg{animation:okIn .44s cubic-bezier(.34,1.5,.64,1) forwards;animation-delay:var(--d)}
 @media (max-width:860px){
   .steps{grid-template-columns:1fr}
   .scene{min-height:0}
@@ -714,10 +727,10 @@ html.pfmodal-open,html.pfmodal-open body{overflow:hidden}
   padding:3px 10px;border-radius:999px;background:var(--navy);color:var(--yellow);
   font-size:10px;font-weight:800;letter-spacing:.02em;white-space:nowrap;
 }
-.p-plan{font-family:var(--font-en);font-size:11px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--ink-3);margin-bottom:10px}
+.p-plan{font-family:var(--font-serif);font-style:italic;font-size:15px;font-weight:400;letter-spacing:.01em;color:var(--ink-3);margin-bottom:8px}
 .p-name{font-family:var(--font-disp);font-size:16px;font-weight:700;letter-spacing:-.03em;margin:0 0 4px}
 .p-price{display:flex;align-items:baseline;gap:3px;margin:0 0 14px}
-.p-price b{font-family:var(--font-disp);font-size:clamp(24px,2.4vw,30px);font-weight:800;letter-spacing:-.05em;font-variant-numeric:tabular-nums}
+.p-price b{font-family:var(--font-en);font-size:clamp(24px,2.4vw,30px);font-weight:800;letter-spacing:-.05em;font-variant-numeric:tabular-nums}
 .p-price span{font-size:12.5px;color:var(--ink-2)}
 .p-feat{list-style:none;margin:0 0 16px;padding:0;flex:1}
 .p-feat li{position:relative;padding-left:13px;font-size:12px;line-height:1.62;color:var(--ink-2);margin-bottom:5px}
@@ -768,7 +781,7 @@ html.pfmodal-open,html.pfmodal-open body{overflow:hidden}
 }
 .calc-total .ct-label{font-family:var(--font-en);font-size:11px;font-weight:600;letter-spacing:.2em;color:rgba(255,255,255,.5);margin-bottom:8px}
 .ct-num{display:flex;align-items:baseline;gap:4px;margin-bottom:14px}
-.ct-num strong{font-family:var(--font-disp);font-size:clamp(36px,4.2vw,48px);font-weight:800;letter-spacing:-.055em;color:var(--yellow);font-variant-numeric:tabular-nums;line-height:1.02}
+.ct-num strong{font-family:var(--font-en);font-size:clamp(36px,4.2vw,48px);font-weight:800;letter-spacing:-.055em;color:var(--yellow);font-variant-numeric:tabular-nums;line-height:1.02}
 .ct-num span{font-size:14px;color:rgba(255,255,255,.6)}
 .ct-num.pop{animation:pop .35s var(--ease)}
 @keyframes pop{0%{transform:scale(1)}45%{transform:scale(1.045)}100%{transform:scale(1)}}
@@ -933,7 +946,8 @@ html.pfmodal-open,html.pfmodal-open body{overflow:hidden}
 .footer::before{content:"";position:absolute;right:-160px;top:-160px;width:520px;height:520px;border-radius:50%;background:radial-gradient(circle,rgba(250,204,21,.14),transparent 66%)}
 .footer .wrap{position:relative;z-index:2}
 .f-top{display:flex;flex-wrap:wrap;gap:26px;justify-content:space-between;padding-bottom:26px;border-bottom:1px solid rgba(255,255,255,.1)}
-.f-brand{display:flex;align-items:center;gap:10px;font-size:16px;font-weight:800;letter-spacing:.1em}
+.f-brand{display:flex;align-items:center;gap:10px;font-family:var(--font-en);font-size:16px;font-weight:800;letter-spacing:.14em}
+.f-brand em{font-family:var(--font-serif);font-style:italic;font-weight:400;font-size:20px;letter-spacing:.01em;color:var(--yellow);margin-left:2px}
 .f-brand p{margin:10px 0 0;font-size:12.5px;font-weight:400;letter-spacing:0;color:rgba(255,255,255,.5);line-height:1.6}
 .f-links{display:flex;flex-wrap:wrap;gap:10px 22px;align-items:flex-start;padding-top:4px}
 .f-links a{font-size:12.5px;color:rgba(255,255,255,.66);transition:color .2s}
@@ -983,6 +997,7 @@ html.pfmodal-open,html.pfmodal-open body{overflow:hidden}
 </style>
 </head>
 <body>
+<div class="spbar" id="spbar" aria-hidden="true"></div>
 
 <header class="site-header" id="siteHeader" data-theme="dark">
   <div class="wrap hd">
@@ -1018,7 +1033,6 @@ html.pfmodal-open,html.pfmodal-open body{overflow:hidden}
     <span class="hero__grid"></span>
     <span class="hero__beam hero__beam--1"></span>
     <span class="hero__beam hero__beam--2"></span>
-    <span class="hero__beam hero__beam--3"></span>
     <span class="hero__lines"><i></i><i></i><i></i></span>
   </div>
   <div class="hero__glow"></div>
@@ -1029,7 +1043,7 @@ html.pfmodal-open,html.pfmodal-open body{overflow:hidden}
         <span class="hero-tag"><i></i>하청·외주 없는 1인 웹 스튜디오</span>
         <h1>
           <span class="hline" style="--i:0"><span>거품은 빼고,</span></span>
-          <span class="hline" style="--i:1"><span><em>손님이 찾아오는</em></span></span>
+          <span class="hline" style="--i:1"><span><em><span class="type-text" id="typeText">손님이 찾아오는</span></em><span class="type-cursor" aria-hidden="true"></span></span></span>
           <span class="hline" style="--i:2"><span>홈페이지.</span></span>
         </h1>
         <p class="sub">1섹션 3만 원부터 10페이지까지 정찰제. 기획서 없어도 1:1로 맞춰, 검색 등록까지 한 번에 끝냅니다.</p>
@@ -1067,7 +1081,6 @@ html.pfmodal-open,html.pfmodal-open body{overflow:hidden}
 
 <!-- ================= 02 FACTS ================= -->
 <section class="sec facts on-yellow" id="facts" data-nav-theme="light">
-  <div class="band band--to-yellow band--tall"></div>
   <div class="facts-marquee" aria-hidden="true"><div><span>DOORLIT</span><span>·</span><span>정찰제</span><span>·</span><span>SEO</span><span>·</span><span>AEO</span><span>·</span><span>GEO</span><span>·</span><span>DOORLIT</span><span>·</span><span>정찰제</span><span>·</span><span>SEO</span><span>·</span><span>AEO</span><span>·</span><span>GEO</span><span>·</span></div></div>
   <div class="sec-dots"></div>
   <div class="wrap">
@@ -1120,7 +1133,7 @@ html.pfmodal-open,html.pfmodal-open body{overflow:hidden}
   <div class="wrap">
     <span class="sec-mark" aria-hidden="true">03</span>
     <div class="sec-head rv">
-      <p class="eyebrow">03 · Portfolio</p>
+      <p class="eyebrow">03 <i>· Portfolio</i></p>
       <h2 class="h2">업종이 다르면,<br>첫 화면도 달라야 합니다.</h2>
       <p class="lede">14종 라이브 샘플 중 업종이 서로 다른 대표 4종을 먼저 골랐습니다. 카드를 누르면 실제 사이트가 그대로 열리고, 업종별 전체 6종과 나머지 8종은 아래 버튼에서 한눈에 보실 수 있습니다 — 모두 <b style="color:#fff">제작 샘플</b>입니다.</p>
     </div>
@@ -1195,7 +1208,7 @@ html.pfmodal-open,html.pfmodal-open body{overflow:hidden}
   <div class="wrap">
     <span class="sec-mark" aria-hidden="true">04</span>
     <div class="sec-head rv">
-      <p class="eyebrow">04 · How it's built</p>
+      <p class="eyebrow">04 <i>· How it's built</i></p>
       <h2 class="h2">상담부터 오픈 후 운영까지,<br>대표 한 사람이 끝까지.</h2>
       <p class="lede">외주·하청 없이 직접 만들기 때문에 말한 그대로 나옵니다. 단계마다 실제로 하는 일을 그대로 보여드립니다.</p>
     </div>
@@ -1209,17 +1222,17 @@ html.pfmodal-open,html.pfmodal-open body{overflow:hidden}
         </div>
         <div class="scene" data-scene>
           <div class="chat">
-            <p class="bubble a" style="--d:.15s">홈페이지를 새로 만들고 싶어요</p>
-            <p class="bubble b" style="--d:.7s">업종과 주 고객층만 알려주세요</p>
-            <p class="bubble a" style="--d:1.25s">동네 30~40대 직장인 위주예요</p>
-            <p class="bubble b" style="--d:1.8s">그럼 예약 폼을 첫 화면에 두죠</p>
+            <p class="bubble a" style="--d:.06s">홈페이지를 새로 만들고 싶어요</p>
+            <p class="bubble b" style="--d:.46s">업종과 주 고객층만 알려주세요</p>
+            <p class="bubble a" style="--d:.86s">동네 30~40대 직장인 위주예요</p>
+            <p class="bubble b" style="--d:1.26s">그럼 예약 폼을 첫 화면에 두죠</p>
           </div>
           <div class="memo">
             <p class="memo-t">상담 메모</p>
             <div class="memo-chips">
-              <span style="--d:2.2s">업종 <small>필라테스</small></span>
-              <span style="--d:2.35s">고객층 <small>30~40대</small></span>
-              <span style="--d:2.5s">목표 <small>체험 예약</small></span>
+              <span style="--d:1.62s">업종 <small>필라테스</small></span>
+              <span style="--d:1.74s">고객층 <small>30~40대</small></span>
+              <span style="--d:1.86s">목표 <small>체험 예약</small></span>
             </div>
           </div>
         </div>
@@ -1234,11 +1247,11 @@ html.pfmodal-open,html.pfmodal-open body{overflow:hidden}
         </div>
         <div class="scene" data-scene>
           <div class="brandkit">
-            <span class="kit" style="--d:.1s"><i></i>로고</span>
-            <span class="kit" style="--d:.25s"><i></i>컬러</span>
-            <span class="kit" style="--d:.4s"><i></i>글꼴</span>
-            <span class="kit" style="--d:.55s"><i></i>버튼</span>
-            <span class="kit" style="--d:.7s"><i></i>사진</span>
+            <span class="kit" style="--d:.05s"><i></i>로고</span>
+            <span class="kit" style="--d:.16s"><i></i>컬러</span>
+            <span class="kit" style="--d:.27s"><i></i>글꼴</span>
+            <span class="kit" style="--d:.38s"><i></i>버튼</span>
+            <span class="kit" style="--d:.49s"><i></i>사진</span>
           </div>
           <div class="design-card" id="designCard">
             <div class="dc-top"><span class="dc-logo"></span><span class="dc-name">YOUNY PILATES</span></div>
@@ -1267,18 +1280,18 @@ html.pfmodal-open,html.pfmodal-open body{overflow:hidden}
           <div class="editor">
             <div class="editor-bar"><i></i><i></i><i></i><em>custom.js</em></div>
             <div class="code">
-              <span class="cl" style="--d:.15s;--dur:1.1s"><span class="k">const</span> site = <span class="f">doorlit</span>.<span class="f">build</span>({</span>
-              <span class="cl" style="--d:1.15s;--dur:1s">&nbsp;&nbsp;motion: <span class="n">true</span>,</span>
-              <span class="cl" style="--d:2.05s;--dur:1.1s">&nbsp;&nbsp;form: <span class="s">'예약 · 문의'</span>,</span>
-              <span class="cl" style="--d:3.05s;--dur:1.1s">&nbsp;&nbsp;seo: [<span class="s">'naver'</span>, <span class="s">'google'</span>, <span class="s">'ai'</span>]</span>
-              <span class="cl" style="--d:4.05s;--dur:.5s">});<span class="caret"></span></span>
+              <span class="cl" style="--d:.06s;--dur:.74s"><span class="k">const</span> site = <span class="f">doorlit</span>.<span class="f">build</span>({</span>
+              <span class="cl" style="--d:.72s;--dur:.66s">&nbsp;&nbsp;motion: <span class="n">true</span>,</span>
+              <span class="cl" style="--d:1.34s;--dur:.72s">&nbsp;&nbsp;form: <span class="s">'예약 · 문의'</span>,</span>
+              <span class="cl" style="--d:2.0s;--dur:.72s">&nbsp;&nbsp;seo: [<span class="s">'naver'</span>, <span class="s">'google'</span>, <span class="s">'ai'</span>]</span>
+              <span class="cl" style="--d:2.7s;--dur:.34s">});<span class="caret"></span></span>
             </div>
           </div>
           <div class="badges">
-            <span style="--d:4.3s">예약 연동</span>
-            <span style="--d:4.45s">문의 DB폼</span>
-            <span style="--d:4.6s">카톡·전화 버튼</span>
-            <span style="--d:4.75s">스크롤 모션</span>
+            <span style="--d:3.15s">예약 연동</span>
+            <span style="--d:3.27s">문의 DB폼</span>
+            <span style="--d:3.39s">카톡·전화 버튼</span>
+            <span style="--d:3.51s">스크롤 모션</span>
           </div>
         </div>
         <div class="chips"><span>커스텀 코드</span><span>인터랙션</span><span>기능 연동</span></div>
@@ -1294,10 +1307,10 @@ html.pfmodal-open,html.pfmodal-open body{overflow:hidden}
           <div class="kwbox">
             <p>검색 키워드</p>
             <div class="kws">
-              <span style="--d:.1s">송도 필라테스</span>
-              <span style="--d:.22s">체험 수업</span>
-              <span style="--d:.34s">1:1 PT</span>
-              <span style="--d:.46s">송도역</span>
+              <span style="--d:.05s">송도 필라테스</span>
+              <span style="--d:.17s">체험 수업</span>
+              <span style="--d:.29s">1:1 PT</span>
+              <span style="--d:.41s">송도역</span>
             </div>
           </div>
           <div class="serp">
@@ -1306,14 +1319,14 @@ html.pfmodal-open,html.pfmodal-open body{overflow:hidden}
             <p class="sd">송도역 3분, 30~40대 직장인을 위한 1:1 체험 수업. 예약 폼에서 바로 신청하세요.</p>
           </div>
           <div class="tags">
-            <code style="--d:1s">&lt;meta&gt;</code>
-            <code style="--d:1.1s">&lt;link canonical&gt;</code>
-            <code style="--d:1.2s">&lt;h1&gt; ~ &lt;h3&gt;</code>
-            <code style="--d:1.3s">ld+json</code>
+            <code style="--d:.62s">&lt;meta&gt;</code>
+            <code style="--d:.74s">&lt;link canonical&gt;</code>
+            <code style="--d:.86s">&lt;h1&gt; ~ &lt;h3&gt;</code>
+            <code style="--d:.98s">ld+json</code>
           </div>
           <div class="regs">
-            <span class="reg" style="--d:1.6s"><i>✓</i>Google <small>Sitemap·RSS</small></span>
-            <span class="reg" style="--d:1.75s"><i>✓</i>NAVER <small>Sitemap·RSS</small></span>
+            <span class="reg" style="--d:1.24s"><i>✓</i>Google <small>Sitemap·RSS</small></span>
+            <span class="reg" style="--d:1.38s"><i>✓</i>NAVER <small>Sitemap·RSS</small></span>
           </div>
         </div>
         <div class="chips"><span>키워드 설계</span><span>온페이지 세팅</span><span>사이트 등록</span></div>
@@ -1329,7 +1342,7 @@ html.pfmodal-open,html.pfmodal-open body{overflow:hidden}
   <div class="wrap">
     <span class="sec-mark sec-mark--light" aria-hidden="true">05</span>
     <div class="sec-head rv">
-      <p class="eyebrow on-light">05 · Pricing</p>
+      <p class="eyebrow on-light">05 <i>· Pricing</i></p>
       <h2 class="h2">영업사원·사무실·외주 마진 0원.<br>거품 뺀 정찰제입니다.</h2>
       <p class="lede">아임웹 기반과 자체 코딩 모두 같은 가격입니다. 아래 표에 없는 비용은 청구하지 않습니다.</p>
     </div>
@@ -1456,7 +1469,7 @@ html.pfmodal-open,html.pfmodal-open body{overflow:hidden}
     <span class="sec-mark" aria-hidden="true">06</span>
     <div class="geo-grid">
       <div class="rv">
-        <p class="eyebrow">06 · Free diagnosis</p>
+        <p class="eyebrow">06 <i>· Free diagnosis</i></p>
         <h2 class="h2">내 홈페이지,<br>AI 검색·네이버에<br>잘 나올까요?</h2>
         <p class="lede">주소만 남겨주시면 도어릿이 직접 확인해서, 지금 무엇이 막혀 있는지 알려드립니다. 진단은 무료입니다.</p>
         <ul class="geo-checks">
@@ -1508,7 +1521,7 @@ html.pfmodal-open,html.pfmodal-open body{overflow:hidden}
   <div class="wrap">
     <span class="sec-mark sec-mark--light" aria-hidden="true">07</span>
     <div class="sec-head rv">
-      <p class="eyebrow on-light">07 · SEO · AEO · GEO</p>
+      <p class="eyebrow on-light">07 <i>· SEO · AEO · GEO</i></p>
       <h2 class="h2">요즘 손님은 검색창 대신<br>AI에게 묻습니다.</h2>
       <p class="lede">AI는 예쁜 이미지가 아니라 실제 글자와 구조를 읽습니다. 도어릿은 처음부터 AI가 읽기 좋은 구조로 만듭니다.</p>
     </div>
@@ -1568,7 +1581,7 @@ html.pfmodal-open,html.pfmodal-open body{overflow:hidden}
     </div>
 
     <div class="sec-head rv" style="margin-top:clamp(36px,5vw,56px)">
-      <p class="eyebrow on-light">FAQ</p>
+      <p class="eyebrow on-light"><i>FAQ</i></p>
       <h2 class="h2" style="font-size:clamp(25px,3.2vw,38px)">자주 묻는 질문</h2>
     </div>
     <div class="faq rv" id="faq">
@@ -1606,7 +1619,7 @@ html.pfmodal-open,html.pfmodal-open body{overflow:hidden}
   <div class="wrap">
     <span class="sec-mark sec-mark--light" aria-hidden="true">08</span>
     <div class="sec-head rv" style="margin-bottom:clamp(22px,3vw,34px)">
-      <p class="eyebrow on-light">08 · Contact</p>
+      <p class="eyebrow on-light">08 <i>· Contact</i></p>
       <h2 class="h2">우리 가게 첫 홈페이지,<br>부담 없이 문의하세요.</h2>
       <p class="lede">업종과 마음에 드는 포트폴리오만 알려주셔도 됩니다. 가장 알맞은 구성과 일정을 바로 안내해 드립니다.</p>
     </div>
@@ -1684,7 +1697,7 @@ html.pfmodal-open,html.pfmodal-open body{overflow:hidden}
     <div class="wrap">
       <div class="f-top">
         <div>
-          <div class="f-brand"><span class="logo-mark"></span>DOORLIT</div>
+          <div class="f-brand"><span class="logo-mark"></span>DOORLIT <em>web studio</em></div>
           <p>거품은 빼고, 손님이 찾아오는 홈페이지.<br>하청·외주 없는 1인 웹 스튜디오 도어릿입니다.</p>
         </div>
         <div class="f-links">
@@ -1726,7 +1739,7 @@ html.pfmodal-open,html.pfmodal-open body{overflow:hidden}
   <div class="pfmodal__panel" role="dialog" aria-modal="true" aria-labelledby="pfModalTitle">
     <div class="pfmodal__top">
       <div>
-        <p class="eyebrow">03 · Portfolio — All</p>
+        <p class="eyebrow">03 <i>· Portfolio — All</i></p>
         <h2 class="pfmodal__title" id="pfModalTitle">업종별 포트폴리오</h2>
         <p class="pfmodal__lede">14종 라이브 샘플 중 대표 6종을 업종별로 모았습니다. 탭을 누르면 그 업종만 보이고, 카드를 누르면 실제 사이트가 새 탭에서 열립니다 — 모두 <b>제작 샘플</b>입니다.</p>
       </div>
@@ -1858,10 +1871,11 @@ html.pfmodal-open,html.pfmodal-open body{overflow:hidden}
   var mnav = document.getElementById('mnav');
   var burger = document.getElementById('burger');
   var toTop = document.getElementById('toTop');
+  var spbar = document.getElementById('spbar');
   var ticking = false;
 
   function updateHeader(){
-    var y = window.pageYOffset + 34, theme = 'dark';
+    var y = window.pageYOffset + 80, theme = 'dark';
     for (var i=0;i<themed.length;i++){
       var pt = themed[i].offsetTop;
       if (pt <= y) theme = themed[i].getAttribute('data-nav-theme');
@@ -1869,6 +1883,11 @@ html.pfmodal-open,html.pfmodal-open body{overflow:hidden}
     if (header.getAttribute('data-theme') !== theme) header.setAttribute('data-theme', theme);
     header.classList.toggle('is-stuck', window.pageYOffset > 24);
     if (toTop) toTop.classList.toggle('show', window.pageYOffset > 360);
+    if (spbar){
+      var max = document.documentElement.scrollHeight - window.innerHeight;
+      var p = max > 0 ? Math.min(1, Math.max(0, window.pageYOffset / max)) : 0;
+      spbar.style.transform = 'scaleX(' + p.toFixed(4) + ')';
+    }
     ticking = false;
   }
   window.addEventListener('scroll', function(){
@@ -1895,7 +1914,7 @@ html.pfmodal-open,html.pfmodal-open body{overflow:hidden}
       });
     }, {threshold:.12, rootMargin:'0px 0px -40px 0px'});
     reveals.forEach(function(el, i){
-      el.style.transitionDelay = (Math.min(i%3,2) * 70) + 'ms';
+      el.style.transitionDelay = (Math.min(i%3,2) * 95) + 'ms';
       rio.observe(el);
     });
   } else {
@@ -1903,16 +1922,21 @@ html.pfmodal-open,html.pfmodal-open body{overflow:hidden}
   }
 
   /* ---------- count up ---------- */
-  function easeOut(t){ return 1 - Math.pow(1-t, 3); }
+  function easeOutExpo(t){ return t >= 1 ? 1 : 1 - Math.pow(2, -10 * t); }
   function countUp(el){
     var target = parseInt(el.getAttribute('data-count'), 10) || 0;
     var suffix = el.getAttribute('data-suffix') || '';
-    var dur = 1100, start = null;
+    var dur = 1600, start = null;
     function step(ts){
       if (start === null) start = ts;
       var p = Math.min(1, (ts - start)/dur);
-      el.textContent = Math.round(target * easeOut(p)).toLocaleString('ko-KR') + suffix;
+      var v = p >= 1 ? target : Math.round(target * easeOutExpo(p));
+      el.textContent = v.toLocaleString('ko-KR') + suffix;
       if (p < 1) requestAnimationFrame(step);
+      else {
+        var host = el.closest('.f-num') || el.parentNode;
+        if (host && host.classList){ host.classList.remove('done'); void host.offsetWidth; host.classList.add('done'); }
+      }
     }
     requestAnimationFrame(step);
   }
@@ -1955,6 +1979,37 @@ html.pfmodal-open,html.pfmodal-open body{overflow:hidden}
       kickHero();
     }, {passive:true});
     kickHero();
+  }
+
+  /* ---------- hero live typing ---------- */
+  var typeEl = document.getElementById('typeText');
+  if (typeEl){
+    var typeWords = ['손님이 찾아오는', '검색되는', '문의 오는', '매출 내는'];
+    var reduceType = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    if (reduceType){
+      typeEl.textContent = typeWords[0];
+    } else {
+      var tw = 0, tp = 0, tDel = false;
+      typeEl.textContent = '\u200b';
+      var typeTick = function(){
+        var w = typeWords[tw];
+        if (!tDel){
+          tp++;
+          typeEl.textContent = w.slice(0, tp);
+          if (tp >= w.length){ tDel = true; setTimeout(typeTick, 1900); return; }
+          setTimeout(typeTick, 52 + Math.random() * 42);
+        } else {
+          tp--;
+          typeEl.textContent = w.slice(0, tp) || '\u200b';
+          if (tp <= 0){
+            tDel = false; tw = (tw + 1) % typeWords.length;
+            setTimeout(typeTick, 240); return;
+          }
+          setTimeout(typeTick, 24 + Math.random() * 16);
+        }
+      };
+      setTimeout(typeTick, 600);
+    }
   }
 
   /* ---------- portfolio modal ---------- */
@@ -2054,7 +2109,7 @@ html.pfmodal-open,html.pfmodal-open body{overflow:hidden}
       entries.forEach(function(e){
         if (e.isIntersecting){ e.target.classList.add('play'); sio.unobserve(e.target); }
       });
-    }, {threshold:.35});
+    }, {threshold:.22});
     scenes.forEach(function(s){ sio.observe(s); });
   } else {
     scenes.forEach(function(s){ s.classList.add('play'); });
