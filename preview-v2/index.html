@@ -431,10 +431,19 @@ h3,h4,.pcard h3,.step-head h3,.seo-card h3,.calc h3,.geo-card h3,.aidemo .ad-cop
   background:radial-gradient(circle,rgba(250,204,21,.10),transparent 64%);
   animation:float 20s ease-in-out infinite;
 }
-.pf-toolbar{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px 20px;margin:clamp(26px,3.6vw,38px) 0 0}
+
+/* 대표 4종 쇼케이스 — PC 4열 1단 / 모바일 가로 스와이프 캐러셀 */
+.pf-showcase{
+  display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(12px,1.6vw,20px);
+  margin-top:clamp(22px,3vw,34px);
+}
+.pf-cta-row{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:10px 20px;margin-top:clamp(22px,2.8vw,32px);text-align:center}
+.pf-allbtn{padding:16px 30px;font-size:15.5px;gap:12px}
+.pf-allbtn__arrow{font-family:var(--font-en);font-size:18px;line-height:1;transition:transform .25s var(--ease)}
+.pf-allbtn:hover .pf-allbtn__arrow{transform:translateX(4px)}
+.pf-cta-note{margin:0;font-size:12.5px;line-height:1.6;color:rgba(255,255,255,.5)}
+
 .tabs{display:flex;flex-wrap:wrap;gap:9px;margin:0}
-.pf-hint{margin:0;font-size:12.5px;line-height:1.6;color:rgba(255,255,255,.44)}
-.pf-hint b{color:rgba(255,255,255,.82);font-weight:700}
 .tab{
   padding:10px 18px;border-radius:999px;font-size:13.5px;font-weight:700;
   border:1px solid rgba(255,255,255,.16);color:rgba(255,255,255,.66);
@@ -444,9 +453,9 @@ h3,h4,.pcard h3,.step-head h3,.seo-card h3,.calc h3,.geo-card h3,.aidemo .ad-cop
 .tab.is-on{background:var(--yellow);border-color:var(--yellow);color:var(--navy);box-shadow:0 10px 26px rgba(250,204,21,.24)}
 .tab span{font-family:var(--font-en);opacity:.6;margin-left:5px;font-size:11.5px}
 .tab.is-on span{opacity:.75}
-.tab--all{border-style:dashed;border-color:rgba(255,255,255,.26)}
-.pgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(14px,2vw,22px);margin-top:clamp(18px,2.4vw,26px)}
+.pgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(14px,2vw,22px);margin-top:clamp(18px,2.4vw,26px)}
 .pcard{
+  display:flex;flex-direction:column;
   background:var(--card-dark);border:1px solid var(--line-dark);border-radius:20px;overflow:hidden;
   transition:transform .35s var(--ease),border-color .35s,box-shadow .35s;
 }
@@ -454,58 +463,103 @@ h3,h4,.pcard h3,.step-head h3,.seo-card h3,.calc h3,.geo-card h3,.aidemo .ad-cop
 .pcard.hide{display:none}
 .pcard.anim{animation:cardIn .5s var(--ease) both}
 @keyframes cardIn{from{opacity:0;transform:translateY(14px) scale(.985)}to{opacity:1;transform:none}}
-.pcard-media{position:relative;display:block;background:#0E1626;aspect-ratio:16/9;overflow:hidden}
+.pcard-media{position:relative;display:block;flex:none;background:#0E1626;aspect-ratio:16/9;overflow:hidden}
 .pcard-media img{width:100%;height:100%;object-fit:cover;transition:transform .6s var(--ease)}
 .pcard:hover .pcard-media img{transform:scale(1.035)}
-/* 'more' tile — keeps the row full while only a couple of samples show */
-.pcard--more{background:transparent;border:1px dashed rgba(255,255,255,.24)}
-.pcard--more:hover{transform:none;box-shadow:none;border-color:rgba(250,204,21,.45)}
-.pcard--more::before{display:none}
-.pcard-more{
-  display:flex;flex-direction:column;align-items:flex-start;justify-content:flex-start;gap:8px;width:100%;height:100%;
-  min-height:180px;padding:28px 24px 24px;text-align:left;color:#fff;
-  transition:background-color .3s var(--ease);
-}
-.pcard-more:hover{background:rgba(250,204,21,.055)}
-.pm-plus{
-  display:grid;place-items:center;width:36px;height:36px;border-radius:11px;margin-bottom:4px;
-  background:rgba(250,204,21,.14);border:1px solid rgba(250,204,21,.3);color:var(--yellow);
-  font-family:var(--font-en);font-size:19px;font-weight:500;line-height:1;transition:transform .35s var(--ease)
-}
-.pcard-more:hover .pm-plus{transform:rotate(90deg)}
-.pcard-more strong{font-family:var(--font-disp);font-size:16.5px;font-weight:700;letter-spacing:-.03em}
-.pcard-more small{font-size:12.5px;line-height:1.65;color:rgba(255,255,255,.55)}
-.pm-link{margin-top:auto;padding-top:18px;font-size:12.5px;font-weight:700;color:var(--yellow);display:inline-flex;align-items:center;gap:6px}
-.pm-cats{display:flex;flex-wrap:wrap;gap:6px;margin-top:2px}
-.pm-count{margin-top:2px;font-family:var(--font-en);font-size:34px;font-weight:700;letter-spacing:-.05em;line-height:1;color:rgba(255,255,255,.14)}
-.pm-count small{font-family:var(--font-body,inherit);font-size:11px;letter-spacing:.14em;margin-left:4px;color:rgba(255,255,255,.3)}
-.pm-cats span{padding:5px 10px;border-radius:999px;border:1px solid rgba(255,255,255,.15);background:rgba(255,255,255,.03);font-size:11px;font-weight:600;color:rgba(255,255,255,.6)}
-.pcard--more span.pm-arrow{font-family:var(--font-en)}
-.pgrid[data-n="1"] .pcard--more{grid-column:span 2}
 .badge{
   position:absolute;top:11px;left:11px;z-index:2;padding:5px 10px;border-radius:7px;
   background:var(--yellow);color:var(--navy);font-size:10.5px;font-weight:800;letter-spacing:.02em;
   box-shadow:0 6px 16px rgba(0,0,0,.28);
 }
-.pcard-body{padding:16px 18px 18px}
+.pcard-body{display:flex;flex-direction:column;flex:1;padding:16px 18px 18px}
 .pcard-cat{display:inline-block;margin:0 0 8px;font-family:var(--font-en);font-size:10.5px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:rgba(255,255,255,.44)}
 .pcard h3{margin:0 0 6px;font-size:18.5px;font-weight:800;letter-spacing:-.035em;color:#fff}
 .pcard-desc{margin:0 0 14px;font-size:13px;line-height:1.55;color:rgba(255,255,255,.55);min-height:2.9em}
-.pcard-foot{display:flex;align-items:center;justify-content:space-between;gap:8px;padding-top:12px;border-top:1px solid rgba(255,255,255,.09)}
+.pcard-foot{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-top:auto;padding-top:12px;border-top:1px solid rgba(255,255,255,.09)}
 .pcard-foot .price{font-family:var(--font-disp);font-size:15.5px;font-weight:800;letter-spacing:-.03em;color:var(--yellow);font-variant-numeric:tabular-nums}
 .pcard-foot .plan{font-family:var(--font-en);font-size:11px;letter-spacing:.04em;color:rgba(255,255,255,.44)}
-.portfolio-more{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px;margin-top:clamp(24px,3.6vw,38px);padding-top:24px;border-top:1px solid rgba(255,255,255,.1)}
-.portfolio-more p{margin:0;font-size:13px;color:rgba(255,255,255,.5)}
-.portfolio-more p b{color:rgba(255,255,255,.82)}
-@media (max-width:960px){.pgrid{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:960px){
+  .pf-showcase{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .pgrid{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media (max-width:640px){
+  .pf-showcase{
+    display:flex;gap:12px;overflow-x:auto;overscroll-behavior-x:contain;
+    scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch;scrollbar-width:none;
+    margin:22px -16px 0;padding:2px 16px 12px;scroll-padding-inline:16px;
+  }
+  .pf-showcase::-webkit-scrollbar{display:none}
+  .pf-showcase .pcard{flex:0 0 82%;scroll-snap-align:start}
+  .pf-showcase .pcard:hover{transform:none;box-shadow:none;border-color:var(--line-dark)}
+  .pf-showcase .pcard:hover .pcard-media img{transform:none}
+  .pf-cta-row{margin-top:16px;gap:8px}
+  .pf-allbtn{width:100%;padding:15px 18px;font-size:14.5px}
+  .pf-cta-note{font-size:12px}
+}
 @media (max-width:620px){
   .pgrid{grid-template-columns:1fr;gap:14px}
   .pcard-desc{min-height:0}
   .tabs{gap:7px}
   .tab{padding:9px 13px;font-size:12.5px}
-  .pgrid[data-n="1"] .pcard--more{grid-column:auto}
-  .pcard-more{min-height:0;padding:20px}
-  .pf-hint{font-size:12px}
+}
+
+/* ========== 5-1. PORTFOLIO MODAL ========== */
+html.pfmodal-open,html.pfmodal-open body{overflow:hidden}
+.pfmodal{
+  position:fixed;inset:0;z-index:300;display:flex;align-items:center;justify-content:center;
+  padding:24px;opacity:0;visibility:hidden;pointer-events:none;
+  transition:opacity .3s var(--ease),visibility .3s;
+}
+.pfmodal.is-open{opacity:1;visibility:visible;pointer-events:auto}
+.pfmodal__backdrop{position:absolute;inset:0;background:rgba(3,7,15,.82);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}
+.pfmodal__panel{
+  --pfpad:clamp(22px,3.4vw,40px);
+  position:relative;z-index:2;display:flex;flex-direction:column;
+  width:min(1120px,100%);max-height:min(92dvh,940px);overflow:hidden;
+  color:#fff;border:1px solid rgba(255,255,255,.12);border-radius:26px;
+  background-color:#0F172A;
+  background-image:radial-gradient(rgba(255,255,255,.06) 1px,transparent 1px),radial-gradient(70% 55% at 92% -8%,rgba(250,204,21,.16),transparent 70%),linear-gradient(160deg,#121C33 0%,#0F172A 48%,#0B1120 100%);
+  background-size:26px 26px,auto,auto;
+  box-shadow:0 40px 120px rgba(0,0,0,.62);
+  transform:translateY(16px) scale(.985);transition:transform .38s var(--ease);
+}
+.pfmodal.is-open .pfmodal__panel{transform:none}
+.pfmodal__top{flex:none;display:flex;align-items:flex-start;justify-content:space-between;gap:16px;padding:clamp(20px,2.8vw,32px) var(--pfpad) clamp(14px,1.8vw,20px);border-bottom:1px solid rgba(255,255,255,.08)}
+.pfmodal__top .eyebrow{margin-bottom:12px}
+.pfmodal__title{margin:0 0 8px;font-family:var(--font-disp);font-size:clamp(24px,3.2vw,36px);font-weight:800;line-height:1.18;letter-spacing:-.042em;color:#fff}
+.pfmodal__lede{margin:0;max-width:52em;font-size:13.5px;line-height:1.65;color:rgba(255,255,255,.62)}
+.pfmodal__lede b{color:#fff}
+.pfmodal__close{flex:none;width:44px;height:44px;border-radius:13px;display:grid;place-items:center;border:1px solid rgba(255,255,255,.18);background:rgba(255,255,255,.05);color:#fff;transition:background-color .2s,border-color .2s,color .2s,transform .3s var(--ease)}
+.pfmodal__close:hover{background:rgba(250,204,21,.14);border-color:rgba(250,204,21,.55);color:var(--yellow);transform:rotate(90deg)}
+.pfmodal__close svg{width:20px;height:20px}
+.pfmodal__scroll{flex:1;min-height:0;overflow-y:auto;overscroll-behavior:contain;-webkit-overflow-scrolling:touch;padding:0 var(--pfpad) clamp(24px,3vw,36px);scrollbar-width:thin;scrollbar-color:rgba(255,255,255,.25) transparent}
+.pfmodal__scroll::-webkit-scrollbar{width:8px}
+.pfmodal__scroll::-webkit-scrollbar-thumb{background:rgba(255,255,255,.18);border-radius:99px}
+.pfmodal__tabs{position:sticky;top:0;z-index:4;margin:0 calc(var(--pfpad) * -1);padding:14px var(--pfpad);background:rgba(15,23,42,.94);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid rgba(255,255,255,.07)}
+.pfmodal__grid{margin-top:clamp(16px,2vw,22px)}
+
+.pfrest{margin-top:clamp(26px,3.4vw,40px);padding-top:clamp(22px,2.6vw,30px);border-top:1px solid rgba(255,255,255,.1)}
+.pfrest__kicker{margin:0 0 8px;font-family:var(--font-en);font-size:10.5px;font-weight:600;letter-spacing:.18em;color:var(--yellow)}
+.pfrest__head h3{margin:0 0 6px;font-size:clamp(18px,2vw,22px);font-weight:800;letter-spacing:-.03em;color:#fff}
+.pfrest__head p{margin:0;font-size:13px;line-height:1.65;color:rgba(255,255,255,.55)}
+.pfrest__list{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin:16px 0 0;padding:0;list-style:none}
+.pfrest__list a{display:flex;align-items:center;gap:8px;height:100%;padding:11px 13px;border-radius:12px;border:1px solid rgba(255,255,255,.1);background:rgba(255,255,255,.035);color:#fff;transition:border-color .22s,background-color .22s,transform .22s var(--ease)}
+.pfrest__list a:hover{border-color:rgba(250,204,21,.5);background:rgba(250,204,21,.07);transform:translateY(-2px)}
+.pfrest__cat,.pfrest__name{display:block}
+.pfrest__cat{font-family:var(--font-en);font-size:9.5px;font-weight:600;letter-spacing:.1em;color:rgba(255,255,255,.45);text-transform:uppercase}
+.pfrest__name{font-size:13.5px;font-weight:800;letter-spacing:-.02em;line-height:1.35}
+.pfrest__arr{margin-left:auto;flex:none;font-family:var(--font-en);font-size:13px;color:var(--yellow);opacity:.75}
+.pfrest__foot{display:flex;flex-wrap:wrap;align-items:center;gap:12px 16px;margin-top:18px}
+.pfrest__foot p{margin:0;font-size:12.5px;color:rgba(255,255,255,.5)}
+@media (max-width:900px){.pfrest__list{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:768px){
+  .pfmodal{padding:0}
+  .pfmodal__panel{--pfpad:16px;width:100%;height:100%;max-height:none;border:0;border-radius:0;transform:none}
+  .pfmodal__top{padding:16px var(--pfpad) 12px}
+  .pfmodal__title{font-size:23px}
+  .pfmodal__lede{font-size:12.5px}
+  .pfmodal__close{width:40px;height:40px;border-radius:12px}
+  .pfmodal__tabs{padding:12px var(--pfpad)}
 }
 
 /* ========== 6. PROCESS ========== */
@@ -896,6 +950,17 @@ h3,h4,.pcard h3,.step-head h3,.seo-card h3,.calc h3,.geo-card h3,.aidemo .ad-cop
 
 /* mobile bar */
 .mobar{display:none}
+.totop{
+  position:fixed;right:24px;bottom:24px;z-index:94;
+  width:46px;height:46px;border-radius:50%;display:grid;place-items:center;
+  background:#fff;color:var(--navy);border:1px solid var(--line);
+  box-shadow:0 12px 30px rgba(15,23,42,.22);
+  opacity:0;visibility:hidden;transform:translateY(8px);
+  transition:opacity .28s var(--ease),transform .28s var(--ease),visibility .28s,background-color .2s,border-color .2s;
+}
+.totop.show{opacity:1;visibility:visible;transform:none}
+.totop svg{width:20px;height:20px}
+.totop:hover{background:var(--yellow);border-color:var(--yellow)}
 @media (max-width:768px){
   .contact-grid{grid-template-columns:1fr}
   .two-col{grid-template-columns:1fr}
@@ -906,6 +971,7 @@ h3,h4,.pcard h3,.step-head h3,.seo-card h3,.calc h3,.geo-card h3,.aidemo .ad-cop
   }
   .mobar .btn{flex:1;padding:13px 10px;font-size:13.5px;border-radius:11px}
   body{padding-bottom:74px}
+  .totop{right:16px;bottom:84px;bottom:calc(84px + env(safe-area-inset-bottom,0px));width:44px;height:44px}
 }
 @media (max-width:420px){
   .hero h1{font-size:28px;line-height:1.28;letter-spacing:-.038em}
@@ -928,7 +994,7 @@ h3,h4,.pcard h3,.step-head h3,.seo-card h3,.calc h3,.geo-card h3,.aidemo .ad-cop
   <div class="wrap hd">
     <a class="brand" href="#top" aria-label="도어릿 홈으로"><span class="logo-mark"></span>DOORLIT</a>
     <nav class="nav" aria-label="주요 메뉴">
-      <a href="#portfolio">포트폴리오</a>
+      <a href="#portfolio" data-pf-open>포트폴리오</a>
       <a href="#process">제작 과정</a>
       <a href="#pricing">가격·계산기</a>
       <a href="#geo">AI 진단</a>
@@ -941,7 +1007,7 @@ h3,h4,.pcard h3,.step-head h3,.seo-card h3,.calc h3,.geo-card h3,.aidemo .ad-cop
     <button class="burger" id="burger" aria-label="메뉴 열기" aria-expanded="false"><span></span></button>
   </div>
   <div class="mnav" id="mnav">
-    <a href="#portfolio">포트폴리오</a>
+    <a href="#portfolio" data-pf-open>포트폴리오</a>
     <a href="#process">제작 과정</a>
     <a href="#pricing">가격·예상 비용 계산기</a>
     <a href="#geo">무료 AI 노출 진단</a>
@@ -1062,22 +1128,11 @@ h3,h4,.pcard h3,.step-head h3,.seo-card h3,.calc h3,.geo-card h3,.aidemo .ad-cop
     <div class="sec-head rv">
       <p class="eyebrow">03 · Portfolio</p>
       <h2 class="h2">업종이 다르면,<br>첫 화면도 달라야 합니다.</h2>
-      <p class="lede">14종 라이브 샘플 중 대표 6종을 업종별로 묶었습니다. 탭을 누르면 그 업종만 바로 바뀌고, 카드를 누르면 실제 사이트가 그대로 열립니다 — 모두 <b style="color:#fff">제작 샘플</b>입니다.</p>
+      <p class="lede">14종 라이브 샘플 중 업종이 서로 다른 대표 4종을 먼저 골랐습니다. 카드를 누르면 실제 사이트가 그대로 열리고, 업종별 전체 6종과 나머지 8종은 아래 버튼에서 한눈에 보실 수 있습니다 — 모두 <b style="color:#fff">제작 샘플</b>입니다.</p>
     </div>
 
-    <div class="pf-toolbar rv">
-      <div class="tabs" role="tablist" aria-label="업종 필터">
-        <button class="tab is-on" data-cat="pro" role="tab" aria-selected="true">전문직·병원 <span>2</span></button>
-        <button class="tab" data-cat="cafe" role="tab" aria-selected="false">음식·카페 <span>1</span></button>
-        <button class="tab" data-cat="studio" role="tab" aria-selected="false">인테리어·스튜디오 <span>1</span></button>
-        <button class="tab" data-cat="edu" role="tab" aria-selected="false">교육 <span>2</span></button>
-        <button class="tab tab--all" data-cat="all" role="tab" aria-selected="false">전체 보기 <span>6</span></button>
-      </div>
-      <p class="pf-hint" id="pfHint">지금은 대표 업종 <b>전문직·병원 2종</b>만 펼쳐 봤습니다</p>
-    </div>
-
-    <div class="pgrid" id="pgrid" data-n="2">
-      <article class="pcard rv" data-cat="pro">
+    <div class="pf-showcase rv" role="region" aria-label="업종별 대표 포트폴리오 4종">
+      <article class="pcard">
         <a class="pcard-media" href="https://doorlit.kr/portfolio/bareun-leaders/" target="_blank" rel="noopener">
           <span class="badge">제작 샘플</span>
           <img src="../assets/img/mockup-bareun-leaders.jpg" alt="바른리더스정형외과 제작 샘플 화면" width="1672" height="941" loading="lazy">
@@ -1090,20 +1145,7 @@ h3,h4,.pcard h3,.step-head h3,.seo-card h3,.calc h3,.geo-card h3,.aidemo .ad-cop
         </div>
       </article>
 
-      <article class="pcard rv" data-cat="pro">
-        <a class="pcard-media" href="https://doorlit.kr/portfolio/clinic/" target="_blank" rel="noopener">
-          <span class="badge">제작 샘플</span>
-          <img src="../assets/img/mockup-clinic.jpg" alt="단아한 한의원 제작 샘플 화면" width="1672" height="941" loading="lazy">
-        </a>
-        <div class="pcard-body">
-          <p class="pcard-cat">전문직 · 병원</p>
-          <h3>단아한 한의원</h3>
-          <p class="pcard-desc">의료진 약력 · 진료 탭 · 카테고리 후기 · 예약 폼</p>
-          <div class="pcard-foot"><span class="price">299,000원</span><span class="plan">DELUXE · 5페이지</span></div>
-        </div>
-      </article>
-
-      <article class="pcard rv hide" data-cat="cafe">
+      <article class="pcard">
         <a class="pcard-media" href="https://doorlit.kr/portfolio/cafe/" target="_blank" rel="noopener">
           <span class="badge">제작 샘플</span>
           <img src="../assets/img/mockup-cafe.jpg" alt="밀과 아침 카페 제작 샘플 화면" width="1672" height="941" loading="lazy">
@@ -1116,7 +1158,7 @@ h3,h4,.pcard h3,.step-head h3,.seo-card h3,.calc h3,.geo-card h3,.aidemo .ad-cop
         </div>
       </article>
 
-      <article class="pcard rv hide" data-cat="studio">
+      <article class="pcard">
         <a class="pcard-media" href="https://doorlit.kr/portfolio/pt-studio/" target="_blank" rel="noopener">
           <span class="badge">제작 샘플</span>
           <img src="../assets/img/mockup-pt-studio.jpg" alt="볼트 랩 스튜디오 제작 샘플 화면" width="1672" height="941" loading="lazy">
@@ -1129,7 +1171,7 @@ h3,h4,.pcard h3,.step-head h3,.seo-card h3,.calc h3,.geo-card h3,.aidemo .ad-cop
         </div>
       </article>
 
-      <article class="pcard rv hide" data-cat="edu">
+      <article class="pcard">
         <a class="pcard-media" href="https://doorlit.kr/portfolio/academy/" target="_blank" rel="noopener">
           <span class="badge">제작 샘플</span>
           <img src="../assets/img/mockup-academy.jpg" alt="이룸 영수학원 제작 샘플 화면" width="1672" height="941" loading="lazy">
@@ -1141,35 +1183,14 @@ h3,h4,.pcard h3,.step-head h3,.seo-card h3,.calc h3,.geo-card h3,.aidemo .ad-cop
           <div class="pcard-foot"><span class="price">299,000원</span><span class="plan">DELUXE · 5페이지</span></div>
         </div>
       </article>
-
-      <article class="pcard rv hide" data-cat="edu">
-        <a class="pcard-media" href="https://doorlit.kr/portfolio/math-academy/" target="_blank" rel="noopener">
-          <span class="badge">제작 샘플</span>
-          <img src="../assets/img/mockup-math.jpg" alt="결수학학원 제작 샘플 화면" width="1280" height="720" loading="lazy">
-        </a>
-        <div class="pcard-body">
-          <p class="pcard-cat">교육</p>
-          <h3>결수학학원</h3>
-          <p class="pcard-desc">7섹션 확장형 · 강사진 · 커리큘럼 탭 · 진단 테스트</p>
-          <div class="pcard-foot"><span class="price">99,000원 + 섹션 추가</span><span class="plan">STANDARD · 7섹션</span></div>
-        </div>
-      </article>
-
-      <article class="pcard pcard--more rv" id="pfMore">
-        <button class="pcard-more" type="button" data-cat="all">
-          <span class="pm-plus" aria-hidden="true">+</span>
-          <strong>다른 업종도 같은 방식으로</strong>
-          <small>탭을 누르면 업종별로만 보이고, 필요할 때만 전체로 펼칩니다.</small>
-          <span class="pm-cats"><span>음식·카페</span><span>인테리어</span><span>교육</span><span>세무</span><span>펫살롱</span><span>+9</span></span>
-          <span class="pm-count">14<small>LIVE SAMPLES</small></span>
-          <span class="pm-link">전체 6종 펼쳐 보기 <span class="pm-arrow" aria-hidden="true">→</span></span>
-        </button>
-      </article>
     </div>
 
-    <div class="portfolio-more rv">
-      <p>여기 없는 <b>나머지 8종</b>(청소·펫살롱·식품 제조·세무·필라테스·뷰티 등)도 실제 사이트로 열립니다.</p>
-      <a class="tlink" href="https://doorlit.kr/portfolio/" target="_blank" rel="noopener" style="color:#fff">전체 14종 보기 <span aria-hidden="true">↗</span></a>
+    <div class="pf-cta-row rv">
+      <button class="btn btn--yellow pf-allbtn" type="button" data-pf-open>
+        업종별 포트폴리오 전체 보기
+        <span class="pf-allbtn__arrow" aria-hidden="true">→</span>
+      </button>
+      <p class="pf-cta-note">대표 6종을 업종별로 골라 보기 · 나머지 8종 바로가기 포함</p>
     </div>
   </div>
 </section>
@@ -1701,6 +1722,138 @@ h3,h4,.pcard h3,.step-head h3,.seo-card h3,.calc h3,.geo-card h3,.aidemo .ad-cop
   <a class="btn btn--yellow" href="https://open.kakao.com/o/sUJMxbYi" target="_blank" rel="noopener">카톡 1:1 상담</a>
 </div>
 
+<button class="totop" id="toTop" type="button" aria-label="맨 위로">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M6 14l6-6 6 6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+</button>
+
+<!-- ========== 업종별 포트폴리오 전체 보기 모달 ========== -->
+<div class="pfmodal" id="pfModal" aria-hidden="true">
+  <div class="pfmodal__backdrop" data-pf-close></div>
+  <div class="pfmodal__panel" role="dialog" aria-modal="true" aria-labelledby="pfModalTitle">
+    <div class="pfmodal__top">
+      <div>
+        <p class="eyebrow">03 · Portfolio — All Industries</p>
+        <h2 class="pfmodal__title" id="pfModalTitle">업종별 포트폴리오</h2>
+        <p class="pfmodal__lede">14종 라이브 샘플 중 대표 6종을 업종별로 모았습니다. 탭을 누르면 그 업종만 보이고, 카드를 누르면 실제 사이트가 새 탭에서 열립니다 — 모두 <b>제작 샘플</b>입니다.</p>
+      </div>
+      <button class="pfmodal__close" type="button" aria-label="닫기" data-pf-close>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" stroke-linecap="round"/></svg>
+      </button>
+    </div>
+    <div class="pfmodal__scroll" id="pfModalScroll">
+      <div class="tabs pfmodal__tabs" role="tablist" aria-label="업종별 포트폴리오 필터">
+        <button class="tab is-on" type="button" role="tab" aria-selected="true" data-mcat="all">전체 <span>6</span></button>
+        <button class="tab" type="button" role="tab" aria-selected="false" data-mcat="pro">전문직·병원 <span>2</span></button>
+        <button class="tab" type="button" role="tab" aria-selected="false" data-mcat="cafe">음식·카페 <span>1</span></button>
+        <button class="tab" type="button" role="tab" aria-selected="false" data-mcat="studio">인테리어·스튜디오 <span>1</span></button>
+        <button class="tab" type="button" role="tab" aria-selected="false" data-mcat="edu">교육 <span>2</span></button>
+      </div>
+
+      <div class="pgrid pfmodal__grid" id="mGrid">
+        <article class="pcard" data-mcat="pro">
+          <a class="pcard-media" href="https://doorlit.kr/portfolio/bareun-leaders/" target="_blank" rel="noopener">
+            <span class="badge">제작 샘플</span>
+            <img src="../assets/img/mockup-bareun-leaders.jpg" alt="바른리더스정형외과 제작 샘플 화면" width="1672" height="941" loading="lazy">
+          </a>
+          <div class="pcard-body">
+            <p class="pcard-cat">전문직 · 병원</p>
+            <h3>바른리더스정형외과</h3>
+            <p class="pcard-desc">정형외과 3인 협진 · 진료 분야 탭 · 온라인 예약 폼</p>
+            <div class="pcard-foot"><span class="price">299,000원</span><span class="plan">DELUXE · 5페이지</span></div>
+          </div>
+        </article>
+
+        <article class="pcard" data-mcat="pro">
+          <a class="pcard-media" href="https://doorlit.kr/portfolio/clinic/" target="_blank" rel="noopener">
+            <span class="badge">제작 샘플</span>
+            <img src="../assets/img/mockup-clinic.jpg" alt="단아한 한의원 제작 샘플 화면" width="1672" height="941" loading="lazy">
+          </a>
+          <div class="pcard-body">
+            <p class="pcard-cat">전문직 · 병원</p>
+            <h3>단아한 한의원</h3>
+            <p class="pcard-desc">의료진 약력 · 진료 탭 · 카테고리 후기 · 예약 폼</p>
+            <div class="pcard-foot"><span class="price">299,000원</span><span class="plan">DELUXE · 5페이지</span></div>
+          </div>
+        </article>
+
+        <article class="pcard" data-mcat="cafe">
+          <a class="pcard-media" href="https://doorlit.kr/portfolio/cafe/" target="_blank" rel="noopener">
+            <span class="badge">제작 샘플</span>
+            <img src="../assets/img/mockup-cafe.jpg" alt="밀과 아침 카페 제작 샘플 화면" width="1672" height="941" loading="lazy">
+          </a>
+          <div class="pcard-body">
+            <p class="pcard-cat">음식 · 카페</p>
+            <h3>밀과 아침</h3>
+            <p class="pcard-desc">탭 메뉴판 · 단체 주문 폼 · 지도·영업시간</p>
+            <div class="pcard-foot"><span class="price">99,000원</span><span class="plan">STANDARD · 5섹션</span></div>
+          </div>
+        </article>
+
+        <article class="pcard" data-mcat="studio">
+          <a class="pcard-media" href="https://doorlit.kr/portfolio/pt-studio/" target="_blank" rel="noopener">
+            <span class="badge">제작 샘플</span>
+            <img src="../assets/img/mockup-pt-studio.jpg" alt="볼트 랩 스튜디오 제작 샘플 화면" width="1672" height="941" loading="lazy">
+          </a>
+          <div class="pcard-body">
+            <p class="pcard-cat">인테리어 · 스튜디오</p>
+            <h3>볼트 랩 스튜디오</h3>
+            <p class="pcard-desc">1:1 PT · 프로그램 탭 가격표 · 체험 신청 폼</p>
+            <div class="pcard-foot"><span class="price">99,000원</span><span class="plan">STANDARD · 5섹션</span></div>
+          </div>
+        </article>
+
+        <article class="pcard" data-mcat="edu">
+          <a class="pcard-media" href="https://doorlit.kr/portfolio/academy/" target="_blank" rel="noopener">
+            <span class="badge">제작 샘플</span>
+            <img src="../assets/img/mockup-academy.jpg" alt="이룸 영수학원 제작 샘플 화면" width="1672" height="941" loading="lazy">
+          </a>
+          <div class="pcard-body">
+            <p class="pcard-cat">교육</p>
+            <h3>이룸 영수학원</h3>
+            <p class="pcard-desc">5페이지 구성 · 커리큘럼 로드맵 · 입학 상담 폼</p>
+            <div class="pcard-foot"><span class="price">299,000원</span><span class="plan">DELUXE · 5페이지</span></div>
+          </div>
+        </article>
+
+        <article class="pcard" data-mcat="edu">
+          <a class="pcard-media" href="https://doorlit.kr/portfolio/math-academy/" target="_blank" rel="noopener">
+            <span class="badge">제작 샘플</span>
+            <img src="../assets/img/mockup-math.jpg" alt="결수학학원 제작 샘플 화면" width="1280" height="720" loading="lazy">
+          </a>
+          <div class="pcard-body">
+            <p class="pcard-cat">교육</p>
+            <h3>결수학학원</h3>
+            <p class="pcard-desc">7섹션 확장형 · 강사진 · 커리큘럼 탭 · 진단 테스트</p>
+            <div class="pcard-foot"><span class="price">99,000원 + 섹션 추가</span><span class="plan">STANDARD · 7섹션</span></div>
+          </div>
+        </article>
+      </div>
+
+      <div class="pfrest">
+        <div class="pfrest__head">
+          <p class="pfrest__kicker">MORE SAMPLES · 8</p>
+          <h3>여기 없는 나머지 8종도 실제 사이트로 열립니다</h3>
+          <p>로스터리·컨설팅·펫살롱·식품 제조·필라테스·인테리어·청소·세무까지, 업종마다 다른 8종이 라이브로 준비되어 있습니다.</p>
+        </div>
+        <ul class="pfrest__list">
+          <li><a href="https://doorlit.kr/portfolio/roastery/" target="_blank" rel="noopener"><span><span class="pfrest__cat">음식·카페 · 미니</span><span class="pfrest__name">로스터리 모노</span></span><span class="pfrest__arr" aria-hidden="true">↗</span></a></li>
+          <li><a href="https://doorlit.kr/portfolio/jeongan/" target="_blank" rel="noopener"><span><span class="pfrest__cat">전문직·컨설팅 · 미니</span><span class="pfrest__name">정안 컨설팅</span></span><span class="pfrest__arr" aria-hidden="true">↗</span></a></li>
+          <li><a href="https://doorlit.kr/portfolio/pet-salon/" target="_blank" rel="noopener"><span><span class="pfrest__cat">반려동물 · 펫살롱</span><span class="pfrest__name">온숲 펫살롱 &amp; 호텔</span></span><span class="pfrest__arr" aria-hidden="true">↗</span></a></li>
+          <li><a href="https://doorlit.kr/portfolio/damon-food/" target="_blank" rel="noopener"><span><span class="pfrest__cat">식품 제조 · B2B</span><span class="pfrest__name">담온식품</span></span><span class="pfrest__arr" aria-hidden="true">↗</span></a></li>
+          <li><a href="https://doorlit.kr/portfolio/pilates/" target="_blank" rel="noopener"><span><span class="pfrest__cat">필라테스 · 뷰티</span><span class="pfrest__name">온유 필라테스</span></span><span class="pfrest__arr" aria-hidden="true">↗</span></a></li>
+          <li><a href="https://doorlit.kr/portfolio/interior/" target="_blank" rel="noopener"><span><span class="pfrest__cat">인테리어</span><span class="pfrest__name">더결 인테리어</span></span><span class="pfrest__arr" aria-hidden="true">↗</span></a></li>
+          <li><a href="https://doorlit.kr/portfolio/cleaning/" target="_blank" rel="noopener"><span><span class="pfrest__cat">청소 · 생활시공</span><span class="pfrest__name">바른홈케어</span></span><span class="pfrest__arr" aria-hidden="true">↗</span></a></li>
+          <li><a href="https://doorlit.kr/portfolio/tax-advisory/" target="_blank" rel="noopener"><span><span class="pfrest__cat">세무 · 경영</span><span class="pfrest__name">도원 세무·경영 파트너스</span></span><span class="pfrest__arr" aria-hidden="true">↗</span></a></li>
+        </ul>
+        <div class="pfrest__foot">
+          <a class="btn btn--yellow btn--sm" href="https://doorlit.kr/portfolio/" target="_blank" rel="noopener">전체 14종 포트폴리오 보기 <span aria-hidden="true">↗</span></a>
+          <p>마음에 드는 샘플만 알려주시면 같은 구성으로 바로 견적을 안내해 드립니다.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
 <script>
 (function(){
   "use strict";
@@ -1710,6 +1863,7 @@ h3,h4,.pcard h3,.step-head h3,.seo-card h3,.calc h3,.geo-card h3,.aidemo .ad-cop
   var themed = [].slice.call(document.querySelectorAll('[data-nav-theme]'));
   var mnav = document.getElementById('mnav');
   var burger = document.getElementById('burger');
+  var toTop = document.getElementById('toTop');
   var ticking = false;
 
   function updateHeader(){
@@ -1721,6 +1875,7 @@ h3,h4,.pcard h3,.step-head h3,.seo-card h3,.calc h3,.geo-card h3,.aidemo .ad-cop
     }
     if (header.getAttribute('data-theme') !== theme) header.setAttribute('data-theme', theme);
     header.classList.toggle('is-stuck', window.pageYOffset > 24);
+    if (toTop) toTop.classList.toggle('show', window.pageYOffset > 360);
     ticking = false;
   }
   window.addEventListener('scroll', function(){
@@ -1809,52 +1964,95 @@ h3,h4,.pcard h3,.step-head h3,.seo-card h3,.calc h3,.geo-card h3,.aidemo .ad-cop
     kickHero();
   }
 
-  /* ---------- portfolio filter (대표 업종 우선, 전체는 더보기 타일로) ---------- */
-  var tabs = [].slice.call(document.querySelectorAll('.tab'));
-  var cards = [].slice.call(document.querySelectorAll('#pgrid .pcard:not(.pcard--more)'));
-  var pgrid = document.getElementById('pgrid');
-  var pfMore = document.getElementById('pfMore');
-  var pfHint = document.getElementById('pfHint');
-  var CAT_LABEL = {pro:'전문직·병원', cafe:'음식·카페', studio:'인테리어·스튜디오', edu:'교육', all:'전체'};
+  /* ---------- portfolio modal ---------- */
+  var pfModal = document.getElementById('pfModal');
+  var pfScroll = document.getElementById('pfModalScroll');
+  var pfTabs = [].slice.call(document.querySelectorAll('#pfModal .tab'));
+  var pfCards = [].slice.call(document.querySelectorAll('#mGrid .pcard'));
+  var pfLastFocus = null;
 
-  function applyFilter(cat, animate){
-    tabs.forEach(function(t){
-      var on = t.getAttribute('data-cat') === cat;
+  function pfFilter(cat, animate){
+    pfTabs.forEach(function(t){
+      var on = t.getAttribute('data-mcat') === cat;
       t.classList.toggle('is-on', on);
       t.setAttribute('aria-selected', on ? 'true' : 'false');
     });
-    var shown = 0;
-    cards.forEach(function(card, i){
-      var show = (cat === 'all') || (card.getAttribute('data-cat') === cat);
+    pfCards.forEach(function(card, i){
+      var show = (cat === 'all') || (card.getAttribute('data-mcat') === cat);
       if (show){
-        shown++;
         card.classList.remove('hide');
         card.classList.remove('anim');
         if (animate){
-          card.classList.add('in');
           void card.offsetWidth;
-          card.style.animationDelay = (i * 45) + 'ms';
+          card.style.animationDelay = (i * 40) + 'ms';
           card.classList.add('anim');
         }
       } else {
         card.classList.add('hide');
       }
     });
-    if (pgrid) pgrid.setAttribute('data-n', String(shown));
-    if (pfMore) pfMore.classList.toggle('hide', cat === 'all');
-    if (pfHint){
-      pfHint.innerHTML = cat === 'all'
-        ? '전체 <b>6종</b>을 모두 펼쳤습니다 · 카드를 누르면 실제 사이트가 열립니다'
-        : '지금은 대표 업종 <b>' + CAT_LABEL[cat] + ' ' + shown + '종</b>만 펼쳐 봤습니다';
-    }
   }
-  tabs.forEach(function(tab){
-    tab.addEventListener('click', function(){ applyFilter(tab.getAttribute('data-cat'), true); });
-  });
-  if (pfMore){
-    pfMore.querySelector('.pcard-more').addEventListener('click', function(){ applyFilter('all', true); });
+
+  function openPfModal(){
+    if (!pfModal || pfModal.classList.contains('is-open')) return;
+    pfLastFocus = document.activeElement;
+    pfFilter('all', false);
+    pfModal.classList.add('is-open');
+    pfModal.setAttribute('aria-hidden', 'false');
+    document.documentElement.classList.add('pfmodal-open');
+    if (pfScroll) pfScroll.scrollTop = 0;
+    var closeBtn = pfModal.querySelector('.pfmodal__close');
+    window.setTimeout(function(){
+      if (closeBtn && pfModal.classList.contains('is-open')) closeBtn.focus({preventScroll:true});
+    }, 60);
   }
-  applyFilter('pro', false);
+
+  function closePfModal(){
+    if (!pfModal || !pfModal.classList.contains('is-open')) return;
+    pfModal.classList.remove('is-open');
+    pfModal.setAttribute('aria-hidden', 'true');
+    document.documentElement.classList.remove('pfmodal-open');
+    if (pfLastFocus && pfLastFocus.focus) pfLastFocus.focus({preventScroll:true});
+  }
+
+  if (pfModal){
+    [].forEach.call(document.querySelectorAll('[data-pf-open]'), function(el){
+      el.addEventListener('click', function(e){
+        e.preventDefault();
+        if (mnav) mnav.classList.remove('open');
+        if (burger) burger.setAttribute('aria-expanded', 'false');
+        openPfModal();
+      });
+    });
+    pfTabs.forEach(function(tab){
+      tab.addEventListener('click', function(){
+        pfFilter(tab.getAttribute('data-mcat'), true);
+        if (pfScroll) pfScroll.scrollTo({top:0, behavior:'smooth'});
+      });
+    });
+    pfModal.addEventListener('click', function(e){
+      if (e.target === pfModal || (e.target.closest && e.target.closest('[data-pf-close]'))) closePfModal();
+    });
+    document.addEventListener('keydown', function(e){
+      if (!pfModal.classList.contains('is-open')) return;
+      if (e.key === 'Escape' || e.key === 'Esc'){ e.preventDefault(); closePfModal(); return; }
+      if (e.key === 'Tab'){
+        var f = [].slice.call(pfModal.querySelectorAll('a[href],button:not([disabled])')).filter(function(el){ return el.offsetParent !== null; });
+        if (!f.length) return;
+        var first = f[0], last = f[f.length - 1];
+        if (e.shiftKey && document.activeElement === first){ e.preventDefault(); last.focus(); }
+        else if (!e.shiftKey && document.activeElement === last){ e.preventDefault(); first.focus(); }
+      }
+    });
+  }
+
+  /* ---------- scroll to top ---------- */
+  if (toTop){
+    toTop.addEventListener('click', function(){
+      var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      window.scrollTo({top:0, behavior: reduce ? 'auto' : 'smooth'});
+    });
+  }
 
   /* ---------- scenes ---------- */
   var scenes = [].slice.call(document.querySelectorAll('[data-scene]'));
