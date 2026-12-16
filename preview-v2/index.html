@@ -248,15 +248,19 @@ h2.h2{
 }
 
 /* ========== 4. FACTS (yellow) ========== */
-.facts{background:var(--yellow);color:var(--navy)}
-.facts::before{
-  content:"";position:absolute;inset:0;z-index:0;pointer-events:none;opacity:.5;
-  background:
-    radial-gradient(60% 50% at 18% 0%,rgba(255,255,255,.55),transparent 62%),
-    radial-gradient(50% 60% at 92% 34%,rgba(245,158,11,.42),transparent 70%);
-  animation:sheen 16s ease-in-out infinite alternate;
+.facts{
+  background-color:var(--yellow);
+  background-image:
+    radial-gradient(46% 32% at 12% 88%,rgba(255,255,255,.5),transparent 62%),
+    radial-gradient(40% 34% at 90% 72%,rgba(245,158,11,.34),transparent 66%);
+  background-repeat:no-repeat;
+  color:var(--navy);
+  animation:sheenBg 20s ease-in-out infinite alternate;
 }
-@keyframes sheen{from{transform:translate3d(-2%,0,0) scale(1)}to{transform:translate3d(3%,-2%,0) scale(1.08)}}
+@keyframes sheenBg{
+  from{background-position:0% 0%,100% 0%}
+  to{background-position:8% -4%,92% 6%}
+}
 .facts-marquee{
   position:absolute;left:0;right:0;top:clamp(30px,5vw,64px);z-index:0;overflow:hidden;
   pointer-events:none;user-select:none;
@@ -595,14 +599,15 @@ h2.h2{
 }
 
 /* ========== 8. GEO (navy) ========== */
-.geo{background:var(--navy);color:#fff}
+.geo{
+  background-color:var(--navy);
+  background-image:radial-gradient(42% 40% at 50% 64%,rgba(37,99,235,.20),transparent 68%);
+  background-repeat:no-repeat;
+  color:#fff;
+}
 .geo-band{background:linear-gradient(180deg,var(--warm) 0%,#9AA6B8 38%,#2B3550 74%,var(--navy) 100%)}
 .geo-band.band--tall{height:clamp(96px,11vw,140px)}
-.geo::before{
-  content:"";position:absolute;z-index:0;left:50%;top:-160px;transform:translateX(-50%);
-  width:1000px;height:600px;border-radius:50%;
-  background:radial-gradient(circle,rgba(37,99,235,.20),transparent 66%);
-}
+
 .geo-grid{display:grid;grid-template-columns:1.02fr .98fr;gap:clamp(26px,4vw,56px);align-items:start}
 .geo .h2{max-width:16em}
 .geo-checks{list-style:none;margin:clamp(22px,3vw,30px) 0 0;padding:0;display:grid;gap:10px}
