@@ -274,20 +274,15 @@ h3,h4,.pcard h3,.step-head h3,.seo-card h3,.calc h3,.geo-card h3,.aidemo .ad-cop
   font-style:normal;position:relative;display:inline-block;color:var(--yellow);white-space:nowrap;
 }
 .hero h1 em::after{
-  content:"";position:absolute;left:0;right:0;bottom:-.01em;height:.13em;border-radius:99px;
-  background:linear-gradient(90deg,rgba(250,204,21,.9),rgba(250,204,21,.32) 72%,rgba(250,204,21,.06));
+  content:"";position:absolute;left:0;right:0;bottom:-.01em;height:.12em;border-radius:99px;
+  background:linear-gradient(100deg,rgba(250,204,21,.92) 0%,rgba(250,204,21,.34) 42%,rgba(255,255,255,.95) 52%,rgba(250,204,21,.34) 62%,rgba(250,204,21,.92) 100%);
+  background-size:280% 100%;background-position:100% 0;
   box-shadow:0 0 22px rgba(250,204,21,.4);
   transform:scaleX(0);transform-origin:left;
-  animation:underline .95s 1.15s var(--ease) forwards;
-}
-.hero h1 em::before{
-  content:"";position:absolute;left:0;right:0;bottom:-.01em;height:.13em;border-radius:99px;
-  background:linear-gradient(90deg,transparent,rgba(255,255,255,.92),transparent);
-  transform:translateX(-130%) skewX(-14deg);opacity:0;
-  animation:underShine 5.2s 2.4s var(--ease) infinite;
+  animation:underline .95s 1.15s var(--ease) forwards, underShine 5.6s 2.6s linear infinite;
 }
 @keyframes underline{to{transform:scaleX(1)}}
-@keyframes underShine{0%{transform:translateX(-130%) skewX(-14deg);opacity:0}9%{opacity:.95}26%,100%{transform:translateX(130%) skewX(-14deg);opacity:0}}
+@keyframes underShine{0%,72%{background-position:100% 0}100%{background-position:-40% 0}}
 .hero p.sub{margin:0 0 26px;font-size:clamp(15px,1.4vw,17.5px);line-height:1.75;color:rgba(255,255,255,.70);max-width:34em}
 .hero-cta{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:26px}
 .hero-facts{display:flex;flex-wrap:wrap;gap:10px 22px;padding-top:22px;border-top:1px solid rgba(255,255,255,.12)}
@@ -913,12 +908,13 @@ h3,h4,.pcard h3,.step-head h3,.seo-card h3,.calc h3,.geo-card h3,.aidemo .ad-cop
   body{padding-bottom:74px}
 }
 @media (max-width:420px){
-  .hero h1{font-size:30px;line-height:1.24;letter-spacing:-.04em}
+  .hero h1{font-size:28px;line-height:1.28;letter-spacing:-.038em}
   .float-chip--a{display:none}
 }
 @media (max-width:640px){
-  .hero h1{line-height:1.22}
+  .hero h1{line-height:1.26}
   .hline{padding-bottom:.06em;margin-bottom:-.06em}
+  .hero__lines{display:none}
 }
 @media (prefers-reduced-motion:reduce){
   *,*::before,*::after{animation-duration:.001ms !important;animation-iteration-count:1 !important;transition-duration:.001ms !important}
