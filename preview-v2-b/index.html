@@ -494,9 +494,12 @@ h3,h4,.pcard h3,.step-head h3,.seo-card h3,.calc h3,.geo-card h3,.aidemo .ad-cop
 .pcard-cat{display:inline-block;margin:0 0 8px;font-family:var(--font-en);font-size:10.5px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:rgba(255,255,255,.44)}
 .pcard h3{margin:0 0 6px;font-size:18.5px;font-weight:800;letter-spacing:-.035em;color:#fff}
 .pcard-desc{margin:0 0 14px;font-size:13px;line-height:1.55;color:rgba(255,255,255,.55);min-height:2.9em}
-.pcard-foot{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-top:auto;padding-top:12px;border-top:1px solid rgba(255,255,255,.09)}
-.pcard-foot .price{font-family:var(--font-en);font-size:15.5px;font-weight:800;letter-spacing:-.03em;color:var(--yellow);font-variant-numeric:tabular-nums}
-.pcard-foot .plan{font-family:var(--font-en);font-size:11px;letter-spacing:.04em;color:rgba(255,255,255,.44)}
+.pcard-foot{display:flex;flex-direction:column;align-items:flex-start;gap:3px;min-height:70px;margin-top:auto;padding-top:12px;border-top:1px solid rgba(255,255,255,.09)}
+.pcard-foot .price{font-family:var(--font-en);font-size:17px;font-weight:800;letter-spacing:-.03em;line-height:1.25;color:var(--yellow);font-variant-numeric:tabular-nums}
+.pcard-foot .plan{font-family:var(--font-en);font-size:11px;letter-spacing:.03em;line-height:1.45;color:rgba(255,255,255,.52)}
+.pcard-foot .pcalc{font-size:10.5px;line-height:1.45;color:rgba(255,255,255,.34);font-variant-numeric:tabular-nums}
+.pf-price-note{margin:14px 0 0;font-size:12px;line-height:1.65;color:rgba(255,255,255,.44);text-align:center}
+.pf-price-note b{color:rgba(255,255,255,.72);font-weight:600}
 @media (max-width:960px){
   .pf-showcase{grid-template-columns:repeat(2,minmax(0,1fr))}
   .pgrid{grid-template-columns:repeat(2,minmax(0,1fr))}
@@ -562,12 +565,15 @@ html.pfmodal-open,html.pfmodal-open body{overflow:hidden}
 .pfrest__head h3{margin:0 0 6px;font-size:clamp(18px,2vw,22px);font-weight:800;letter-spacing:-.03em;color:#fff}
 .pfrest__head p{margin:0;font-size:13px;line-height:1.65;color:rgba(255,255,255,.55)}
 .pfrest__list{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin:16px 0 0;padding:0;list-style:none}
-.pfrest__list a{display:flex;align-items:center;gap:8px;height:100%;padding:11px 13px;border-radius:12px;border:1px solid rgba(255,255,255,.1);background:rgba(255,255,255,.035);color:#fff;transition:border-color .22s,background-color .22s,transform .22s var(--ease)}
+.pfrest__list a{display:flex;align-items:flex-start;gap:8px;height:100%;padding:11px 13px;border-radius:12px;border:1px solid rgba(255,255,255,.1);background:rgba(255,255,255,.035);color:#fff;transition:border-color .22s,background-color .22s,transform .22s var(--ease)}
 .pfrest__list a:hover{border-color:rgba(232,197,110,.5);background:rgba(232,197,110,.07);transform:translateY(-2px)}
 .pfrest__cat,.pfrest__name{display:block}
 .pfrest__cat{font-family:var(--font-en);font-size:9.5px;font-weight:600;letter-spacing:.1em;color:rgba(255,255,255,.45);text-transform:uppercase}
 .pfrest__name{font-size:13.5px;font-weight:800;letter-spacing:-.02em;line-height:1.35}
-.pfrest__arr{margin-left:auto;flex:none;font-family:var(--font-en);font-size:13px;color:var(--yellow);opacity:.75}
+.pfrest__meta{display:block;margin-top:5px;font-size:10.5px;line-height:1.5;color:rgba(255,255,255,.52);font-variant-numeric:tabular-nums}
+.pfrest__meta b{color:var(--yellow);font-weight:800}
+.pfrest__calc{display:block;font-size:9.5px;line-height:1.45;color:rgba(255,255,255,.32);font-variant-numeric:tabular-nums}
+.pfrest__arr{margin-left:auto;margin-top:2px;flex:none;font-family:var(--font-en);font-size:13px;color:var(--yellow);opacity:.75}
 .pfrest__foot{display:flex;flex-wrap:wrap;align-items:center;gap:12px 16px;margin-top:18px}
 .pfrest__foot p{margin:0;font-size:12.5px;color:rgba(255,255,255,.5)}
 @media (max-width:900px){.pfrest__list{grid-template-columns:repeat(2,minmax(0,1fr))}}
@@ -1216,7 +1222,7 @@ h3,h4,.pcard h3,.step-head h3,.seo-card h3,.calc h3,.geo-card h3,.aidemo .ad-cop
     <div class="sec-head rv">
       <p class="eyebrow">03 <i>· Portfolio</i></p>
       <h2 class="h2">업종이 다르면,<br>첫 화면도 달라야 합니다.</h2>
-      <p class="lede">14종 라이브 샘플 중 업종이 서로 다른 대표 4종을 먼저 골랐습니다. 카드를 누르면 실제 사이트가 그대로 열리고, 업종별 전체 6종과 나머지 8종은 아래 버튼에서 한눈에 보실 수 있습니다 — 모두 <b style="color:#fff">제작 샘플</b>입니다.</p>
+      <p class="lede">14종 라이브 샘플 중 업종이 서로 다른 대표 4종을 먼저 골랐습니다. 카드를 누르면 실제 사이트가 그대로 열리고, 업종별 전체 6종과 나머지 8종은 아래 버튼에서 한눈에 보실 수 있습니다 — 모두 <b style="color:#fff">제작 샘플</b>입니다. 카드 하단에 <b style="color:#fff">실제 페이지·섹션 구성과 그 구성 그대로의 금액</b>을 함께 적었습니다.</p>
     </div>
 
     <div class="pf-showcase rv" role="region" aria-label="업종별 대표 포트폴리오 4종">
@@ -1229,7 +1235,7 @@ h3,h4,.pcard h3,.step-head h3,.seo-card h3,.calc h3,.geo-card h3,.aidemo .ad-cop
           <p class="pcard-cat">전문직 · 병원</p>
           <h3>바른리더스정형외과</h3>
           <p class="pcard-desc">정형외과 3인 협진 · 진료 분야 탭 · 온라인 예약 폼</p>
-          <div class="pcard-foot"><span class="price">299,000원</span><span class="plan">DELUXE · 5페이지</span></div>
+          <div class="pcard-foot"><span class="price">389,000원</span><span class="plan">DELUXE · 5페이지 30섹션 · 팝업 1개 무료</span><span class="pcalc">299,000 + 섹션 5개 90,000</span></div>
         </div>
       </article>
 
@@ -1242,7 +1248,7 @@ h3,h4,.pcard h3,.step-head h3,.seo-card h3,.calc h3,.geo-card h3,.aidemo .ad-cop
           <p class="pcard-cat">음식 · 카페</p>
           <h3>밀과 아침</h3>
           <p class="pcard-desc">탭 메뉴판 · 단체 주문 폼 · 지도·영업시간</p>
-          <div class="pcard-foot"><span class="price">99,000원</span><span class="plan">STANDARD · 5섹션</span></div>
+          <div class="pcard-foot"><span class="price">99,000원</span><span class="plan">STANDARD · 1페이지 5섹션</span></div>
         </div>
       </article>
 
@@ -1255,7 +1261,7 @@ h3,h4,.pcard h3,.step-head h3,.seo-card h3,.calc h3,.geo-card h3,.aidemo .ad-cop
           <p class="pcard-cat">인테리어 · 스튜디오</p>
           <h3>볼트 랩 스튜디오</h3>
           <p class="pcard-desc">1:1 PT · 프로그램 탭 가격표 · 체험 신청 폼</p>
-          <div class="pcard-foot"><span class="price">99,000원</span><span class="plan">STANDARD · 5섹션</span></div>
+          <div class="pcard-foot"><span class="price">99,000원</span><span class="plan">STANDARD · 1페이지 5섹션</span></div>
         </div>
       </article>
 
@@ -1268,10 +1274,12 @@ h3,h4,.pcard h3,.step-head h3,.seo-card h3,.calc h3,.geo-card h3,.aidemo .ad-cop
           <p class="pcard-cat">교육</p>
           <h3>이룸 영수학원</h3>
           <p class="pcard-desc">5페이지 구성 · 커리큘럼 로드맵 · 입학 상담 폼</p>
-          <div class="pcard-foot"><span class="price">299,000원</span><span class="plan">DELUXE · 5페이지</span></div>
+          <div class="pcard-foot"><span class="price">299,000원</span><span class="plan">DELUXE · 5페이지 22섹션</span></div>
         </div>
       </article>
     </div>
+
+    <p class="pf-price-note rv">카드 하단 금액은 각 샘플의 실제 구성(페이지·섹션) 그대로 제작할 때의 정찰 금액입니다. 섹션 수는 실제 페이지의 화면 블록 수 기준이고, 상품 기본 범위를 넘는 섹션은 가격표의 <b>섹션 추가 단가</b>를 그대로 적용했습니다.</p>
 
     <div class="pf-cta-row rv">
       <button class="btn btn--yellow pf-allbtn" type="button" data-pf-open>
@@ -1528,18 +1536,13 @@ h3,h4,.pcard h3,.step-head h3,.seo-card h3,.calc h3,.geo-card h3,.aidemo .ad-cop
         <ul class="ct-list" id="ctList">
           <li><span>STANDARD · 랜딩페이지</span><b>99,000원</b></li>
         </ul>
-        <p class="ct-meta">기본 포함 · <b>맞춤 디자인</b> · <b>검색 등록 증빙 4종</b> · PC·모바일 검수<br>표에 없는 추가 비용은 청구하지 않습니다.</p>
+        <p class="ct-meta" id="ctMeta">기본 포함 · <b>맞춤 디자인</b> · <b>검색 등록 증빙 4종</b>(개인 도메인 시) · PC·모바일 검수<br>표에 없는 추가 비용은 청구하지 않습니다.</p>
         <a class="btn btn--yellow" href="#contact" id="calcCta">이 견적으로 바로 상담 신청</a>
         <p class="calc-fine">아임웹 이용료·도메인(연 2만 원대)은 고객님 계정으로 직접 결제됩니다. 크몽 안전결제 가능.</p>
       </div>
     </div>
 
-    <p class="p-note rv">
-      <span>팝업 20,000원 (DELUXE부터 무료)</span>
-      <span>페이지 추가 70,000 / 90,000원</span>
-      <span>추가 수정 1회 20,000원</span>
-      <span>현금영수증 발행 가능</span>
-    </p>
+    <p class="p-note rv">현금영수증 발행 가능 · 세금계산서·카드결제는 크몽(@도어릿) 안전결제 이용</p>
 
     <!-- transparent options & support policy -->
     <div class="cost-grid rv">
@@ -1852,7 +1855,7 @@ h3,h4,.pcard h3,.step-head h3,.seo-card h3,.calc h3,.geo-card h3,.aidemo .ad-cop
       <div>
         <p class="eyebrow">03 <i>· Portfolio — All</i></p>
         <h2 class="pfmodal__title" id="pfModalTitle">업종별 포트폴리오</h2>
-        <p class="pfmodal__lede">14종 라이브 샘플 중 대표 6종을 업종별로 모았습니다. 탭을 누르면 그 업종만 보이고, 카드를 누르면 실제 사이트가 새 탭에서 열립니다 — 모두 <b>제작 샘플</b>입니다.</p>
+        <p class="pfmodal__lede">14종 라이브 샘플 중 대표 6종을 업종별로 모았습니다. 탭을 누르면 그 업종만 보이고, 카드를 누르면 실제 사이트가 새 탭에서 열립니다 — 모두 <b>제작 샘플</b>입니다. 카드 하단에는 각 샘플의 <b>실제 페이지·섹션 구성</b>과 그 구성 그대로 제작할 때의 <b>총 금액</b>을 적었습니다.</p>
       </div>
       <button class="pfmodal__close" type="button" aria-label="닫기" data-pf-close>
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" stroke-linecap="round"/></svg>
@@ -1877,7 +1880,7 @@ h3,h4,.pcard h3,.step-head h3,.seo-card h3,.calc h3,.geo-card h3,.aidemo .ad-cop
             <p class="pcard-cat">전문직 · 병원</p>
             <h3>바른리더스정형외과</h3>
             <p class="pcard-desc">정형외과 3인 협진 · 진료 분야 탭 · 온라인 예약 폼</p>
-            <div class="pcard-foot"><span class="price">299,000원</span><span class="plan">DELUXE · 5페이지</span></div>
+            <div class="pcard-foot"><span class="price">389,000원</span><span class="plan">DELUXE · 5페이지 30섹션 · 팝업 1개 무료</span><span class="pcalc">299,000 + 섹션 5개 90,000</span></div>
           </div>
         </article>
 
@@ -1890,7 +1893,7 @@ h3,h4,.pcard h3,.step-head h3,.seo-card h3,.calc h3,.geo-card h3,.aidemo .ad-cop
             <p class="pcard-cat">전문직 · 병원</p>
             <h3>단아한 한의원</h3>
             <p class="pcard-desc">의료진 약력 · 진료 탭 · 카테고리 후기 · 예약 폼</p>
-            <div class="pcard-foot"><span class="price">299,000원</span><span class="plan">DELUXE · 5페이지</span></div>
+            <div class="pcard-foot"><span class="price">299,000원</span><span class="plan">DELUXE · 5페이지 25섹션</span></div>
           </div>
         </article>
 
@@ -1903,7 +1906,7 @@ h3,h4,.pcard h3,.step-head h3,.seo-card h3,.calc h3,.geo-card h3,.aidemo .ad-cop
             <p class="pcard-cat">음식 · 카페</p>
             <h3>밀과 아침</h3>
             <p class="pcard-desc">탭 메뉴판 · 단체 주문 폼 · 지도·영업시간</p>
-            <div class="pcard-foot"><span class="price">99,000원</span><span class="plan">STANDARD · 5섹션</span></div>
+            <div class="pcard-foot"><span class="price">99,000원</span><span class="plan">STANDARD · 1페이지 5섹션</span></div>
           </div>
         </article>
 
@@ -1916,7 +1919,7 @@ h3,h4,.pcard h3,.step-head h3,.seo-card h3,.calc h3,.geo-card h3,.aidemo .ad-cop
             <p class="pcard-cat">인테리어 · 스튜디오</p>
             <h3>볼트 랩 스튜디오</h3>
             <p class="pcard-desc">1:1 PT · 프로그램 탭 가격표 · 체험 신청 폼</p>
-            <div class="pcard-foot"><span class="price">99,000원</span><span class="plan">STANDARD · 5섹션</span></div>
+            <div class="pcard-foot"><span class="price">99,000원</span><span class="plan">STANDARD · 1페이지 5섹션</span></div>
           </div>
         </article>
 
@@ -1929,7 +1932,7 @@ h3,h4,.pcard h3,.step-head h3,.seo-card h3,.calc h3,.geo-card h3,.aidemo .ad-cop
             <p class="pcard-cat">교육</p>
             <h3>이룸 영수학원</h3>
             <p class="pcard-desc">5페이지 구성 · 커리큘럼 로드맵 · 입학 상담 폼</p>
-            <div class="pcard-foot"><span class="price">299,000원</span><span class="plan">DELUXE · 5페이지</span></div>
+            <div class="pcard-foot"><span class="price">299,000원</span><span class="plan">DELUXE · 5페이지 22섹션</span></div>
           </div>
         </article>
 
@@ -1942,7 +1945,7 @@ h3,h4,.pcard h3,.step-head h3,.seo-card h3,.calc h3,.geo-card h3,.aidemo .ad-cop
             <p class="pcard-cat">교육</p>
             <h3>결수학학원</h3>
             <p class="pcard-desc">7섹션 확장형 · 강사진 · 커리큘럼 탭 · 진단 테스트</p>
-            <div class="pcard-foot"><span class="price">99,000원 + 섹션 추가</span><span class="plan">STANDARD · 7섹션</span></div>
+            <div class="pcard-foot"><span class="price">134,000원</span><span class="plan">STANDARD · 1페이지 7섹션</span><span class="pcalc">99,000 + 섹션 2개 35,000</span></div>
           </div>
         </article>
       </div>
@@ -1954,14 +1957,14 @@ h3,h4,.pcard h3,.step-head h3,.seo-card h3,.calc h3,.geo-card h3,.aidemo .ad-cop
           <p>로스터리·컨설팅·펫살롱·식품 제조·필라테스·인테리어·청소·세무까지, 업종마다 다른 8종이 라이브로 준비되어 있습니다.</p>
         </div>
         <ul class="pfrest__list">
-          <li><a href="https://doorlit.kr/portfolio/roastery/" target="_blank" rel="noopener"><span><span class="pfrest__cat">음식·카페 · 미니</span><span class="pfrest__name">로스터리 모노</span></span><span class="pfrest__arr" aria-hidden="true">↗</span></a></li>
-          <li><a href="https://doorlit.kr/portfolio/jeongan/" target="_blank" rel="noopener"><span><span class="pfrest__cat">전문직·컨설팅 · 미니</span><span class="pfrest__name">정안 컨설팅</span></span><span class="pfrest__arr" aria-hidden="true">↗</span></a></li>
-          <li><a href="https://doorlit.kr/portfolio/pet-salon/" target="_blank" rel="noopener"><span><span class="pfrest__cat">반려동물 · 펫살롱</span><span class="pfrest__name">온숲 펫살롱 &amp; 호텔</span></span><span class="pfrest__arr" aria-hidden="true">↗</span></a></li>
-          <li><a href="https://doorlit.kr/portfolio/damon-food/" target="_blank" rel="noopener"><span><span class="pfrest__cat">식품 제조 · B2B</span><span class="pfrest__name">담온식품</span></span><span class="pfrest__arr" aria-hidden="true">↗</span></a></li>
-          <li><a href="https://doorlit.kr/portfolio/pilates/" target="_blank" rel="noopener"><span><span class="pfrest__cat">필라테스 · 뷰티</span><span class="pfrest__name">온유 필라테스</span></span><span class="pfrest__arr" aria-hidden="true">↗</span></a></li>
-          <li><a href="https://doorlit.kr/portfolio/interior/" target="_blank" rel="noopener"><span><span class="pfrest__cat">인테리어</span><span class="pfrest__name">더결 인테리어</span></span><span class="pfrest__arr" aria-hidden="true">↗</span></a></li>
-          <li><a href="https://doorlit.kr/portfolio/cleaning/" target="_blank" rel="noopener"><span><span class="pfrest__cat">청소 · 생활시공</span><span class="pfrest__name">바른홈케어</span></span><span class="pfrest__arr" aria-hidden="true">↗</span></a></li>
-          <li><a href="https://doorlit.kr/portfolio/tax-advisory/" target="_blank" rel="noopener"><span><span class="pfrest__cat">세무 · 경영</span><span class="pfrest__name">도원 세무·경영 파트너스</span></span><span class="pfrest__arr" aria-hidden="true">↗</span></a></li>
+          <li><a href="https://doorlit.kr/portfolio/roastery/" target="_blank" rel="noopener"><span><span class="pfrest__cat">음식·카페 · 미니</span><span class="pfrest__name">로스터리 모노</span><span class="pfrest__meta">1페이지 · 1섹션 · <b>30,000원</b></span></span><span class="pfrest__arr" aria-hidden="true">↗</span></a></li>
+          <li><a href="https://doorlit.kr/portfolio/jeongan/" target="_blank" rel="noopener"><span><span class="pfrest__cat">전문직·컨설팅 · 미니</span><span class="pfrest__name">정안 컨설팅</span><span class="pfrest__meta">1페이지 · 1섹션 · <b>30,000원</b></span></span><span class="pfrest__arr" aria-hidden="true">↗</span></a></li>
+          <li><a href="https://doorlit.kr/portfolio/pet-salon/" target="_blank" rel="noopener"><span><span class="pfrest__cat">반려동물 · 펫살롱</span><span class="pfrest__name">온숲 펫살롱 &amp; 호텔</span><span class="pfrest__meta">1페이지 · 5섹션 · <b>99,000원</b></span></span><span class="pfrest__arr" aria-hidden="true">↗</span></a></li>
+          <li><a href="https://doorlit.kr/portfolio/damon-food/" target="_blank" rel="noopener"><span><span class="pfrest__cat">식품 제조 · B2B</span><span class="pfrest__name">담온식품</span><span class="pfrest__meta">5페이지 · 31섹션 · <b>409,000원</b></span><span class="pfrest__calc">299,000 + 섹션 6개 110,000</span></span><span class="pfrest__arr" aria-hidden="true">↗</span></a></li>
+          <li><a href="https://doorlit.kr/portfolio/pilates/" target="_blank" rel="noopener"><span><span class="pfrest__cat">필라테스 · 뷰티</span><span class="pfrest__name">온유 필라테스</span><span class="pfrest__meta">1페이지 · 5섹션 · <b>99,000원</b></span></span><span class="pfrest__arr" aria-hidden="true">↗</span></a></li>
+          <li><a href="https://doorlit.kr/portfolio/interior/" target="_blank" rel="noopener"><span><span class="pfrest__cat">인테리어</span><span class="pfrest__name">더결 인테리어</span><span class="pfrest__meta">1페이지 · 5섹션 · <b>99,000원</b></span></span><span class="pfrest__arr" aria-hidden="true">↗</span></a></li>
+          <li><a href="https://doorlit.kr/portfolio/cleaning/" target="_blank" rel="noopener"><span><span class="pfrest__cat">청소 · 생활시공</span><span class="pfrest__name">바른홈케어</span><span class="pfrest__meta">1페이지 · 10섹션 · <b>189,000원</b></span><span class="pfrest__calc">99,000 + 섹션 5개 90,000</span></span><span class="pfrest__arr" aria-hidden="true">↗</span></a></li>
+          <li><a href="https://doorlit.kr/portfolio/tax-advisory/" target="_blank" rel="noopener"><span><span class="pfrest__cat">세무 · 경영</span><span class="pfrest__name">도원 세무·경영 파트너스</span><span class="pfrest__meta">10페이지 · 45섹션 · <b>649,000원</b></span></span><span class="pfrest__arr" aria-hidden="true">↗</span></a></li>
         </ul>
         <div class="pfrest__foot">
           <a class="btn btn--yellow btn--sm" href="https://doorlit.kr/portfolio/" target="_blank" rel="noopener">전체 14종 포트폴리오 보기 <span aria-hidden="true">↗</span></a>
@@ -2247,7 +2250,12 @@ h3,h4,.pcard h3,.step-head h3,.seo-card h3,.calc h3,.geo-card h3,.aidemo .ad-cop
   var state = {product:'standard', sections:0, popup:false};
   var totalNum = document.getElementById('totalNum');
   var ctList = document.getElementById('ctList');
+  var ctMeta = document.getElementById('ctMeta');
   var popupRow = document.getElementById('popupRow');
+  var CT_META = {
+    short: '기본 포함 · <b>맞춤 디자인</b> · <b>검색 파일(robots·sitemap)</b> · PC·모바일 검수',
+    full: '기본 포함 · <b>맞춤 디자인</b> · <b>검색 등록 증빙 4종</b>(개인 도메인 시) · PC·모바일 검수'
+  };
 
   function won(n){ return n.toLocaleString('ko-KR') + '원'; }
 
@@ -2266,6 +2274,11 @@ h3,h4,.pcard h3,.step-head h3,.seo-card h3,.calc h3,.geo-card h3,.aidemo .ad-cop
     if (state.sections > 0) rows += '<li><span>섹션 추가 ' + state.sections + '개</span><b>' + won(secAdd) + '</b></li>';
     if (state.popup) rows += '<li' + (p.popupFree ? ' class="is-free"' : '') + '><span>이벤트·공지 팝업</span><b>' + (p.popupFree ? '포함 (무료)' : won(popupAdd)) + '</b></li>';
     ctList.innerHTML = rows;
+
+    if (ctMeta){
+      var basic = (state.product === 'mini' || state.product === 'onepage') ? CT_META.short : CT_META.full;
+      ctMeta.innerHTML = basic + '<br>표에 없는 추가 비용은 청구하지 않습니다.';
+    }
 
     popupRow.classList.toggle('is-on', state.popup);
     popupRow.querySelector('small').textContent = p.popupFree ? '1개 · 이 상품은 무료 포함' : '1개 · DELUXE부터 무료';
