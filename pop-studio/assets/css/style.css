@@ -131,10 +131,10 @@ ul,ol{padding:0;list-style:none}
 
 .mnav{
   position:fixed;inset:76px 0 0;z-index:79;background:var(--cream);
-  padding:26px 0;transform:translateY(-140%);transition:transform .45s cubic-bezier(.4,0,.2,1);
-  overflow-y:auto;
+  padding:26px 0;transform:translateY(-140%);transition:transform .45s cubic-bezier(.4,0,.2,1),visibility .45s;
+  overflow-y:auto;visibility:hidden;
 }
-.mnav.open{transform:none}
+.mnav.open{transform:none;visibility:visible}
 .mnav a{
   display:flex;align-items:center;justify-content:space-between;
   font-family:var(--disp);font-weight:900;font-size:26px;letter-spacing:-.03em;
