@@ -471,6 +471,7 @@ em,i{font-style:normal;}
   :root{--head:64px;}
   .brand-t strong{font-size:15px;}
   .brand-mark{width:34px;height:34px;}
+  .hero .eyebrow i{display:none;}
   .hero-copy h1{font-size:clamp(33px,9.4vw,44px);line-height:1.22;}
   .hero-lede{font-size:14px;}
   .hero-actions .btn{flex:1 1 auto;}

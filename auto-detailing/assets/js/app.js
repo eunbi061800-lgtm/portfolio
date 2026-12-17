@@ -263,7 +263,7 @@
 
       var rows = [
         ["기본 · " + d.name + " / " + part.name, won(part.price), false],
-        ["차종 · " + car.name, (car.add >= 0 ? "+" : "−") + won(Math.abs(car.add)), true],
+        ["차종 · " + car.name, car.add === 0 ? "포함" : (car.add > 0 ? "+" : "−") + won(Math.abs(car.add)), true],
         ["등급 · " + grade.name + " (" + grade.sub + ")", grade.add === 0 ? "포함" : "+" + won(grade.add), true]
       ];
       opts.forEach(function (o) { rows.push(["옵션 · " + o.name, "+" + won(o.price), true]); });
