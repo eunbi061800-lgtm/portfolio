@@ -322,6 +322,7 @@
       set('#cm-point', d.point);
       set('#cm-item', d.item);
       set('#cm-staff', d.staff);
+      set('#cm-open', d.open);
       openModal(caseModal);
     }
     caseCards.forEach(function (card) {
