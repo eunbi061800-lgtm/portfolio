@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+<html lang="ko" data-theme="butter">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>예약하기 | 피클리 스튜디오 — 예약금 없는 5분 예약</title>
+<meta name="description" content="패키지·룸·날짜를 고르면 예상 금액이 바로 계산됩니다. 예약금 없이 신청, 30분 안에 카카오톡 확정 안내.">
+<meta name="theme-color" content="#FFE548">
+<link rel="canonical" href="https://doorlit.kr/portfolio/pop-studio/booking.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="피클리 스튜디오 PICKLY STUDIO">
+<meta property="og:title" content="예약하기 | 피클리 스튜디오 — 예약금 없는 5분 예약">
+<meta property="og:description" content="패키지·룸·날짜를 고르면 예상 금액이 바로 계산됩니다. 예약금 없이 신청, 30분 안에 카카오톡 확정 안내.">
+<meta property="og:url" content="https://doorlit.kr/portfolio/pop-studio/booking.html">
+<meta property="og:image" content="https://doorlit.kr/portfolio/pop-studio/assets/img/hero.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 44 44'%3E%3Crect width='44' height='44' rx='12' fill='%23FFE548' stroke='%23141414' stroke-width='2.5'/%3E%3Ccircle cx='17' cy='19' r='2.4' fill='%23141414'/%3E%3Ccircle cx='28' cy='19' r='2.4' fill='%23141414'/%3E%3Cpath d='M15 27c2.2 2.6 5 3.9 7 3.9s4.8-1.3 7-3.9' stroke='%23141414' stroke-width='2.6' fill='none' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/sun-typeface/SUIT@2/fonts/variable/woff2/SUIT-Variable.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap">
+<link rel="stylesheet" href="assets/css/style.css?v=20261217">
+<script>document.documentElement.classList.add('js');</script>
+
+</head>
+<body>
+<a class="sr-only" href="#main">본문으로 바로가기</a>
+<header class="site-head">
+  <div class="wrap head-in">
+    <a class="brand" href="index.html" aria-label="피클리 스튜디오 홈">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none"><circle cx="8.6" cy="9.6" r="1.7" fill="#141414"/><circle cx="15.4" cy="9.6" r="1.7" fill="#141414"/><path d="M7.4 14.2c1.4 1.9 3 2.8 4.6 2.8s3.2-.9 4.6-2.8" stroke="#141414" stroke-width="2" stroke-linecap="round"/></svg>
+      </span>
+      <span class="brand-t">
+        <strong>피클리 스튜디오</strong>
+        <span>PICKLY STUDIO</span>
+      </span>
+    </a>
+    <nav class="nav" aria-label="주요 메뉴">
+        <a href="index.html">홈</a>
+        <a href="rooms.html">룸 소개</a>
+        <a href="pricing.html">요금</a>
+        <a href="gallery.html">갤러리</a>
+        <a href="booking.html" aria-current="page">예약</a>
+    </nav>
+    <div class="head-side">
+      <a class="btn btn-coral btn-sm" href="booking.html">
+        예약하기
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h13M13 6.5l5.5 5.5L13 17.5"/></svg>
+      </a>
+      <button class="burger" id="burger" type="button" aria-label="메뉴 열기" aria-expanded="false" aria-controls="mnav">
+        <i></i><i></i><i></i>
+      </button>
+    </div>
+  </div>
+</header>
+
+<div class="mnav" id="mnav">
+  <div class="wrap">
+      <a href="index.html">홈<span>↗</span></a>
+      <a href="rooms.html">룸 소개<span>↗</span></a>
+      <a href="pricing.html">요금<span>↗</span></a>
+      <a href="gallery.html">갤러리<span>↗</span></a>
+      <a href="booking.html">예약<span>지금</span></a>
+    <div class="m-foot">
+      <b>02-322-7788</b>
+      서울 마포구 홍익로 12, 2층<br>
+      매일 10:00 – 22:00 · 마지막 입장 21:00<br>
+      카카오톡 @pickly
+    </div>
+    <a class="btn btn-coral btn-lg" href="booking.html" style="width:100%;margin-top:20px">예약하기</a>
+  </div>
+</div>
+
+<main id="main">
+  <section class="page-head">
+    <div class="wrap">
+      <span class="eyebrow" data-rv>BOOKING</span>
+      <h1 class="h-sec" data-rv style="--i:1">5분이면<br>예약 끝</h1>
+      <p class="lede" data-rv style="--i:2">예약금 없이 신청하고 현장에서 결제해요. 신청 후 30분 안에 카카오톡으로 확정 안내를 보내드립니다.</p>
+    </div>
+  </section>
+
+  <section class="book-sec">
+    <div class="wrap book-grid">
+      <div class="form-box" data-rv>
+        <h3>예약 신청</h3>
+        <p class="sub">* 표시는 꼭 필요한 항목이에요.</p>
+        <form id="book-form" novalidate>
+          <div class="f-row">
+            <div class="field">
+              <label for="b-name">이름 <b>*</b></label>
+              <input type="text" id="b-name" placeholder="예약자 이름" autocomplete="name">
+              <span class="err">이름을 2자 이상 입력해 주세요.</span>
+            </div>
+            <div class="field">
+              <label for="b-tel">연락처 <b>*</b></label>
+              <input type="tel" id="b-tel" placeholder="010-0000-0000" inputmode="tel" autocomplete="tel">
+              <span class="err">휴대폰 번호를 확인해 주세요.</span>
+            </div>
+          </div>
+
+          <div class="f-row">
+            <div class="field">
+              <label for="b-pkg">패키지 <b>*</b></label>
+              <select id="b-pkg">
+                <option value="self">셀프 스냅 30분 · 39,000원</option>
+                <option value="profile">프로필 스냅 60분 · 79,000원</option>
+                <option value="concept" selected>컨셉 스냅 90분 · 129,000원</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="b-room">희망 룸 <b>*</b></label>
+              <select id="b-room">
+                <option>버터 룸</option>
+                <option>코랄 룸</option>
+                <option>코발트 룸</option>
+                <option>크림 룸</option>
+                <option>추천 룸으로 배정</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="f-row">
+            <div class="field">
+              <label for="b-date">방문 날짜 <b>*</b></label>
+              <input type="date" id="b-date">
+              <span class="err">방문 날짜를 선택해 주세요.</span>
+            </div>
+            <div class="field">
+              <label for="b-clock">시간 <b>*</b></label>
+              <select id="b-clock">
+                <option value="">시간 선택</option>
+                <option>10:30</option><option>12:00</option><option>13:30</option>
+                <option>15:00</option><option>16:30</option><option>18:00</option>
+                <option>19:30</option><option>21:00</option>
+              </select>
+              <span class="err">시간을 선택해 주세요.</span>
+            </div>
+          </div>
+
+          <div class="f-row">
+            <div class="field">
+              <label for="b-guest">인원</label>
+              <select id="b-guest">
+                <option value="1">1명</option>
+                <option value="2" selected>2명</option>
+                <option value="3">3명</option>
+                <option value="4">4명</option>
+                <option value="5">5명 (단체 문의)</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="b-print">인화 추가</label>
+              <select id="b-print">
+                <option value="0" selected>추가 없음</option>
+                <option value="2">2장 · 6,000원</option>
+                <option value="4">4장 · 12,000원</option>
+                <option value="10">10장 · 30,000원</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="field">
+            <label for="b-time-extra">추가 시간</label>
+            <select id="b-time-extra">
+              <option value="0" selected>추가 없음</option>
+              <option value="30">+30분 · 20,000원</option>
+              <option value="60">+60분 · 35,000원</option>
+            </select>
+          </div>
+
+          <div class="field">
+            <label for="b-msg">요청 사항</label>
+            <textarea id="b-msg" placeholder="컨셉, 소품, 반려동물 동반 여부 등을 적어 주세요."></textarea>
+          </div>
+
+          <div class="field" style="margin-top:6px">
+            <div class="opt-inline">
+              <label class="check-row"><input type="checkbox" id="b-film"> 필름 카메라 스캔 +15,000원</label>
+              <label class="check-row"><input type="checkbox" id="b-agree" required> 개인정보 수집·이용 동의 <b style="color:var(--coral)">*</b></label>
+            </div>
+          </div>
+
+          <button class="btn btn-coral btn-lg" type="submit" style="width:100%;margin-top:18px">
+            예약 신청하기
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h13M13 6.5l5.5 5.5L13 17.5"/></svg>
+          </button>
+          <p style="margin-top:12px;font-size:11.5px;font-weight:600;color:var(--ink-mute);text-align:center">신청 후 30분 이내 카카오톡으로 확정 안내</p>
+        </form>
+
+        <div class="book-done" id="book-done" role="status" aria-live="polite">
+          <div class="mark">
+            <svg viewBox="0 0 24 24" width="36" height="36" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.4L19 7.5"/></svg>
+          </div>
+          <h3>예약 신청 완료!</h3>
+          <p id="d-name">고객 님</p>
+          <dl>
+            <div><dt>패키지</dt><dd id="d-pkg">컨셉 스냅 90분</dd></div>
+            <div><dt>일시</dt><dd id="d-when">2026.12.18 16:30</dd></div>
+            <div><dt>예상 금액</dt><dd id="d-total">129,000원</dd></div>
+          </dl>
+          <p style="margin-top:16px">30분 안에 카카오톡으로 확정 안내를 보내드려요.<br>급하시면 02-322-7788로 전화 주세요.</p>
+          <button class="btn btn-sm again" type="button" id="book-again">다른 예약 신청하기</button>
+        </div>
+      </div>
+
+      <aside class="book-summary" data-rv style="--i:1">
+        <h3>YOUR ESTIMATE</h3>
+        <div class="total"><b id="s-total">129,000</b><span>원</span></div>
+        <div class="lines">
+          <div><span id="sum-name">컨셉 스냅 90분</span><b id="l-pkg">129,000원</b></div>
+          <div><span>추가 인원</span><b id="l-person">0원</b></div>
+          <div><span>추가 시간</span><b id="l-time">0원</b></div>
+          <div><span>인화 추가</span><b id="l-print">0원</b></div>
+          <div><span>필름 스캔</span><b id="l-film">0원</b></div>
+        </div>
+        <p class="mini">
+          <b id="sum-when">날짜 선택 · 시간 선택</b><br>
+          <span id="sum-guest">2명</span> · 부가세 포함 · 예약금 없음
+        </p>
+        <p class="mini" style="margin-top:10px;opacity:.8">금액은 선택한 옵션에 따라 자동으로 바뀝니다. 현장에서 카드·현금 결제 가능해요.</p>
+        <button class="btn" type="button" id="notice-reopen">공지사항 다시 보기</button>
+      </aside>
+    </div>
+  </section>
+
+  <section class="info-sec" id="guide">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <span class="eyebrow cobalt" data-rv>BEFORE YOU COME</span>
+          <h2 class="h-sec" data-rv style="--i:1;margin-top:14px">오기 전에<br>이것만 알아 두세요</h2>
+        </div>
+      </div>
+      <div class="info-grid">
+        <div class="info-card" data-rv style="--i:0">
+          <h3><span class="dot"></span>예약 · 취소</h3>
+          <ul>
+            <li>예약금 없이 현장 결제</li>
+            <li>하루 전까지 무료 취소</li>
+            <li>당일 취소는 다음 예약 우선순위에서 밀려요</li>
+            <li>10분 이상 늦으면 촬영 시간이 줄어들 수 있어요</li>
+          </ul>
+        </div>
+        <div class="info-card" data-rv style="--i:1">
+          <h3><span class="dot"></span>준비물</h3>
+          <ul>
+            <li>입고 싶은 옷 2~3벌 (갈아입을 공간 있어요)</li>
+            <li>반려동물은 목줄·이동장 필수</li>
+            <li>화장·헤어 도구는 파우더룸에 준비되어 있어요</li>
+            <li>큰 짐은 카운터에 맡겨 주세요</li>
+          </ul>
+        </div>
+        <div class="info-card" data-rv style="--i:2">
+          <h3><span class="dot"></span>촬영 팁</h3>
+          <ul>
+            <li>30분이면 100컷 이상 찍혀요, 많이 누르세요</li>
+            <li>조명은 리모컨 A/B 버튼으로 바뀝니다</li>
+            <li>인화는 촬영 후 10분이면 완성</li>
+            <li>마음에 드는 컷은 보정 주문까지 한 번에</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="map-sec" id="map">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <span class="eyebrow" data-rv>LOCATION</span>
+          <h2 class="h-sec" data-rv style="--i:1;margin-top:14px">홍대입구 3번 출구,<br>걸어서 2분</h2>
+        </div>
+        <p class="lede" data-rv style="--i:2">2호선·공항철도·경의중앙선 홍대입구역 3번 출구에서 180m. 건물 2층, 노란 간판이에요.</p>
+      </div>
+      <div class="map-grid">
+        <div class="map-visual" data-rv>
+          <span class="road"></span>
+          <span class="road2"></span>
+          <span class="pin">피클리 스튜디오 · 2F</span>
+          <span class="subway">홍대입구역 3번 출구 · 180m</span>
+        </div>
+        <div class="map-info" data-rv style="--i:1">
+          <div class="row"><span class="k">ADDRESS</span><div><b>서울 마포구 홍익로 12, 2층</b><p>우편번호 04039 · 건물 1층 카페 옆 노란 계단</p></div></div>
+          <div class="row"><span class="k">HOURS</span><div><b>매일 10:00 – 22:00</b><p>마지막 입장 21:00 · 연중무휴</p></div></div>
+          <div class="row"><span class="k">PARKING</span><div><b>건물 뒤 공영주차장</b><p>1시간 2,000원 · 촬영 고객 1시간 지원</p></div></div>
+          <div class="row"><span class="k">CONTACT</span><div><b>02-322-7788</b><p>카카오톡 @pickly · 인스타그램 @pickly.studio</p></div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta-band" id="cta">
+    <div class="wrap inner">
+      <span class="stamp-badge" style="position:static;display:inline-flex;background:var(--butter);color:#141414;margin-bottom:18px">BOOK<br>NOW</span>
+      <h2>오늘 21:00까지,<br>남은 룸 3개</h2>
+      <p>예약금 없이 현장 결제 · 5분이면 신청 끝</p>
+      <div class="btns">
+        <a class="btn btn-butter btn-lg" href="booking.html">예약하기</a>
+        <a class="btn btn-lg" href="tel:023227788" style="background:transparent;color:#fff;border-color:#fff;box-shadow:4px 4px 0 rgba(255,255,255,.45)">02-322-7788</a>
+      </div>
+    </div>
+  </section>
+</main>
+<footer class="site-foot">
+  <div class="wrap">
+    <div class="foot-top">
+      <div class="foot-brand">
+        <a class="brand" href="index.html" aria-label="맨 위로">
+          <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none"><circle cx="8.6" cy="9.6" r="1.7" fill="#141414"/><circle cx="15.4" cy="9.6" r="1.7" fill="#141414"/><path d="M7.4 14.2c1.4 1.9 3 2.8 4.6 2.8s3.2-.9 4.6-2.8" stroke="#141414" stroke-width="2" stroke-linecap="round"/></svg>
+      </span>
+          <span class="brand-t">
+            <strong>피클리 스튜디오</strong>
+            <span>PICKLY STUDIO</span>
+          </span>
+        </a>
+        <p>서울 마포구 홍익로 12, 2층<br>02-322-7788 · 매일 10:00 – 22:00 (마지막 입장 21:00)<br>인스타그램 @pickly.studio</p>
+      </div>
+      <div class="foot-cols">
+        <div>
+          <h4>STUDIO</h4>
+          <ul>
+            <li><a href="rooms.html">룸 소개</a></li>
+            <li><a href="gallery.html">갤러리</a></li>
+            <li><a href="pricing.html">요금 · 계산기</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>BOOKING</h4>
+          <ul>
+            <li><a href="booking.html">예약 신청</a></li>
+            <li><a href="booking.html#map">오시는 길</a></li>
+            <li><a href="pricing.html#faq">자주 묻는 질문</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>CONTACT</h4>
+          <ul>
+            <li><a href="tel:023227788">02-322-7788</a></li>
+            <li><a href="booking.html">카카오톡 @pickly</a></li>
+            <li><a href="booking.html">단체 · 브랜드 촬영</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <div class="foot-bot">
+      <span class="sample-note">본 사이트는 <a href="../index.html">도어릿(DOORLIT)</a> 웹사이트 제작 포트폴리오 시연을 위해 제작된 가상의 브랜드 사이트입니다. 상호·주소·요금 등 모든 정보는 예시입니다.</span>
+      <span>© <span id="yr">2026</span> Pickly Studio. All rights reserved.</span>
+    </div>
+  </div>
+</footer>
+
+<div class="popup" id="notice" role="dialog" aria-modal="true" aria-labelledby="notice-title">
+  <div class="popup-card">
+    <div class="popup-head">
+      <strong id="notice-title">오늘의 공지</strong>
+      <button class="x" type="button" id="notice-close" aria-label="공지 닫기">
+        <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="#141414" stroke-width="2.4" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg>
+      </button>
+    </div>
+    <div class="popup-body">
+      <ul>
+        <li><span class="em">🎄</span><span><b>12월 한정</b> 크리스마스 소품이 코랄 룸에 추가됐어요.</span></li>
+        <li><span class="em">📸</span><span><b>필름 스캔</b> 신규 오픈 — 1롤 24컷 15,000원.</span></li>
+        <li><span class="em">🕘</span><span>12/24·12/31은 <b>21:00 마감</b>이에요.</span></li>
+      </ul>
+    </div>
+    <div class="popup-foot">
+      <label><input type="checkbox" id="notice-today"> 오늘 하루 보지 않기</label>
+      <button class="btn btn-sm btn-ink" type="button" id="notice-ok">확인</button>
+    </div>
+  </div>
+</div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script src="assets/js/app.js?v=20261217"></script>
+</body>
+</html>
