@@ -35,7 +35,7 @@ html[data-theme="cream"]{--accent:#F0E7D5;--accent-ink:#141414;--accent-2:#245BF
 *,*::before,*::after{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%;scroll-behavior:smooth;scroll-padding-top:96px}
 body{
-  margin:0;padding-top:76px;background:var(--cream);color:var(--ink);
+  margin:0;padding-top:78px;background:var(--cream);color:var(--ink);
   font-family:var(--body);font-size:16px;line-height:1.7;font-weight:500;
   -webkit-font-smoothing:antialiased;overflow-x:hidden;
   transition:background .5s ease;
@@ -152,7 +152,7 @@ ul,ol{padding:0;list-style:none}
   .head-side .btn{display:none}
   .head-in{height:68px}
   .mnav{inset:68px 0 0}
-  body{padding-top:68px}
+  body{padding-top:70px}
 }
 
 /* ---------- reveal / stamp ---------- */
@@ -399,6 +399,7 @@ ul,ol{padding:0;list-style:none}
 .cta-band{padding:var(--pad) 0;background:var(--cobalt);color:#fff;border-block:2.5px solid var(--ink);position:relative;overflow:hidden;text-align:center}
 .cta-band::before{content:"PICKLY";position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);font-family:var(--en);font-weight:800;font-size:clamp(90px,20vw,240px);letter-spacing:-.04em;color:rgba(255,255,255,.08);white-space:nowrap;pointer-events:none}
 .cta-band .inner{position:relative;z-index:1}
+.cta-band .stamp-badge{margin-bottom:24px}
 .cta-band h2{font-family:var(--disp);font-weight:900;font-size:clamp(30px,4.6vw,56px);letter-spacing:-.04em;line-height:1.12}
 .cta-band p{margin-top:16px;font-size:15px;font-weight:600;color:rgba(255,255,255,.86)}
 .cta-band .btns{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;margin-top:28px}
