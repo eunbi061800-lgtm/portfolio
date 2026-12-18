@@ -2300,7 +2300,7 @@ section[id],[id="faq"]{scroll-margin-top:84px}
         '연락처': contact,
         '업종·궁금한 점': dNote.value.trim() || '없음'
       }).then(function(){
-        if (dDoneSub) dDoneSub.innerHTML = '<b>' + url.replace(/^https?:\/\//i, '') + '</b> 신청이 접수됐습니다. 대표가 직접 확인한 뒤 영업일 기준 1일 이내에 연락드립니다.';
+        if (dDoneSub) dDoneSub.innerHTML = '<b>' + url.replace(/^https?:\/\//i, '') + '</b> 진단을 신청하셨습니다. 대표가 직접 확인한 뒤 영업일 기준 1일 이내에 연락드립니다.';
         diagForm.hidden = true;
         if (dDone) dDone.hidden = false;
       }).catch(function(){
