@@ -207,8 +207,8 @@
       var p = ((Number(input.value) - min) / (max - min)) * 100;
       input.style.setProperty('--p', p.toFixed(2) + '%');
     }
-    function syncChips(groupSel, attr, value) {
-      $$(groupSel + ' button').forEach(function (b) {
+    function syncChips(selector, attr, value) {
+      $$(selector).forEach(function (b) {
         b.setAttribute('aria-pressed', String(Number(b.dataset[attr]) === Number(value)));
       });
     }
@@ -231,8 +231,8 @@
 
       paintTrack(amt);
       paintTrack(rate);
-      syncChips('[data-amt]', 'amt', P);
-      syncChips('[data-rate]', 'rate', annual);
+      syncChips('button[data-amt]', 'amt', P);
+      syncChips('button[data-rate]', 'rate', annual);
     }
 
     amt.addEventListener('input', update);
