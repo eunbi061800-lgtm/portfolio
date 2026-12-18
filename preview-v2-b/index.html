@@ -497,7 +497,10 @@ body{background:#0E1716}.hero h1{font-family:var(--font-title);font-weight:400;l
 .sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}.geo-meta{
   display:flex;flex-wrap:wrap;gap:8px 24px;list-style:none;
   margin:clamp(18px,2.4vw,24px) 0 0;padding:15px 0 0;border-top:1px solid rgba(255,255,255,.1);
-}.geo-meta li{font-size:11.5px;letter-spacing:.01em;color:rgba(255,255,255,.42)}.geo-meta b{margin-left:4px;font-weight:700;color:var(--yellow-2)}.diag{
+}.geo-meta li{font-size:11.5px;letter-spacing:.01em;color:rgba(255,255,255,.42)}.geo-meta b{margin-left:4px;font-weight:700;color:var(--yellow-2)}/* ---- 06 전체 검사 항목 12개 토글 ---- */
+.geo-all{margin-top:14px;border:1px solid rgba(255,255,255,.13);border-radius:14px;background:rgba(255,255,255,.04);overflow:hidden}.geo-all>summary{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:13px 15px;cursor:pointer;list-style:none;font-size:12.5px;font-weight:800;letter-spacing:-.01em;color:rgba(255,255,255,.86);transition:color .2s}.geo-all>summary::-webkit-details-marker{display:none}.geo-all>summary:hover{color:#fff}.geo-all>summary .ga-n{color:var(--yellow-2);font-weight:800}.ga-plus{position:relative;flex:none;width:20px;height:20px;border-radius:50%;border:1px solid rgba(255,255,255,.2);display:grid;place-items:center;transition:background-color .25s,border-color .25s}.ga-plus::before,.ga-plus::after{content:"";position:absolute;background:rgba(255,255,255,.7);border-radius:1px;transition:transform .25s var(--ease),background-color .25s}.ga-plus::before{width:8px;height:1.5px}.ga-plus::after{width:1.5px;height:8px}.geo-all[open]>summary .ga-plus{border-color:rgba(232,197,110,.55);background:rgba(232,197,110,.14)}.geo-all[open]>summary .ga-plus::before,.geo-all[open]>summary .ga-plus::after{background:var(--yellow)}.geo-all[open]>summary .ga-plus::after{transform:scaleY(0)}.geo-all-list{list-style:none;margin:0;padding:14px 15px 15px;display:grid;grid-template-columns:1fr 1fr;gap:7px 10px;border-top:1px solid rgba(255,255,255,.09);animation:gaIn .3s var(--ease)}.geo-all-list li{display:flex;align-items:baseline;gap:9px;padding:8px 10px;border-radius:9px;border:1px solid rgba(255,255,255,.08);background:rgba(255,255,255,.035);font-size:12.5px;line-height:1.5;color:rgba(255,255,255,.76);letter-spacing:-.01em}.geo-all-list li span{flex:none;font-family:var(--font-en);font-style:italic;font-size:11px;letter-spacing:.04em;color:rgba(232,197,110,.82)}@keyframes gaIn{from{opacity:0;transform:translateY(-4px)}to{opacity:1;transform:none}}
+@media (max-width:640px){.geo-all-list{grid-template-columns:1fr}}
+.diag{
   position:relative;padding:clamp(17px,2.5vw,25px);border-radius:var(--radius-l);
   border:1px solid rgba(255,255,255,.13);
   background:linear-gradient(165deg,rgba(255,250,242,.075),rgba(255,250,242,.02) 62%,rgba(232,197,110,.05));
@@ -698,7 +701,7 @@ section[id],[id="faq"]{scroll-margin-top:84px}
           <span class="hline" style="--i:1"><span><em><span class="type-text" id="typeText">손님이 찾아오는</span></em><span class="type-cursor" aria-hidden="true"></span></span></span>
           <span class="hline" style="--i:2"><span>홈페이지.</span></span>
         </h1>
-        <p class="sub"><b>1섹션 30,000원부터</b> 10페이지까지 정찰제. 하청·외주 없이 <b>대표가 직접 1:1로</b> 만들고, STANDARD 이상은 검색 등록 대행까지 한 번에 끝냅니다.</p>
+        <p class="sub"><b>1섹션 30,000원부터</b> 10페이지까지 정찰제. 하청·외주 없이 <b>대표가 직접 1:1로</b> 만들고, STANDARD 이상은 개인 도메인 연결 시 검색 등록 대행까지 함께 도와드립니다.</p>
         <div class="hero-cta">
           <a class="btn btn--yellow" href="#pricing">예상 비용 계산하기
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M13 6l6 6-6 6" stroke-linecap="round" stroke-linejoin="round"/></svg>
@@ -1185,8 +1188,6 @@ section[id],[id="faq"]{scroll-margin-top:84px}
       </div>
     </div>
 
-    <p class="seo-common rv">모든 상품에 기본 SEO 설정을 제공합니다. STANDARD 이상 상품은 개인 도메인 연결 시 네이버·구글 검색 등록 대행 및 작업 증빙을 제공합니다. 검색 등록은 검색 노출 및 상위 노출을 보장하지 않습니다.</p>
-
     <p class="p-note rv">결제는 크몽(@도어릿) 안전결제 또는 계좌로 진행합니다 · 현금영수증·세금계산서 발행 가능 여부는 상담 시 확인해 안내드립니다</p>
 
     <!-- transparent options & support policy — 접기·펼치기 아코디언 -->
@@ -1297,6 +1298,26 @@ section[id],[id="faq"]{scroll-margin-top:84px}
           <li><i>✓</i><span><b>JSON-LD · FAQ</b> — AI가 인용하기 좋은 구조가 있는지</span></li>
           <li><i>✓</i><span><b>모바일 viewport</b> — 손님 휴대폰에서 깨지지 않는지</span></li>
         </ul>
+        <details class="geo-all">
+          <summary>
+            <span>전체 검사 항목 <span class="ga-n">12개</span> 보기</span>
+            <span class="ga-plus" aria-hidden="true"></span>
+          </summary>
+          <ol class="geo-all-list">
+            <li><span>01</span>robots.txt</li>
+            <li><span>02</span>sitemap.xml</li>
+            <li><span>03</span>검색엔진 색인 제한 여부</li>
+            <li><span>04</span>페이지 제목</li>
+            <li><span>05</span>페이지 설명</li>
+            <li><span>06</span>H1·H2·H3 구조</li>
+            <li><span>07</span>실제 텍스트 구성</li>
+            <li><span>08</span>JSON-LD 구조화 데이터</li>
+            <li><span>09</span>FAQ 구성</li>
+            <li><span>10</span>상호·주소·연락처 일관성</li>
+            <li><span>11</span>모바일 반응형</li>
+            <li><span>12</span>이미지 대체 텍스트</li>
+          </ol>
+        </details>
         <ul class="geo-meta">
           <li>검사 항목 <b>12개</b></li>
           <li>진행 <b>대표 1:1</b></li>
