@@ -2238,28 +2238,18 @@ section[id],[id="faq"]{scroll-margin-top:84px}
       pfHistOwned = true;
     } catch(e){}
   }
-
   function pfUpdateHistoryState(){
     if (!pfHistOwned) return;
     try { history.replaceState({ pfModal: true, cat: pfCat, scrollTop: pfScroll ? pfScroll.scrollTop : 0 }, ''); } catch(e){}
   }
 
   /* 닫기 버튼·배경·Esc로 닫을 때: 쌓아 둔 칸을 되돌려 다음 뒤로가기가 한 번에 페이지로 나가게 한다 */
-  function pfReleaseHistory(keepScroll){
+  /* 닫기 버튼·배경·Esc로 닫을 때: 쌓아 둔 칸을 되돌려 다음 뒤로가기가 한 번에 페이지로 나가게 한다 */
+  function pfReleaseHistory(){
     if (!pfHistOwned) return;
     pfUpdateHistoryState();
     pfHistOwned = false;
-    var prev = null;
-    try {
-      if (keepScroll && 'scrollRestoration' in history){
-        prev = history.scrollRestoration;
-        history.scrollRestoration = 'manual';   /* 문의 섹션으로 가는 스크롤을 되돌리지 않도록 */
-      }
-      history.back();
-    } catch(e){}
-    if (prev !== null){
-      window.setTimeout(function(){ try { history.scrollRestoration = prev; } catch(e){} }, 600);
-    }
+    try { history.back(); } catch(e){}
   }
 
   function openPfModal(opts){
@@ -2287,7 +2277,7 @@ section[id],[id="faq"]{scroll-margin-top:84px}
     document.documentElement.classList.remove('pfmodal-open');
     if (pfLastFocus && pfLastFocus.focus) pfLastFocus.focus({preventScroll:true});
     if (opts.fromPop) pfHistOwned = false;    /* 뒤로가기가 이미 칸을 소비했다 */
-    else pfReleaseHistory(!!opts.keepScroll);
+    else if (!opts.noHistory) pfReleaseHistory();
   }
 
   function pfOnPopState(e){
@@ -2350,10 +2340,16 @@ section[id],[id="faq"]{scroll-margin-top:84px}
   function pfGoContact(){
     var contact = document.getElementById('contact');
     var firstField = document.getElementById('fBrand');
-    closePfModal({keepScroll:true});
-    if (!contact) return;
     if (mnav) mnav.classList.remove('open');
     if (burger) burger.setAttribute('aria-expanded', 'false');
+    /* 쌓아 둔 히스토리 칸은 '문의 폼' 위치(#contact)로 바꿔 둔다
+       → 히스토리 이동 없이 바로 스크롤되고, 뒤로가기를 눌렀을 때 쓸고없이 한 칸이 사라지지 않는다 */
+    if (pfHistOwned){
+      pfHistOwned = false;
+      try { history.replaceState(null, '', location.pathname + location.search + '#contact'); } catch(e){}
+    }
+    if (pfIsOpen()) closePfModal({noHistory:true});
+    if (!contact) return;
     var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
     contact.scrollIntoView({behavior: reduce ? 'auto' : 'smooth', block:'start'});
     var focused = false;
@@ -2364,7 +2360,7 @@ section[id],[id="faq"]{scroll-margin-top:84px}
     }
     if (reduce){ window.setTimeout(focusField, 60); return; }
     if ('onscrollend' in window) window.addEventListener('scrollend', focusField, {once:true});
-    window.setTimeout(focusField, 1200);
+    window.setTimeout(focusField, 1400);
   }
 
   if (pfModal){
