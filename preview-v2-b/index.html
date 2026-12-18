@@ -5,7 +5,8 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
 <title>도어릿 | 홈페이지 제작 30,000원부터 · 정찰제 스튜디오</title>
-<meta name="description" content="도어릿컴퍼니 (DOORLIT) — 하청·외주 없는 1인 웹 스튜디오. 정찰제 30,000원부터, 월 유지비 0원 자체 코딩, 업종별 라이브 샘플 24종. 예상 비용 계산기와 AI 노출 진단 신청.">
+<meta name="description" content="도어릿컴퍼니 (DOORLIT) — 하청·외주 없는 1인 웹 스튜디오. 정찰제 30,000원부터(원페이지 59,000원), 무료 호스팅 기준 월 호스팅 0원 자체 코딩, 업종별 라이브 샘플 24종. 예상 비용 계산기와 무료 AI 노출 진단 신청.">
+<!-- 시안(preview-v2-b)은 noindex, nofollow 유지. 정식 오픈 시 noindex 제거 + canonical(https://doorlit.kr/)·sitemap 반영 -->
 <meta name="theme-color" content="#0E1716">
 <meta property="og:title" content="도어릿 | 홈페이지 제작 30,000원부터 · 정찰제 스튜디오">
 <meta property="og:description" content="도어릿컴퍼니 (DOORLIT) — 정찰제 30,000원부터 · 업종별 라이브 샘플 24종 · 예상 비용 계산기 · AI 노출 진단 신청">
@@ -17,16 +18,21 @@
   "name": "도어릿컴퍼니 (DOORLIT) · 1인 웹 스튜디오",
   "alternateName": ["도어릿컴퍼니", "DOORLIT", "도어릿"],
   "legalName": "도어릿컴퍼니",
-  "description": "도어릿컴퍼니 (DOORLIT) — 하청·외주 없이 대표 1:1로 기획·제작하는 홈페이지 제작 스튜디오. 초간단 1섹션 30,000원 · 랜딩페이지 99,000원 · 5페이지 299,000원 · 10페이지 649,000원 정찰제, 월 호스팅 비용 0원 자체 코딩.",
+  "description": "도어릿컴퍼니 (DOORLIT) — 하청·외주 없이 대표 1:1로 기획·제작하는 홈페이지 제작 스튜디오. MINI 30,000원 · ONE PAGE 59,000원 · STANDARD 99,000원 · DELUXE 299,000원 · PREMIUM 649,000원 정찰제, 무료 호스팅 기준 월 호스팅 비용 0원 자체 코딩.",
+  "vatID": "413-02-52724",
+  "additionalProperty": [
+    { "@type": "PropertyValue", "name": "통신판매업신고", "value": "제 2025-광주광산-0872 호" }
+  ],
   "url": "https://doorlit.kr/",
   "image": "https://doorlit.kr/assets/img/og-image-v4.jpg",
   "priceRange": "₩30,000 - ₩649,000",
   "areaServed": ["서울", "인천", "경기", "전국 비대면"],
   "makesOffer": [
-    { "@type": "Offer", "name": "초간단 1페이지 1섹션", "price": "30000", "priceCurrency": "KRW" },
-    { "@type": "Offer", "name": "STANDARD 랜딩페이지", "price": "99000", "priceCurrency": "KRW" },
-    { "@type": "Offer", "name": "DELUXE 5페이지", "price": "299000", "priceCurrency": "KRW" },
-    { "@type": "Offer", "name": "PREMIUM 10페이지", "price": "649000", "priceCurrency": "KRW" }
+    { "@type": "Offer", "name": "MINI 1페이지 1섹션", "price": "30000", "priceCurrency": "KRW", "url": "https://doorlit.kr/portfolio/preview-v2-b/#pricing" },
+    { "@type": "Offer", "name": "ONE PAGE 원페이지 5섹션", "price": "59000", "priceCurrency": "KRW", "url": "https://doorlit.kr/portfolio/preview-v2-b/#pricing" },
+    { "@type": "Offer", "name": "STANDARD 랜딩페이지", "price": "99000", "priceCurrency": "KRW", "url": "https://doorlit.kr/portfolio/preview-v2-b/#pricing" },
+    { "@type": "Offer", "name": "DELUXE 5페이지 25섹션", "price": "299000", "priceCurrency": "KRW", "url": "https://doorlit.kr/portfolio/preview-v2-b/#pricing" },
+    { "@type": "Offer", "name": "PREMIUM 10페이지 50섹션", "price": "649000", "priceCurrency": "KRW", "url": "https://doorlit.kr/portfolio/preview-v2-b/#pricing" }
   ],
   "sameAs": [
     "https://kmong.com/@%EB%8F%84%EC%96%B4%EB%A6%BF",
@@ -276,7 +282,7 @@
   content:"";position:absolute;z-index:0;width:760px;height:760px;right:-280px;bottom:-160px;border-radius:50%;
   background:radial-gradient(circle,rgba(232,197,110,.10),transparent 64%);
   animation:float 20s ease-in-out infinite;
-}/* 대표 4종 쇼케이스 — PC 4열 1단 / 모바일 가로 스와이프 캐러셀 */
+}/* 대표 5종 쇼케이스 — PC 3+2 / 태블릿 2열 / 모바일 가로 스와이프 캐러셀 */
 .pf-showcase{
   display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(12px,1.6vw,20px);
   margin-top:clamp(22px,3vw,34px);
@@ -556,6 +562,90 @@ section[id],[id="faq"]{scroll-margin-top:84px}
 @media (max-width:700px){
   .step-need{font-size:11px}
 }
+
+/* ===== v4: 대표 5종(3+2)·계산기 스텝퍼·추천 배너·아코디언·동의 체크 ===== */
+/* 03 대표 5종 — PC 3+2 균형 그리드 / 태블릿 2열 / 모바일 가로 스와이프 */
+.pf-showcase{grid-template-columns:repeat(6,minmax(0,1fr))}
+.pf-showcase .pcard{grid-column:span 2}
+.pf-showcase .pcard:nth-child(4),.pf-showcase .pcard:nth-child(5){grid-column:span 3}
+.pf-showcase .pcard:nth-child(4) .pcard-media,.pf-showcase .pcard:nth-child(5) .pcard-media{aspect-ratio:16/7.4}
+.pf-showcase .pcard .pcard-desc{font-size:13.5px}
+.pf-showcase .pcard-foot .pcalc{color:rgba(255,255,255,.6)}
+@media (max-width:960px){
+  .pf-showcase{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .pf-showcase .pcard,.pf-showcase .pcard:nth-child(4),.pf-showcase .pcard:nth-child(5){grid-column:auto}
+  .pf-showcase .pcard:nth-child(4) .pcard-media,.pf-showcase .pcard:nth-child(5) .pcard-media{aspect-ratio:16/9}
+}
+@media (max-width:640px){
+  .pf-showcase .pcard,.pf-showcase .pcard:nth-child(4),.pf-showcase .pcard:nth-child(5){grid-column:auto}
+  .pf-showcase .pcard:nth-child(4) .pcard-media,.pf-showcase .pcard:nth-child(5) .pcard-media{aspect-ratio:16/9}
+}
+/* 05 계산기 수량 스텝퍼 */
+.qty-row{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 13px;border-radius:12px;border:1.5px solid var(--line);background:#fff;margin-bottom:7px}
+.qty-row:last-of-type{margin-bottom:0}
+.qty-info b{display:block;font-size:12.5px;font-weight:800;letter-spacing:-.01em;color:var(--ink)}
+.qty-info span{display:block;margin-top:2px;font-size:11.5px;color:var(--ink-3);font-variant-numeric:tabular-nums}
+.qty{display:flex;align-items:center;flex:none;border:1.5px solid var(--line);border-radius:11px;overflow:hidden;background:#FAF7F2}
+.qty-btn{width:40px;height:40px;font-size:19px;font-weight:700;line-height:1;color:var(--navy);display:grid;place-items:center;background:#fff;transition:background-color .18s,color .18s}
+.qty-btn:hover:not(:disabled){background:var(--navy);color:#fff}
+.qty-btn:disabled{opacity:.3;cursor:not-allowed}
+.qty-val{min-width:44px;height:40px;display:grid;place-items:center;font-family:var(--font-num);font-size:15px;font-weight:800;font-variant-numeric:tabular-nums;color:var(--ink);border-left:1px solid var(--line);border-right:1px solid var(--line);background:#fff}
+/* 상위 상품 추천 배너 (강제 변경 없음) */
+.calc-rec{margin:0 0 14px;padding:13px 14px;border-radius:13px;border:1px solid rgba(232,197,110,.62);background:rgba(232,197,110,.14);color:#fff}
+.calc-rec[hidden]{display:none}
+.calc-rec b{display:block;font-size:13.5px;font-weight:800;line-height:1.45;letter-spacing:-.01em;color:#F3DC9F}
+.calc-rec p{margin:4px 0 0;font-size:12.5px;line-height:1.6;color:#E3EAE6}
+/* 검은 견적 결과창 하단 안내 고대비 */
+.calc-total .ct-label{color:rgba(255,255,255,.68)}
+.calc-total .ct-list li{color:#C7D2CC;font-size:12.5px}
+.calc-total .ct-meta{margin-bottom:16px;font-size:13px;line-height:1.72;color:#D0D8D3}
+.calc-total .ct-meta b{color:#fff;font-weight:700}
+.calc-total .calc-fine{margin-top:12px;font-size:13px;line-height:1.7;color:#D0D8D3}
+/* 05 세부 조건 아코디언 */
+.acc-list{display:grid;gap:10px;margin-top:20px}
+.acc{border:1px solid var(--line);border-radius:18px;background:#FFFDF8;box-shadow:0 10px 26px rgba(15,23,42,.05);overflow:hidden}
+.acc summary{display:flex;align-items:center;gap:12px;padding:16px 18px;cursor:pointer;list-style:none;user-select:none}
+.acc summary::-webkit-details-marker{display:none}
+.acc summary:hover{background:rgba(232,197,110,.07)}
+.acc summary .acc-ico{flex:none;width:30px;height:30px;border-radius:9px;display:grid;place-items:center;background:rgba(232,197,110,.24);color:#7A5B22;font-weight:900;font-size:13px}
+.acc summary .acc-t{flex:1;min-width:0}
+.acc summary .acc-t b{display:block;font-family:var(--font-subtitle);font-weight:600;font-size:15.5px;letter-spacing:-.02em;color:var(--ink);line-height:1.35}
+.acc summary .acc-t small{display:block;margin-top:2px;font-size:12px;color:var(--ink-3);line-height:1.5}
+.acc summary .acc-plus{flex:none;position:relative;width:24px;height:24px;border-radius:50%;border:1px solid var(--line);background:#fff;transition:background-color .25s,border-color .25s}
+.acc summary .acc-plus::before,.acc summary .acc-plus::after{content:"";position:absolute;left:50%;top:50%;background:var(--ink-2);border-radius:1px;transform:translate(-50%,-50%)}
+.acc summary .acc-plus::before{width:10px;height:1.5px}
+.acc summary .acc-plus::after{width:1.5px;height:10px;transition:transform .25s}
+.acc[open] summary .acc-plus{background:var(--yellow);border-color:var(--yellow)}
+.acc[open] summary .acc-plus::after{transform:translate(-50%,-50%) scaleY(0)}
+.acc-body{padding:2px 18px 18px;border-top:1px solid var(--line)}
+.acc-body .cost-list{margin-top:4px}
+.acc-body .cost-row{grid-template-columns:118px 1fr}
+.acc-body .cost-row:first-child{padding-top:12px}
+.acc-body .cost-row:last-child{padding-bottom:4px}
+.acc-body .cost-row dd b{font-weight:700}
+/* 04 소상공인 실제 제작 기능 */
+.pf-need{margin-top:clamp(14px,2vw,20px);padding:clamp(18px,2.4vw,26px);border-radius:22px;border:1px solid var(--line-dark);background:linear-gradient(165deg,rgba(255,255,255,.055),rgba(255,255,255,.02))}
+.pf-need h3{margin:0 0 4px;font-size:17px;font-weight:800;letter-spacing:-.02em;color:#fff}
+.pf-need .pn-sub{margin:0 0 14px;font-size:12.5px;line-height:1.6;color:rgba(255,255,255,.6)}
+.pf-need ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:8px}
+.pf-need li{padding:8px 13px;border-radius:999px;border:1px solid rgba(232,197,110,.28);background:rgba(232,197,110,.07);font-size:12.5px;font-weight:600;color:rgba(255,255,255,.88)}
+.scope-split{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:14px}
+.scope-split div{padding:12px 14px;border-radius:13px;border:1px dashed rgba(255,255,255,.18);font-size:12px;line-height:1.62;color:rgba(255,255,255,.72);background:rgba(6,11,9,.32)}
+.scope-split b{display:block;margin-bottom:2px;font-size:12.5px;font-weight:800;color:#fff}
+.scope-split .scope--extra b{color:var(--yellow-2)}
+.pf-need .pn-seo{margin:12px 0 0;font-size:11.5px;line-height:1.62;color:rgba(255,255,255,.54)}
+@media (max-width:640px){.scope-split{grid-template-columns:1fr}}
+/* 공통 SEO 안내 */
+.seo-common{margin:14px 0 0;padding:13px 15px;border-radius:12px;border:1px solid var(--line);background:var(--warm);font-size:12.5px;line-height:1.65;color:var(--ink-2)}
+.seo-common b{color:var(--ink)}
+.pricing .seo-common{background:#fff}
+/* 06 AI 진단 동의 체크 */
+.df-agree-row{display:grid;gap:6px}
+.df-agree{display:flex;align-items:flex-start;gap:9px;font-size:11.5px;line-height:1.58;color:rgba(255,255,255,.7)}
+.df-agree input{width:16px;height:16px;margin-top:2px;accent-color:var(--yellow);flex:none}
+.df-pp-link{padding:0;border:0;background:none;font-family:inherit;font-size:inherit;color:var(--yellow-2);text-decoration:underline;text-underline-offset:3px;cursor:pointer}
+.df-pp-link:hover{color:#fff}
+@media (max-width:480px){.acc-body{padding:2px 14px 16px}.acc-body .cost-row{grid-template-columns:1fr;gap:2px}.acc summary{padding:14px 14px}}
 </style>
 </head>
 <body>
@@ -573,7 +663,7 @@ section[id],[id="faq"]{scroll-margin-top:84px}
     </nav>
     <div class="hd-cta">
       <a class="btn btn--ghost" href="#pricing">비용 계산</a>
-      <a class="btn btn--yellow" href="https://open.kakao.com/o/sUJMxbYi" target="_blank" rel="noopener">카톡 상담하기</a>
+      <a class="btn btn--yellow" href="https://open.kakao.com/o/sUJMxbYi" target="_blank" rel="noopener noreferrer">카톡 상담하기</a>
     </div>
     <button class="burger" id="burger" aria-label="메뉴 열기" aria-expanded="false"><span></span></button>
   </div>
@@ -608,7 +698,7 @@ section[id],[id="faq"]{scroll-margin-top:84px}
           <span class="hline" style="--i:1"><span><em><span class="type-text" id="typeText">손님이 찾아오는</span></em><span class="type-cursor" aria-hidden="true"></span></span></span>
           <span class="hline" style="--i:2"><span>홈페이지.</span></span>
         </h1>
-        <p class="sub"><b>1섹션 30,000원부터</b> 10페이지까지 정찰제. 하청·외주 없이 <b>대표가 직접 1:1로</b> 만들고, 검색 등록까지 한 번에 끝냅니다.</p>
+        <p class="sub"><b>1섹션 30,000원부터</b> 10페이지까지 정찰제. 하청·외주 없이 <b>대표가 직접 1:1로</b> 만들고, STANDARD 이상은 검색 등록 대행까지 한 번에 끝냅니다.</p>
         <div class="hero-cta">
           <a class="btn btn--yellow" href="#pricing">예상 비용 계산하기
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M13 6l6 6-6 6" stroke-linecap="round" stroke-linejoin="round"/></svg>
@@ -617,7 +707,7 @@ section[id],[id="faq"]{scroll-margin-top:84px}
         </div>
         <div class="hero-facts">
           <span><b>1섹션 30,000원</b>부터</span>
-          <span>월 유지비 <b>0원</b> (자체 코딩)</span>
+          <span>자체 코딩·무료 호스팅 기준 <b>월 호스팅 0원</b></span>
           <span>업종별 라이브 샘플 <b>24종</b></span>
           <span><b>대표 1:1</b> 직접 제작</span>
         </div>
@@ -651,19 +741,19 @@ section[id],[id="faq"]{scroll-margin-top:84px}
     <div class="sec-head rv">
       <p class="eyebrow on-ink">02 · 도어릿의 기준</p>
       <h2 class="h2">불필요한 비용 없이,<br>핵심만 빠르게.</h2>
-      <p class="lede">복잡한 기획 과정이나 거품 낀 견적은 뺐습니다. 꼭 필요한 구성만 담았습니다 — 1섹션은 24시간, 랜딩페이지는 3영업일, 5페이지는 5영업일·10페이지는 최대 2주 안에 완성합니다.</p>
+      <p class="lede">복잡한 기획 과정이나 거품 낀 견적은 뺐습니다. MINI 24시간 · ONE PAGE 1~2영업일 · STANDARD 3영업일 · DELUXE 5영업일 · PREMIUM 최대 2주, 결제와 자료 전달이 끝난 시점부터 계산합니다.</p>
     </div>
 
     <ul class="facts-grid rv">
       <li>
         <span class="f-label">제작가</span>
         <strong class="f-num"><span data-count="30000" data-suffix="원부터">30,000원부터</span></strong>
-        <p>1페이지 1섹션 초간단 랜딩. 24시간 이내 제작.</p>
+        <p>1페이지 1섹션 명함형 초간단 홈페이지. 결제·자료 전달 후 24시간 이내 제작.</p>
       </li>
       <li>
-        <span class="f-label">월 유지비</span>
+        <span class="f-label">월 호스팅비</span>
         <strong class="f-num"><span data-count="0" data-suffix="원">0원</span></strong>
-        <p>자체 코딩 기준. 도메인(연 2만 원대)만 별도.</p>
+        <p>자체 코딩·무료 호스팅 기준. 도메인 비용은 별도(고객 실비)입니다.</p>
       </li>
       <li class="f-sample">
         <span class="f-label">업종별 샘플</span>
@@ -672,13 +762,13 @@ section[id],[id="faq"]{scroll-margin-top:84px}
         <div class="f-jump-wrap"><a class="f-jump" href="#portfolio">포트폴리오 바로 보기 <span aria-hidden="true">→</span></a></div>
       </li>
       <li>
-        <span class="f-label">평균 완성</span>
-        <strong class="f-num">1–3<small>일</small></strong>
-        <p>1섹션은 24시간, 랜딩페이지는 3영업일 기준.</p>
+        <span class="f-label">제작 기간</span>
+        <strong class="f-num">1–3<small>영업일</small></strong>
+        <p>원페이지 기준. MINI 24시간 · STANDARD 3영업일 · DELUXE 5영업일 · PREMIUM 최대 2주.</p>
       </li>
     </ul>
     <div class="facts-foot rv">
-      <a class="btn btn--dark btn--sm" href="https://open.kakao.com/o/sUJMxbYi" target="_blank" rel="noopener">
+      <a class="btn btn--dark btn--sm" href="https://open.kakao.com/o/sUJMxbYi" target="_blank" rel="noopener noreferrer">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 11.5a8.4 8.4 0 0 1-8.4 8.4H7.6L3 22l1.5-4.6A8.4 8.4 0 1 1 21 11.5Z" stroke-linecap="round" stroke-linejoin="round"/></svg>
         카톡 상담하기
       </a>
@@ -699,12 +789,12 @@ section[id],[id="faq"]{scroll-margin-top:84px}
     <div class="sec-head rv">
       <p class="eyebrow">03 <i>· Portfolio</i></p>
       <h2 class="h2">업종이 다르면,<br>첫 화면도 달라야 합니다.</h2>
-      <p class="lede">24종 라이브 샘플 중 <b style="color:#fff">가격대별 대표 4종</b>을 먼저 골랐습니다 — 30,000원 1섹션부터 649,000원 10페이지까지, 각 샘플의 <b style="color:#fff">실제 페이지·섹션 구성과 그 구성 그대로의 금액</b>을 카드 하단에 적었습니다. 카드를 누르면 실제 사이트가 새 탭에서 열리고, 전체 24종(실제 납품 사례 1건 포함)은 아래 업종별 탭에서 한눈에 보실 수 있습니다.</p>
+      <p class="lede">24종 라이브 샘플 중 <b style="color:#fff">가격대별 대표 5종</b>을 먼저 골랐습니다 — 30,000원 MINI부터 649,000원 PREMIUM까지, 각 샘플의 <b style="color:#fff">실제 페이지·섹션 구성과 그 구성 그대로의 금액</b>을 카드 하단에 적었습니다. <b style="color:#fff">김인규 법률사무소</b> 1건은 실제 납품 사례이고, 나머지 4종은 제작 샘플입니다. 카드를 누르면 실제 사이트가 새 탭에서 열리고, 전체 24종은 아래 업종별 탭에서 한눈에 보실 수 있습니다.</p>
     </div>
 
-    <div class="pf-showcase rv" role="region" aria-label="가격대별 대표 포트폴리오 4종">
+    <div class="pf-showcase rv" role="region" aria-label="가격대별 대표 포트폴리오 5종">
       <article class="pcard" data-mcat="food" data-key="roastery">
-        <a class="pcard-media" href="https://doorlit.kr/portfolio/roastery/" target="_blank" rel="noopener">
+        <a class="pcard-media" href="https://doorlit.kr/portfolio/roastery/" target="_blank" rel="noopener noreferrer">
           <span class="badge">제작 샘플</span>
           <img src="../assets/img/v2b/roastery.webp" alt="로스터리 모노 1섹션 랜딩 제작 샘플 화면" width="1672" height="941" loading="lazy" decoding="async">
         </a>
@@ -716,8 +806,21 @@ section[id],[id="faq"]{scroll-margin-top:84px}
         </div>
       </article>
 
+      <article class="pcard" data-mcat="pro" data-key="kim-law">
+        <a class="pcard-media" href="https://doorlit.kr/portfolio/kim-law/" target="_blank" rel="noopener noreferrer">
+          <span class="badge badge--real">실제 납품 사례</span>
+          <img src="../assets/img/v2b/kim-law.webp" alt="김인규 법률사무소 실제 납품 사례 화면" width="1672" height="941" loading="lazy" decoding="async">
+        </a>
+        <div class="pcard-body">
+          <p class="pcard-cat">법률 · 개인회생·개인파산 · ONE PAGE</p>
+          <h3>김인규 법률사무소</h3>
+          <p class="pcard-desc">대표 변호사 소개 · 신청 자격 자가진단 · 실제 상담 폼</p>
+          <div class="pcard-foot"><span class="price">59,000원</span><span class="plan">ONE PAGE · 원페이지 6섹션</span><span class="pcalc">고객 자료·이미지 제공 · 1섹션 서비스 포함 · 실제 제작 금액 59,000원</span></div>
+        </div>
+      </article>
+
       <article class="pcard" data-mcat="beauty" data-key="salon">
-        <a class="pcard-media" href="https://doorlit.kr/portfolio/salon/" target="_blank" rel="noopener">
+        <a class="pcard-media" href="https://doorlit.kr/portfolio/salon/" target="_blank" rel="noopener noreferrer">
           <span class="badge">제작 샘플</span>
           <img src="../assets/img/v2b/salon.webp" alt="살롱 드 무드 헤어살롱 제작 샘플 화면" width="1672" height="941" loading="lazy" decoding="async">
         </a>
@@ -730,7 +833,7 @@ section[id],[id="faq"]{scroll-margin-top:84px}
       </article>
 
       <article class="pcard" data-mcat="pro" data-key="clinic">
-        <a class="pcard-media" href="https://doorlit.kr/portfolio/clinic/" target="_blank" rel="noopener">
+        <a class="pcard-media" href="https://doorlit.kr/portfolio/clinic/" target="_blank" rel="noopener noreferrer">
           <span class="badge">제작 샘플</span>
           <img src="../assets/img/v2b/clinic.webp" alt="단아한 한의원 제작 샘플 화면" width="1672" height="941" loading="lazy" decoding="async">
         </a>
@@ -743,7 +846,7 @@ section[id],[id="faq"]{scroll-margin-top:84px}
       </article>
 
       <article class="pcard" data-mcat="space" data-key="aube-stay">
-        <a class="pcard-media" href="https://doorlit.kr/portfolio/aube-stay/" target="_blank" rel="noopener">
+        <a class="pcard-media" href="https://doorlit.kr/portfolio/aube-stay/" target="_blank" rel="noopener noreferrer">
           <span class="badge">제작 샘플</span>
           <img src="../assets/img/v2b/aube-stay.webp" alt="오브 스테이 프라이빗 풀빌라 제작 샘플 화면" width="1672" height="941" loading="lazy" decoding="async">
         </a>
@@ -751,7 +854,7 @@ section[id],[id="faq"]{scroll-margin-top:84px}
           <p class="pcard-cat">숙박 · 풀빌라 · PREMIUM</p>
           <h3>오브 스테이</h3>
           <p class="pcard-desc">객실·풀&amp;스파·다이닝 10페이지 · 실시간 요금 계산</p>
-          <div class="pcard-foot"><span class="price">649,000원</span><span class="plan">PREMIUM · 10페이지</span></div>
+          <div class="pcard-foot"><span class="price">649,000원</span><span class="plan">PREMIUM · 10페이지 50섹션</span></div>
         </div>
       </article>
     </div>
@@ -774,7 +877,7 @@ section[id],[id="faq"]{scroll-margin-top:84px}
     <div class="sec-head rv">
       <p class="eyebrow">04 <i>· How it's built</i></p>
       <h2 class="h2">상담부터 오픈 후 운영까지,<br>대표 한 사람이 끝까지.</h2>
-      <p class="lede">외주 없이 대표가 직접 만듭니다. 단계마다 실제로 하는 일과, 고객님이 준비하실 것만 짧게 정리했습니다.</p>
+      <p class="lede">외주 없이 대표가 직접 만듭니다. 단계별로 실제로 하는 일과, 고객님이 준비하실 것만 짧게 정리했습니다.</p>
     </div>
 
     <div class="steps">
@@ -840,7 +943,7 @@ section[id],[id="faq"]{scroll-margin-top:84px}
       <article class="step rv">
         <div class="step-head">
           <span class="step-num">03</span>
-          <div><h3>개발</h3><p>예약·문의 폼까지 직접 연결합니다.</p></div>
+          <div><h3>개발</h3><p>간단한 예약·문의 폼과 카톡·전화 버튼을 연결합니다.</p></div>
         </div>
         <div class="scene" data-scene>
           <div class="editor">
@@ -854,13 +957,13 @@ section[id],[id="faq"]{scroll-margin-top:84px}
             </div>
           </div>
           <div class="badges">
-            <span style="--d:3.15s">예약 연동</span>
-            <span style="--d:3.27s">문의 DB폼</span>
+            <span style="--d:3.15s">예약·문의 폼</span>
+            <span style="--d:3.27s">단체 주문 문의</span>
             <span style="--d:3.39s">카톡·전화 버튼</span>
-            <span style="--d:3.51s">스크롤 모션</span>
+            <span style="--d:3.51s">오시는 길 안내</span>
           </div>
         </div>
-        <div class="chips"><span>직접 제작</span><span>버튼·폼 연결</span><span>속도 점검</span></div>
+        <div class="chips"><span>직접 제작</span><span>버튼·폼 연결</span><span>모바일 확인</span></div>
         <p class="step-need"><b>준비물</b> 예약·문의 받을 곳(카톡·전화·메일)</p>
       </article>
 
@@ -868,7 +971,7 @@ section[id],[id="faq"]{scroll-margin-top:84px}
       <article class="step rv">
         <div class="step-head">
           <span class="step-num">04</span>
-          <div><h3>검색·운영</h3><p>검색엔진과 AI가 읽기 좋은 구조로 마무리합니다.</p></div>
+          <div><h3>검색·운영</h3><p>기본 검색 설정과 STANDARD 이상 검색 등록을 마무리합니다.</p></div>
         </div>
         <div class="scene" data-scene>
           <div class="kwbox">
@@ -896,9 +999,27 @@ section[id],[id="faq"]{scroll-margin-top:84px}
             <span class="reg" style="--d:1.38s"><i>✓</i>NAVER <small>Sitemap·RSS</small></span>
           </div>
         </div>
-        <div class="chips"><span>키워드 정리</span><span>검색 등록</span><span>AI 구조</span></div>
-        <p class="step-need"><b>준비물</b> 원하는 검색 키워드 2~3개</p>
+        <div class="chips"><span>기본 SEO 설정</span><span>검색 등록 대행</span><span>실제 텍스트 구조</span></div>
+        <p class="step-need"><b>준비물</b> 원하는 검색 키워드 2~3개 · 개인 도메인(STANDARD 이상 검색 등록 대행 시)</p>
       </article>
+    </div>
+
+    <div class="pf-need rv">
+      <h3>소상공인 홈페이지에 실제로 담는 것</h3>
+      <p class="pn-sub">메뉴판부터 오시는 길까지, 손님이 알고 싶은 정보를 한 페이지에 담습니다.</p>
+      <ul>
+        <li>매장 및 브랜드 소개</li>
+        <li>메뉴판·가격표</li>
+        <li>예약·상담 신청</li>
+        <li>단체 주문 문의</li>
+        <li>전화·카카오톡 연결</li>
+        <li>오시는 길 안내</li>
+      </ul>
+      <div class="scope-split">
+        <div><b>기본 제공 · 단순 예약·문의 신청 폼</b>신청 내용을 접수해 대표가 확인·답변하는 형태의 예약·문의·단체 주문 신청 폼입니다.</div>
+        <div class="scope--extra"><b>별도 견적 · 실제 예약 시스템·결제 연동·외부 시스템 연동</b>실시간 예약 가능 여부 확인, 온라인 결제, 외부 예약·CRM 시스템 연동은 별도 협의 후 견적을 안내합니다.</div>
+      </div>
+      <p class="pn-seo">모든 상품에 기본 SEO 설정을 제공합니다. STANDARD 이상 상품은 개인 도메인 연결 시 네이버·구글 검색 등록 대행 및 작업 증빙을 제공합니다. 검색 등록은 검색 노출 및 상위 노출을 보장하지 않습니다.</p>
     </div>
   </div>
 </section>
@@ -912,71 +1033,82 @@ section[id],[id="faq"]{scroll-margin-top:84px}
     <div class="sec-head rv">
       <p class="eyebrow on-light">05 <i>· Pricing</i></p>
       <h2 class="h2">영업사원·사무실·외주 마진 0원.<br>거품 뺀 정찰제입니다.</h2>
-      <p class="lede">아임웹 기반과 자체 코딩 모두 같은 가격입니다. 아래 표에 없는 비용은 청구하지 않습니다.<span class="lede-note">단, <b>아임웹을 선택하시면 아임웹 플랫폼 월 이용료(월 2만 원대부터 · 고객님 계정으로 직접 결제)는 별도</b>입니다. 자체 코딩은 월 유지비 0원입니다.</span></p>
+      <p class="lede">아임웹 기반과 자체 코딩 모두 같은 가격입니다. 기본 상품의 제공 범위와 추가 옵션 가격을 투명하게 공개하며, 별도 협의 없이 추가 비용을 청구하지 않습니다.<span class="lede-note">단, <b>도메인 비용은 선택한 도메인 및 등록업체에 따라 달라지며, 고객님이 실비로 결제합니다.</b> 아임웹을 선택하시면 <b>아임웹 플랫폼 이용료는 별도</b>이며 고객님 계정으로 직접 결제합니다. 자체 코딩은 무료 호스팅 적용 기준 월 호스팅 비용 0원입니다(도메인·유료 외부 서비스 제외).</span></p>
     </div>
 
     <div class="price-row rv">
       <div class="pcard-p">
         <p class="p-plan">Mini</p>
-        <p class="p-name">1섹션</p>
+        <p class="p-name">MINI</p>
         <p class="p-price"><b>30,000</b><span>원</span></p>
         <ul class="p-feat">
-          <li>1페이지 · 1섹션</li>
-          <li>스크롤 없이 한 화면 완결</li>
-          <li>24시간 이내 제작<span class="pf-sub">MINI 상품 한정 · 결제·자료 전달 후</span></li>
+          <li>1페이지 1섹션</li>
+          <li>명함형 초간단 홈페이지</li>
+          <li><b>결제 및 필수 자료 전달 후 24시간 이내 제작</b></li>
           <li>텍스트·링크 수정 1회</li>
+          <li><b>기본 SEO 설정</b><span class="pf-sub">오픈 후 지원 없음</span></li>
         </ul>
         <button class="btn btn--line js-pick" data-product="mini">이 상품으로 견적</button>
       </div>
       <div class="pcard-p">
         <p class="p-plan">One page</p>
-        <p class="p-name">원페이지</p>
+        <p class="p-name">ONE PAGE</p>
         <p class="p-price"><b>59,000</b><span>원</span></p>
         <ul class="p-feat">
-          <li>1페이지 · 5섹션 기준</li>
-          <li><b>문구·이미지 고객 제공 필수</b><span class="pf-sub">기획·카피 없이 주신 자료 그대로 제작</span></li>
-          <li>1~2영업일 · 수정 1회</li>
+          <li>1페이지 5섹션</li>
+          <li><b>문구·이미지 고객 제공 필수</b></li>
+          <li>별도 기획 및 카피라이팅 미포함</li>
+          <li>1~2영업일 제작</li>
+          <li>기본 수정 1회</li>
+          <li><b>기본 SEO 설정</b><span class="pf-sub">오픈 후 지원 없음</span></li>
         </ul>
         <button class="btn btn--line js-pick" data-product="onepage">이 상품으로 견적</button>
       </div>
       <div class="pcard-p is-best">
         <p class="p-plan">Standard</p>
-        <p class="p-name">랜딩페이지</p>
+        <p class="p-name">STANDARD</p>
         <p class="p-price"><b>99,000</b><span>원</span></p>
         <ul class="p-feat">
-          <li>1페이지 · 최대 5섹션</li>
-          <li><b>자료 없어도 기획·문구·이미지 구성 제작</b></li>
-          <li>3영업일 · 수정 1회 · 3개월 텍스트·링크 수정 지원<span class="pf-sub">월 1회·이월 불가</span></li>
-          <li>이벤트·공지 팝업은 옵션 <b>+20,000원</b><span class="pf-sub">DELUXE부터 무료 포함</span></li>
-          <li>개인 도메인 시 검색등록 4종</li>
+          <li>1페이지 최대 5섹션</li>
+          <li><b>기획·문구·이미지 구성 포함</b></li>
+          <li>3영업일 제작</li>
+          <li>기본 수정 1회</li>
+          <li>팝업 1개 옵션 <b>+20,000원</b><span class="pf-sub">DELUXE부터 1개 무료</span></li>
+          <li><b>검색 등록 대행</b><span class="pf-sub">개인 도메인 연결 시 네이버·구글 검색 등록 4종 + 작업 증빙</span></li>
+          <li><b>3개월 텍스트·링크 간단 수정 지원</b><span class="pf-sub">월 1회 · 미사용 이월 불가</span></li>
         </ul>
         <button class="btn btn--dark js-pick" data-product="standard">이 상품으로 견적</button>
       </div>
       <div class="pcard-p">
         <p class="p-plan">Deluxe</p>
-        <p class="p-name">5페이지</p>
+        <p class="p-name">DELUXE</p>
         <p class="p-price"><b>299,000</b><span>원</span></p>
         <ul class="p-feat">
-          <li>최대 5페이지 · 25섹션</li>
-          <li>5영업일 · 수정 3회</li>
-          <li>팝업 1개 무료 포함</li>
-          <li>12개월 텍스트·링크 수정 지원<span class="pf-sub">월 1회·이월 불가</span></li>
+          <li>최대 5페이지 25섹션</li>
+          <li>5영업일 제작</li>
+          <li>기본 수정 3회</li>
+          <li>검색 등록 대행</li>
+          <li>팝업 1개 무료</li>
+          <li><b>12개월 텍스트·링크 간단 수정 지원</b><span class="pf-sub">월 1회 · 미사용 이월 불가</span></li>
         </ul>
         <button class="btn btn--line js-pick" data-product="deluxe">이 상품으로 견적</button>
       </div>
       <div class="pcard-p">
         <p class="p-plan">Premium</p>
-        <p class="p-name">10페이지</p>
+        <p class="p-name">PREMIUM</p>
         <p class="p-price"><b>649,000</b><span>원</span></p>
         <ul class="p-feat">
-          <li>최대 10페이지 · 50섹션</li>
-          <li>최대 2주 · 수정 5회</li>
-          <li>팝업 1개 무료 포함</li>
-          <li>12개월 텍스트·링크 수정 지원<span class="pf-sub">월 1회·이월 불가</span></li>
+          <li>최대 10페이지 50섹션</li>
+          <li>최대 2주 제작</li>
+          <li>기본 수정 5회</li>
+          <li>검색 등록 대행</li>
+          <li>팝업 1개 무료</li>
+          <li><b>12개월 텍스트·링크 간단 수정 지원</b><span class="pf-sub">월 1회 · 미사용 이월 불가</span></li>
         </ul>
         <button class="btn btn--line js-pick" data-product="premium">이 상품으로 견적</button>
       </div>
     </div>
+    <p class="seo-common rv"><b>검색 등록 및 SEO 제공 범위</b> — 모든 상품에 기본 SEO 설정(페이지 제목·설명, 기본 SEO 구조, robots.txt·사이트맵 기본 설정 · 플랫폼별 적용 가능한 범위 내)을 제공합니다. STANDARD 이상 상품은 개인 도메인 연결 시 네이버·구글 검색 등록 대행(네이버 사이트 소유확인·네이버 사이트맵 제출·구글 사이트 소유확인·구글 사이트맵 제출 4종) 및 작업 증빙을 제공합니다. 검색 등록은 검색 노출 및 상위 노출을 보장하지 않습니다.</p>
 
     <!-- calculator -->
     <div class="calc rv" id="calc">
@@ -987,8 +1119,8 @@ section[id],[id="faq"]{scroll-margin-top:84px}
         <div class="calc-group">
           <div class="calc-label">기본 상품 <small>1개 선택</small></div>
           <div class="opt-list" id="optList">
-            <button class="opt" data-product="mini" data-price="30000"><b>1섹션</b><span>30,000원</span></button>
-            <button class="opt" data-product="onepage" data-price="59000"><b>원페이지</b><span>59,000원</span></button>
+            <button class="opt" data-product="mini" data-price="30000"><b>MINI</b><span>30,000원</span></button>
+            <button class="opt" data-product="onepage" data-price="59000"><b>ONE PAGE</b><span>59,000원</span></button>
             <button class="opt is-on" data-product="standard" data-price="99000"><b>STANDARD</b><span>99,000원</span></button>
             <button class="opt" data-product="deluxe" data-price="299000"><b>DELUXE</b><span>299,000원</span></button>
             <button class="opt" data-product="premium" data-price="649000"><b>PREMIUM</b><span>649,000원</span></button>
@@ -996,30 +1128,42 @@ section[id],[id="faq"]{scroll-margin-top:84px}
         </div>
 
         <div class="calc-group">
-          <div class="calc-label">섹션 추가 <small>2개 묶음 35,000원 · 남는 1개 20,000원</small></div>
-          <div class="seg seg--wrap" id="segSections">
-            <button class="is-on" data-add="0">없음</button>
-            <button data-add="1">1개 +20,000원</button>
-            <button data-add="2">2개 +35,000원</button>
-            <button data-add="3">3개 +55,000원</button>
-            <button data-add="4">4개 +70,000원</button>
+          <div class="calc-label">섹션 추가 <small>0개 ~ 20개 선택</small></div>
+          <div class="qty-row" id="qtySections">
+            <div class="qty-info"><b>섹션 추가</b><span id="secCost">0원</span></div>
+            <div class="qty">
+              <button type="button" class="qty-btn" data-step="-1" aria-label="섹션 추가 줄이기">−</button>
+              <span class="qty-val" id="secVal" aria-live="polite">0</span>
+              <button type="button" class="qty-btn" data-step="1" aria-label="섹션 추가 늘리기">+</button>
+            </div>
           </div>
-          <p class="calc-hint">3개 이상은 2개 묶음(35,000원) + 남는 1개(20,000원)로 계산합니다.</p>
+          <p class="calc-hint">1개 20,000원 · 2개 35,000원 · 3개 55,000원 · 4개 70,000원 · 5개 90,000원 · 6개 105,000원 — 2개 묶음 35,000원 + 남는 1개 20,000원으로 자동 계산합니다.</p>
         </div>
 
         <div class="calc-group">
-          <div class="calc-label">페이지 추가 <small>1페이지 단위</small></div>
-          <div class="seg seg--wrap" id="segPages">
-            <button class="is-on" data-add="0">없음</button>
-            <button data-add="1">1페이지(3섹션) +70,000원</button>
-            <button data-add="2">1페이지(5섹션) +90,000원</button>
+          <div class="calc-label">페이지 추가 <small>3섹션 페이지 · 5섹션 페이지 각각 0~20개 선택</small></div>
+          <div class="qty-row" id="qtyPage3">
+            <div class="qty-info"><b>1페이지 · 최대 3섹션</b><span>70,000원 / 페이지</span></div>
+            <div class="qty">
+              <button type="button" class="qty-btn" data-step="-1" aria-label="3섹션 페이지 추가 줄이기">−</button>
+              <span class="qty-val" id="page3Val" aria-live="polite">0</span>
+              <button type="button" class="qty-btn" data-step="1" aria-label="3섹션 페이지 추가 늘리기">+</button>
+            </div>
+          </div>
+          <div class="qty-row" id="qtyPage5">
+            <div class="qty-info"><b>1페이지 · 최대 5섹션</b><span>90,000원 / 페이지</span></div>
+            <div class="qty">
+              <button type="button" class="qty-btn" data-step="-1" aria-label="5섹션 페이지 추가 줄이기">−</button>
+              <span class="qty-val" id="page5Val" aria-live="polite">0</span>
+              <button type="button" class="qty-btn" data-step="1" aria-label="5섹션 페이지 추가 늘리기">+</button>
+            </div>
           </div>
         </div>
 
         <div class="calc-group" style="margin-bottom:0">
           <div class="calc-label">옵션</div>
           <div class="switch-row" id="popupRow">
-            <p>이벤트·공지 팝업 <small>STANDARD는 +20,000원 · DELUXE부터 무료</small></p>
+            <p>이벤트·공지 팝업 <small>1개 · STANDARD 이하 +20,000원 · DELUXE부터 무료</small></p>
             <span class="sw" aria-hidden="true"></span>
           </div>
         </div>
@@ -1031,53 +1175,105 @@ section[id],[id="faq"]{scroll-margin-top:84px}
         <ul class="ct-list" id="ctList">
           <li><span>STANDARD · 랜딩페이지</span><b>99,000원</b></li>
         </ul>
-        <p class="ct-meta" id="ctMeta">기본 포함 · <b>맞춤 디자인</b> · <b>검색 등록 증빙 4종</b>(개인 도메인 시) · PC·모바일&nbsp;검수<br>표에 없는 추가 비용은 청구하지 않습니다.</p>
+        <p class="ct-meta" id="ctMeta">기본 포함 · <b>기획·문구·이미지 구성</b> · <b>검색 등록 대행</b>(개인 도메인 시) · PC·모바일&nbsp;검수<br>기본 상품의 제공 범위와 추가 옵션 가격을 투명하게 공개하며, 별도 협의 없이 추가 비용을 청구하지 않습니다.</p>
+        <div class="calc-rec" id="calcRec" hidden>
+          <b id="calcRecTitle"></b>
+          <p id="calcRecText"></p>
+        </div>
         <a class="btn btn--yellow" href="#contact" id="calcCta">이 견적으로 바로 상담 신청</a>
-        <p class="calc-fine">도메인(연 1~2만 원대)·아임웹 월 이용료는 고객님 계정으로 직접 결제됩니다. 예약 시스템·결제 연동 등 정찰제 외 특수 기능은 별도 견적입니다. 크몽 안전결제 가능.</p>
+        <p class="calc-fine">도메인 비용은 선택한 도메인 및 등록업체에 따라 달라지며, 고객님이 실비로 결제합니다. 아임웹은 플랫폼 이용료가 별도이며 고객님 계정으로 직접 결제합니다. 실시간 예약 시스템·결제 연동 등 특수 기능은 별도 견적입니다.</p>
       </div>
     </div>
 
-    <p class="p-note rv">현금영수증 발행 가능 · 세금계산서·카드결제는 크몽(@도어릿) 안전결제 이용</p>
+    <p class="seo-common rv">모든 상품에 기본 SEO 설정을 제공합니다. STANDARD 이상 상품은 개인 도메인 연결 시 네이버·구글 검색 등록 대행 및 작업 증빙을 제공합니다. 검색 등록은 검색 노출 및 상위 노출을 보장하지 않습니다.</p>
 
-    <!-- transparent options & support policy -->
-    <div class="cost-grid rv">
-      <div class="cost-box cost-box--wide">
-        <h3 class="cost-title"><span class="cost-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="13" rx="2.5"/><path d="M8 21h8M12 17v4M8.5 9.5l2 2-2 2M13 13.5h3" stroke-linecap="round" stroke-linejoin="round"/></svg></span>제작 방식 · 자체 코딩 / 아임웹</h3>
-        <dl class="cost-list cost-list--method">
-          <div class="cost-row"><dt>기본 · 자체 코딩</dt><dd>기본은 <b>월 유지비 0원 자체 코딩</b>(공지·사례·상담 신청 폼 포함)으로 제작합니다. 도메인(연 2만 원대) 외 <b>월 호스팅 비용 0원</b></dd></div>
-          <div class="cost-row"><dt>아임웹 제작</dt><dd>사이트 내 <b>카드결제·회원가입·직접 글쓰기 게시판</b>이 필요한 경우 아임웹 제작도 가능합니다. (도메인 연 2만 원대 + 아임웹 이용료 월 2만 원대부터 고객 직접 결제)</dd></div>
-        </dl>
-      </div>
-      <div class="cost-box">
-        <h3 class="cost-title"><span class="cost-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><path d="M12 8v8M8 12h8" stroke-linecap="round"/></svg></span>추가 옵션 · 실비 투명 안내</h3>
-        <dl class="cost-list">
-          <div class="cost-row"><dt>팝업창</dt><dd>이벤트·공지 팝업 1개 <b>20,000원</b> · <b>DELUXE부터 무료</b></dd></div>
-          <div class="cost-row"><dt>섹션 추가</dt><dd>1개 <b>20,000원</b> · 2개 <b>35,000원</b></dd></div>
-          <div class="cost-row"><dt>페이지 추가</dt><dd>1페이지(최대 3섹션) <b>70,000원</b> · 1페이지(최대 5섹션) <b>90,000원</b></dd></div>
-          <div class="cost-row"><dt>추가 수정</dt><dd>기본 횟수 초과 시 <b>1회 20,000원</b></dd></div>
-        </dl>
-      </div>
-      <div class="cost-box">
-        <h3 class="cost-title"><span class="cost-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 6.5h11M9 12h11M9 17.5h11M4 6.5l1.1 1.1L7.3 5.4M4 12l1.1 1.1 2.2-2.2M4 17.5l1.1 1.1 2.2-2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>수정 횟수 · 오픈 후 지원 기준</h3>
-        <dl class="cost-list">
-          <div class="cost-row"><dt>기본 수정</dt><dd>STANDARD <b>1회</b> · DELUXE <b>3회</b> · PREMIUM <b>5회</b></dd></div>
-          <div class="cost-row"><dt>수정 범위</dt><dd>문구·이미지 교체, 색상·글꼴, 버튼 문구·연결 주소, 간격·정렬의 경미한 조정</dd></div>
-          <div class="cost-row"><dt>오픈 후 지원</dt><dd>텍스트·링크 수정 지원 — STANDARD <b>3개월</b> · DELUXE <b>12개월</b> · PREMIUM&nbsp;<b>12개월</b><br>월 1회 텍스트·링크 단순 수정 지원 · 이월 불가 · 이미지·레이아웃·신규 작업 별도<br>제작 오류·화면 표시·버튼/폼 오류 점검, 기본 사용 안내</dd></div>
-          <div class="cost-row"><dt>별도 협의</dt><dd>신규 콘텐츠 등록, 전체 레이아웃 개편, 기능 추가, 운영 대행</dd></div>
-        </dl>
-      </div>
-      <div class="cost-box cost-box--wide">
-        <h3 class="cost-title"><span class="cost-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3l7 3v6c0 4.2-2.9 7.4-7 9-4.1-1.6-7-4.8-7-9V6l7-3z" stroke-linecap="round" stroke-linejoin="round"/><path d="M9 12l2.2 2.2L15.5 10" stroke-linecap="round" stroke-linejoin="round"/></svg></span>수정 1회 기준 · 제작 기간 · 소유권</h3>
-        <dl class="cost-list">
-          <div class="cost-row"><dt>수정 1회 기준</dt><dd>단순 문구·링크 변경 1회입니다. 여러 페이지 일괄 수정, 이미지·레이아웃 변경, 신규 콘텐츠 추가는 별도 협의이며, <b>제작 오류 수정은 횟수에 포함되지 않습니다</b></dd></div>
-          <div class="cost-row"><dt>제작 기간</dt><dd><b>결제와 필수 자료(문구·사진 등) 전달이 완료된 시점</b>부터 계산합니다. 24시간 제작은 MINI(1섹션 30,000원) 한정, 이후 랜딩 3영업일 · 5페이지 5영업일 · 10페이지 최대 2주 기준입니다.</dd></div>
-          <div class="cost-row"><dt>지원 종료 후</dt><dd>지원 기간이 끝난 뒤 수정은 1회 20,000원 기준입니다. 텍스트·링크 수정 지원은 월 1회·이월 불가입니다.</dd></div>
-          <div class="cost-row"><dt>소유권·인수</dt><dd>완성 후 결제가 끝나면 홈페이지 파일과 디자인 사용권은 고객님 것으로 인수됩니다. 인수 후 수정·백업은 고객님 또는 도어릿과 별도 협의로 진행합니다.</dd></div>
-          <div class="cost-row"><dt>도메인·계정 명의</dt><dd>도메인·아임웹·호스팅 계정은 <b>고객님 명의</b>로 만들고 직접 결제·관리하시는 것이 기본입니다(대행 시 별도 안내). 명의 이전·연장 비용은 실비로 안내합니다.</dd></div>
-          <div class="cost-row"><dt>결제·진행 절차</dt><dd>상담 → 견적 확정 → 결제(크몽 안전결제 또는 계좌) → 자료 전달 → 시안 확인 → 수정 → 오픈 &amp; 검색 등록 순서로 진행합니다.</dd></div>
-        </dl>
-      </div>
+    <p class="p-note rv">결제는 크몽(@도어릿) 안전결제 또는 계좌로 진행합니다 · 현금영수증·세금계산서 발행 가능 여부는 상담 시 확인해 안내드립니다</p>
 
+    <!-- transparent options & support policy — 접기·펼치기 아코디언 -->
+    <div class="acc-list rv">
+      <details class="acc">
+        <summary>
+          <span class="acc-ico" aria-hidden="true">01</span>
+          <span class="acc-t"><b>추가 요금 기준</b><small>섹션 1개 20,000원 · 2개 35,000원 · 페이지 70,000원/90,000원 · 팝업 1개 20,000원 · 추가 수정 1회 20,000원 · 특수 기능 별도 견적</small></span>
+          <span class="acc-plus" aria-hidden="true"></span>
+        </summary>
+        <div class="acc-body">
+          <dl class="cost-list">
+            <div class="cost-row"><dt>섹션 추가</dt><dd>1개 <b>20,000원</b> · 2개 <b>35,000원</b> · 3개 55,000원 · 4개 70,000원 · 5개 90,000원 · 6개 105,000원<br>2개 묶음 35,000원 + 남는 1개 20,000원으로 자동 계산합니다.</dd></div>
+            <div class="cost-row"><dt>페이지 추가</dt><dd>1페이지(최대 3섹션) <b>70,000원</b> · 1페이지(최대 5섹션) <b>90,000원</b></dd></div>
+            <div class="cost-row"><dt>팝업</dt><dd>이벤트·공지 팝업 1개 <b>20,000원</b> · <b>DELUXE 이상 1개 무료</b></dd></div>
+            <div class="cost-row"><dt>추가 수정</dt><dd>기본 수정 횟수 초과 시 <b>1회 20,000원</b> · 오픈 후 지원 기간 종료 후 텍스트·링크 수정 1회 20,000원</dd></div>
+            <div class="cost-row"><dt>특수 기능</dt><dd>실시간 예약 시스템, 결제 연동, 외부 시스템 연동 등은 <b>별도 견적</b>입니다. 단순 예약·문의 신청 폼은 기본 제공 범위입니다.</dd></div>
+            <div class="cost-row"><dt>공통 안내</dt><dd>기본 상품의 제공 범위와 추가 옵션 가격을 투명하게 공개하며, 별도 협의 없이 추가 비용을 청구하지 않습니다.</dd></div>
+          </dl>
+        </div>
+      </details>
+
+      <details class="acc">
+        <summary>
+          <span class="acc-ico" aria-hidden="true">02</span>
+          <span class="acc-t"><b>제작 방식 · 유지비 · 도메인 비용</b><small>자체 코딩과 아임웹 제작비 동일 · 무료 호스팅 기준 월 호스팅 비용 0원 · 도메인 비용은 고객 실비</small></span>
+          <span class="acc-plus" aria-hidden="true"></span>
+        </summary>
+        <div class="acc-body">
+          <dl class="cost-list">
+            <div class="cost-row"><dt>자체 코딩 (기본)</dt><dd>기본 제공 방식이며 자체 코딩과 아임웹 제작비는 동일합니다. 무료 호스팅 적용 기준 <b>월 호스팅 비용 0원</b> · 도메인 비용 별도 · 유료 외부 서비스 및 추가 기능 사용 시 사전 안내</dd></div>
+            <div class="cost-row"><dt>아임웹</dt><dd>도메인 비용 별도 · 아임웹 플랫폼 이용료 별도 · 고객 계정으로 직접 결제 · 직접 콘텐츠 수정, 게시판, 회원가입, 결제 등 고객 운영 목적에 맞춰 선택</dd></div>
+            <div class="cost-row"><dt>도메인 비용</dt><dd>도메인 비용은 선택한 도메인 및 등록업체에 따라 달라지며, 고객님이 실비로 결제합니다.</dd></div>
+            <div class="cost-row"><dt>유지비 안내</dt><dd>월 호스팅 비용 0원은 무료 호스팅을 적용한 자체 코딩 기준이며, 도메인·아임웹 이용료·유료 외부 서비스·추가 기능 비용과 오픈 후 지원을 포함하지 않습니다.</dd></div>
+          </dl>
+        </div>
+      </details>
+
+      <details class="acc">
+        <summary>
+          <span class="acc-ico" aria-hidden="true">03</span>
+          <span class="acc-t"><b>제작 중 수정 범위 · 수정 1회 기준</b><small>기본 수정 내용과 별도 견적 항목을 구분해 안내합니다</small></span>
+          <span class="acc-plus" aria-hidden="true"></span>
+        </summary>
+        <div class="acc-body">
+          <dl class="cost-list">
+            <div class="cost-row"><dt>기본 수정 횟수</dt><dd>MINI 텍스트·링크 수정 <b>1회</b> · ONE PAGE <b>1회</b> · STANDARD <b>1회</b> · DELUXE <b>3회</b> · PREMIUM <b>5회</b></dd></div>
+            <div class="cost-row"><dt>기본 수정 포함</dt><dd>기존 문구 수정, 기존 이미지 교체, 색상·글꼴 변경, 버튼 문구 및 연결 주소 변경, 경미한 간격·정렬 조정<br><b>단, MINI는 텍스트·링크 수정에 한정합니다.</b></dd></div>
+            <div class="cost-row"><dt>별도 견적</dt><dd>최초 협의한 디자인 방향 변경, 전체 레이아웃 재구성, 신규 섹션·페이지 추가, 협의 범위 외 신규 이미지 제작, 신규 기능 추가 및 변경</dd></div>
+            <div class="cost-row"><dt>수정 1회 기준</dt><dd>수정 1회란 고객님께서 수정 요청 사항을 한 번에 취합하여 전달해 주시는 것을 기준으로 합니다. 최초 협의된 제작 범위 내에서 진행하며, 기본 수정 횟수 초과 시 1회당 20,000원이 추가됩니다. 제작자의 오류는 수정 횟수에 포함되지 않습니다.</dd></div>
+          </dl>
+        </div>
+      </details>
+
+      <details class="acc">
+        <summary>
+          <span class="acc-ico" aria-hidden="true">04</span>
+          <span class="acc-t"><b>오픈 후 지원 · 텍스트·링크 간단 수정 지원</b><small>MINI·ONE PAGE 별도 지원 없음 · STANDARD 3개월 · DELUXE·PREMIUM 12개월 · 월 1회 · 미사용 이월 불가</small></span>
+          <span class="acc-plus" aria-hidden="true"></span>
+        </summary>
+        <div class="acc-body">
+          <dl class="cost-list">
+            <div class="cost-row"><dt>지원 기간</dt><dd>MINI <b>별도 간단 수정 지원 없음</b> · ONE PAGE <b>별도 간단 수정 지원 없음</b> · STANDARD <b>3개월</b> · DELUXE <b>12개월</b> · PREMIUM <b>12개월</b></dd></div>
+            <div class="cost-row"><dt>지원 조건</dt><dd>월 1회 간단 수정 지원 · 미사용 횟수 이월 불가 · 영업시간, 연락처, 가격, 기존 안내 문구, 링크 변경에 한정 · 이미지, 레이아웃, 신규 콘텐츠 및 기능 추가 제외 · 지원 기간 종료 후 추가 수정 1회 20,000원 · 제작 자체의 오류는 일반 수정과 별도로 처리</dd></div>
+            <div class="cost-row"><dt>공통 안내</dt><dd>오픈 후 지원 기간에는 월 1회 텍스트·링크 간단 수정을 지원합니다. 미사용 횟수는 이월되지 않으며, 이미지·레이아웃 변경이나 신규 콘텐츠 및 기능 추가는 별도 견적으로 진행됩니다.</dd></div>
+          </dl>
+        </div>
+      </details>
+
+      <details class="acc">
+        <summary>
+          <span class="acc-ico" aria-hidden="true">05</span>
+          <span class="acc-t"><b>제작 기간 · 계약 운영 · 소유권</b><small>제작 기간 산정, 자료 지연·취소·환불 기준, 계정 명의, 파일·디자인 사용권 인수 범위</small></span>
+          <span class="acc-plus" aria-hidden="true"></span>
+        </summary>
+        <div class="acc-body">
+          <dl class="cost-list">
+            <div class="cost-row"><dt>제작 기간</dt><dd>결제 및 상품별 필수 자료(문구·사진 등) 전달 완료 시점부터 산정합니다. MINI 24시간 이내 · ONE PAGE 1~2영업일 · STANDARD 3영업일 · DELUXE 5영업일 · PREMIUM 최대 2주. 고객 자료 전달이 지연되면 제작 일정도 조정됩니다.</dd></div>
+            <div class="cost-row"><dt>취소·환불</dt><dd>자료 전달·제작 착수 전에는 전액 환불합니다. 제작 착수 이후에는 진행된 작업 범위를 기준으로 별도 협의하여 안내드립니다.</dd></div>
+            <div class="cost-row"><dt>유료 자료·외부 서비스</dt><dd>유료 이미지·폰트, 외부 서비스·추가 기능 이용이 필요한 경우 사전에 안내드린 뒤 동의하에 진행합니다.</dd></div>
+            <div class="cost-row"><dt>계정 명의</dt><dd>도메인·호스팅·관리 계정은 <b>고객님 명의</b>로 만들고 고객님이 직접 결제·관리하시는 것이 기본입니다(대행 시 별도 안내). 명의 이전·연장 비용은 실비로 안내합니다.</dd></div>
+            <div class="cost-row"><dt>소유권·인수</dt><dd>완성 후 결제가 끝나면 완성된 홈페이지 파일과 디자인 사용권은 고객님께 인수됩니다. 인수 범위는 해당 홈페이지의 사용 권한이며, 제작에 사용된 폰트·이미지 등 외부 라이선스 자료는 각 라이선스 조건을 따릅니다. 인수 후 수정·백업은 고객님 또는 도어릿과 별도 협의로 진행합니다.</dd></div>
+            <div class="cost-row"><dt>진행 절차</dt><dd>상담 → 견적 확정 → 결제(크몽 안전결제 또는 계좌) → 자료 전달 → 시안 확인 → 수정 → 오픈 &amp; 검색 등록 순서로 진행합니다.</dd></div>
+            <div class="cost-row"><dt>결제 안내</dt><dd>결제는 크몽(@도어릿) 안전결제 또는 계좌로 진행합니다. 현금영수증·세금계산서 발행 가능 여부와 카드결제는 상담 시 확인해 안내드립니다.</dd></div>
+          </dl>
+        </div>
+      </details>
     </div>
   </div>
 </section>
@@ -1129,22 +1325,27 @@ section[id],[id="faq"]{scroll-margin-top:84px}
           <div class="df-field">
             <label for="diagContact">연락처<small>카톡 ID 또는 전화번호</small></label>
             <input id="diagContact" name="contact" type="text" placeholder="예: 카톡 doorlit / 010-0000-0000">
-            <p class="err" id="diagContactErr">연락받으실 카톡 ID나 번호를 적어 주세요.</p>
+            <p class="err" id="diagContactErr">연락받으실 전화번호(예: 010-0000-0000) 또는 카톡 ID를 정확히 적어 주세요.</p>
           </div>
           <div class="df-field">
             <label for="diagNote">업종·궁금한 점<small>선택</small></label>
             <input id="diagNote" name="note" type="text" placeholder="예: 송도 필라테스 / 네이버에 안 나옵니다">
           </div>
+          <div class="df-agree-row">
+            <label class="df-agree" for="diagAgree"><input type="checkbox" id="diagAgree"><span>AI 노출 진단 신청을 위해 홈페이지 주소·연락처·업종·궁금한 점(선택)의 수집·이용에 동의합니다. (상담·진단 목적으로만 사용, 완료 후 파기)</span></label>
+            <div><button type="button" class="df-pp-link" data-pp-open>개인정보처리방침 보기</button></div>
+          </div>
+          <p class="err" id="diagAgreeErr">개인정보 수집·이용에 동의해 주셔야 신청할 수 있습니다.</p>
           <p class="err" id="diagMsg" role="status" aria-live="polite"></p>
           <button class="btn btn--yellow" type="submit" id="diagStart">무료 진단 신청하기</button>
-          <p class="df-fine">신청 정보는 진단 안내 목적으로만 사용하고, 안내 후 파기합니다.</p>
+          <p class="df-fine">수집 항목: 홈페이지 주소, 연락처, 업종·궁금한 점(선택) · 이용 목적: AI 노출 진단 및 결과 안내 · 상담 종료 후 지체 없이 파기합니다.</p>
         </form>
 
         <div class="diag-done" id="diagDone" aria-live="polite" hidden>
           <span class="dd-ico" aria-hidden="true">✓</span>
           <p class="dd-title">진단 신청이 접수됐습니다</p>
           <p class="dd-sub" id="diagDoneSub">대표가 직접 확인한 뒤 영업일 기준 1일 이내에 연락드립니다. 급하시면 카톡으로 주소만 보내 주셔도 됩니다.</p>
-          <a class="btn btn--yellow" href="https://open.kakao.com/o/sUJMxbYi" target="_blank" rel="noopener">카톡으로 바로 상담하기</a>
+          <a class="btn btn--yellow" href="https://open.kakao.com/o/sUJMxbYi" target="_blank" rel="noopener noreferrer">카톡으로 바로 상담하기</a>
           <button class="btn btn--ghost" type="button" id="diagAgain">다시 신청하기</button>
         </div>
       </div>
@@ -1161,44 +1362,46 @@ section[id],[id="faq"]{scroll-margin-top:84px}
     <div class="sec-head rv">
       <p class="eyebrow on-light">07 <i>· SEO · AEO · GEO</i></p>
       <h2 class="h2">요즘 손님은 검색창 대신<br>AI에게 묻습니다.</h2>
-      <p class="lede">AI는 예쁜 이미지가 아니라 실제 글자와 구조를 읽습니다. 도어릿은 처음부터 AI가 읽기 좋은 구조로 만듭니다.</p>
+      <p class="lede">AI는 예쁜 이미지보다 실제 글자와 구조를 읽습니다. 도어릿은 처음부터 검색엔진과 AI가 읽기 쉬운 구조로 만듭니다.</p>
     </div>
 
     <div class="seo-cards">
       <article class="seo-card rv">
         <span class="sc-tag">SEO</span>
         <h3>검색에 잘 나오게</h3>
-        <p>네이버·구글 검색에서 내 가게가 찾아지도록 제목·본문·구조를 잡고, 소유확인과 사이트맵 제출까지 마칩니다.</p>
+        <p>페이지 제목·설명, 제목 구조, robots·사이트맵까지 검색엔진이 읽기 좋게 기본 세팅합니다.</p>
       </article>
       <article class="seo-card rv">
         <span class="sc-tag">AEO</span>
         <h3>AI 답변에 쓰이게</h3>
-        <p>“송도 필라테스 추천해 줘” 같은 질문에 AI가 답할 수 있도록, 질문·답 구조와 정확한 정보를 페이지에 심습니다.</p>
+        <p>질문·답 구조와 정확한 정보를 페이지에 담아, AI가 우리 가게 내용을 찾기 쉽게 합니다.</p>
       </article>
       <article class="seo-card rv">
         <span class="sc-tag">GEO</span>
         <h3>AI가 소개하게</h3>
-        <p>상호·주소·운영시간을 페이지마다 똑같이 맞추고 JSON-LD로 정리해, AI가 내 가게를 정확히 소개하게 만듭니다.</p>
+        <p>상호·주소·운영시간을 페이지마다 똑같이 맞추고 구조화 데이터(JSON-LD)로 정리합니다.</p>
       </article>
     </div>
 
     <ul class="check-list rv">
       <li><i>✓</i><span>핵심 문구·가격을 <b>이미지가 아닌 실제 텍스트</b>로 작성</span></li>
       <li><i>✓</i><span><b>title · description</b>을 업종 키워드로 설계</span></li>
-      <li><i>✓</i><span><b>H1 → H2 → H3</b> 제목 위계 정리</span></li>
-      <li><i>✓</i><span><b>FAQ 질문·답</b> 구조와 JSON-LD 데이터</span></li>
-      <li><i>✓</i><span>구글 서치콘솔 · 네이버 서치어드바이저 <b>소유확인</b></span></li>
-      <li><i>✓</i><span>두 곳의 <b>sitemap.xml 제출</b> · 390px 모바일 검수</span></li>
+      <li><i>✓</i><span><b>H1 · H2 · H3</b> 제목 위계 정리</span></li>
+      <li><i>✓</i><span><b>FAQ 질문·답</b>과 JSON-LD 구조</span></li>
+      <li><i>✓</i><span>모든 상품: <b>기본 SEO 설정</b>(title·description·기본 구조·robots.txt·사이트맵 기본 설정)</span></li>
+      <li><i>✓</i><span>STANDARD 이상: <b>네이버·구글 소유확인 및 사이트맵 제출 4종</b> + 작업 증빙(개인 도메인·계정 접근 권한 확보 시)</span></li>
     </ul>
+
+    <p class="seo-common rv">모든 상품에 기본 SEO 설정을 제공합니다. STANDARD 이상 상품은 개인 도메인 연결 시 네이버·구글 검색 등록 대행 및 작업 증빙을 제공합니다. 검색 등록은 검색 노출 및 상위 노출을 보장하지 않습니다.</p>
 
     <div class="aidemo rv">
       <div class="ad-copy">
         <h3>AI가 읽는 방식은 이렇습니다</h3>
-        <p>통이미지에 글자를 넣으면 방문자 눈에는 보여도 검색엔진과 AI에게는 빈 페이지와 같습니다. 도어릿은 핵심 문구·가격·강점을 실제 텍스트로 쓰고, AI가 인용하기 좋은 순서로 배치합니다.</p>
+        <p>통이미지에 글자를 넣으면 눈에는 보여도 검색엔진과 AI에는 빈 페이지와 같습니다. 도어릿은 핵심 문구·가격·강점을 실제 텍스트로 쓰고, AI가 찾기 좋은 순서로 배치합니다.</p>
         <ul class="ad-points">
           <li>메인 문구·가격표를 이미지가 아닌 텍스트로</li>
           <li>상호·주소·운영시간을 페이지마다 동일하게</li>
-          <li>질문·답(FAQ)과 JSON-LD로 AI 인용 구조까지</li>
+          <li>질문·답(FAQ)과 JSON-LD 구조로 정리</li>
         </ul>
       </div>
       <div class="ai-window" aria-hidden="true">
@@ -1209,7 +1412,7 @@ section[id],[id="faq"]{scroll-margin-top:84px}
             <p>확인된 정보로 정리하면 이렇습니다.</p>
             <ul>
               <li>정찰제로 가격이 공개돼 있어요: 1섹션 30,000원부터</li>
-              <li>자체 코딩은 월 유지비 0원, 아임웹은 대표가 직접 수정 가능</li>
+              <li>자체 코딩은 무료 호스팅 기준 월 호스팅 0원, 아임웹은 대표가 직접 수정 가능</li>
               <li>업종별 라이브 샘플을 실제로 열어볼 수 있어요</li>
             </ul>
             <div class="ai-src"><b>doorlit.kr</b> · 도어릿<span>↗</span></div>
@@ -1224,36 +1427,36 @@ section[id],[id="faq"]{scroll-margin-top:84px}
     </div>
     <div class="faq rv" id="faq">
       <div class="faq-item">
-        <button class="faq-q" type="button">검색 등록이랑 도메인 명의 증빙도 해주시나요?<span class="plus" aria-hidden="true"></span></button>
-        <div class="faq-a"><p>검색엔진 수집용 기본 세팅(메타태그·robots.txt·sitemap.xml)은 모든 상품에 기본 적용됩니다. 구글 서치콘솔·네이버 서치어드바이저 등록과 도메인·관리자 계정 명의 확인 증빙 4종은 개인 도메인 보유 및 STANDARD 이상 제작 시 진행해 드립니다. (무료 기본 도메인은 포털 등록·수집에 제한이 있을 수 있습니다.)</p></div>
+        <button class="faq-q" type="button" aria-expanded="false">검색 등록과 SEO는 어디까지 해주나요?<span class="plus" aria-hidden="true"></span></button>
+        <div class="faq-a"><p>모든 상품에 기본 SEO 설정(페이지 제목·설명, 기본 SEO 구조, robots.txt·사이트맵 기본 설정 — 플랫폼별 적용 가능한 범위 내)을 제공합니다. STANDARD 이상 상품은 고객님 개인 도메인과 필요한 계정 접근 권한이 확보된 경우 네이버 사이트 소유확인·네이버 사이트맵 제출·구글 사이트 소유확인·구글 사이트맵 제출(4종)을 대행하고 작업 증빙을 제공합니다. 검색 등록은 검색 노출 및 상위 노출을 보장하지 않습니다.</p></div>
       </div>
       <div class="faq-item">
-        <button class="faq-q" type="button">글과 사진이 준비되지 않았는데 문의해도 되나요?<span class="plus" aria-hidden="true"></span></button>
-        <div class="faq-a"><p>물론입니다. 상호·연락처, 참고 사이트 1개(없으면 생략), 휴대폰으로 찍은 매장·상품 사진 몇 장이면 충분합니다. 섹션 흐름과 문구는 도어릿이 먼저 잡아드립니다.</p></div>
+        <button class="faq-q" type="button" aria-expanded="false">글과 사진이 준비되지 않았는데 문의해도 되나요?<span class="plus" aria-hidden="true"></span></button>
+        <div class="faq-a"><p>상호·연락처, 참고 사이트 1개(없으면 생략), 휴대폰으로 찍은 매장·상품 사진 몇 장이면 충분합니다. STANDARD 이상은 도어릿이 기획·문구·이미지 구성을 함께 잡아 드립니다. ONE PAGE(59,000원)는 <b>문구·이미지 고객 제공 필수</b>이며 별도 기획 및 카피라이팅은 포함되지 않습니다. MINI(30,000원)는 명함형 초간단 구성으로, 주신 텍스트·링크로 한 화면을 만듭니다.</p></div>
       </div>
       <div class="faq-item">
-        <button class="faq-q" type="button">아임웹과 자체 코딩, 뭘 골라야 할지 모르겠어요.<span class="plus" aria-hidden="true"></span></button>
-        <div class="faq-a"><p>완성 후 직접 글·사진을 수정하거나 예약·결제·후기 게시판이 필요하면 아임웹이 적합합니다. 매달 유지비 없이 빠른 속도와 부드러운 모션이 중요하면 자체 코딩(월 유지비 0원)을 권합니다. 업종만 알려주시면 맞는 쪽으로 안내드립니다.</p></div>
+        <button class="faq-q" type="button" aria-expanded="false">아임웹과 자체 코딩, 뭘 골라야 할지 모르겠어요.<span class="plus" aria-hidden="true"></span></button>
+        <div class="faq-a"><p>완성 후 직접 콘텐츠를 자주 수정하거나 게시판·회원가입·결제가 필요하면 아임웹이 적합합니다. 아임웹은 도메인 비용과 플랫폼 이용료가 별도이며 고객님 계정으로 직접 결제합니다. 빠른 속도와 부드러운 모션이 중요하고 월 호스팅 비용을 줄이고 싶으면 자체 코딩(무료 호스팅 적용 기준 월 호스팅 비용 0원)을 권합니다. 도메인 비용은 선택한 도메인 및 등록업체에 따라 달라지며, 고객님이 실비로 결제합니다. 제작비는 두 방식 모두 동일합니다.</p></div>
       </div>
       <div class="faq-item">
-        <button class="faq-q" type="button">수정은 몇 번까지 되고, 오픈 후 지원은 어떻게 되나요?<span class="plus" aria-hidden="true"></span></button>
-        <div class="faq-a"><p>기본 수정은 MINI(1섹션) 텍스트·링크 1회, 원페이지 1회, STANDARD 1회 · DELUXE 3회 · PREMIUM 5회입니다. 문구·이미지 교체, 색상·글꼴, 버튼 문구와 연결 주소, 간격·정렬의 경미한 조정이 범위이고 초과 시 1회 20,000원입니다. 오픈 후 지원은 텍스트·링크 수정 지원으로 STANDARD 3개월 · DELUXE 12개월 · PREMIUM 12개월이고, 기간 중 월 1회 텍스트·링크 단순 수정을 지원합니다(이월 불가). 이미지·레이아웃·신규 작업은 별도이며, 지원 기간 중 제작 오류·화면 표시·버튼/폼 오류 점검과 기본 사용 안내를 드립니다.</p></div>
+        <button class="faq-q" type="button" aria-expanded="false">수정은 몇 번까지 되고, 오픈 후 지원은 어떻게 되나요?<span class="plus" aria-hidden="true"></span></button>
+        <div class="faq-a"><p><b>제작 중 기본 수정</b>은 MINI 텍스트·링크 1회, ONE PAGE 1회, STANDARD 1회, DELUXE 3회, PREMIUM 5회입니다. 기존 문구 수정, 기존 이미지 교체, 색상·글꼴 변경, 버튼 문구 및 연결 주소 변경, 경미한 간격·정렬 조정이 포함되며(단, MINI는 텍스트·링크 수정 한정), 최초 협의한 디자인 방향 변경·전체 레이아웃 재구성·신규 섹션 및 페이지 추가·협의 범위를 벗어나는 신규 이미지 제작·신규 기능 추가 및 변경은 별도 견적입니다. 수정 1회란 고객님께서 수정 요청 사항을 한 번에 취합하여 전달해 주시는 것을 기준으로 합니다. 최초 협의된 제작 범위 내에서 진행하며, 기본 수정 횟수 초과 시 1회당 20,000원이 추가됩니다. 제작자의 오류는 수정 횟수에 포함되지 않습니다.<br><br><b>오픈 후 지원</b>은 '텍스트·링크 간단 수정 지원'으로, MINI·ONE PAGE는 별도 지원이 없고 STANDARD 3개월, DELUXE 12개월, PREMIUM 12개월입니다. 오픈 후 지원 기간에는 월 1회 텍스트·링크 간단 수정을 지원합니다. 미사용 횟수는 이월되지 않으며, 영업시간·연락처·가격·기존 안내 문구·링크 변경에 한정되고, 이미지·레이아웃 변경이나 신규 콘텐츠 및 기능 추가는 별도 견적으로 진행됩니다. 지원 기간 종료 후 추가 수정은 1회 20,000원이며, 제작 자체의 오류는 일반 수정과 별도로 처리합니다.</p></div>
       </div>
       <div class="faq-item">
-        <button class="faq-q" type="button">제작 기간은 언제부터 세나요?<span class="plus" aria-hidden="true"></span></button>
-        <div class="faq-a"><p>결제와 필수 자료(문구·사진 등) 전달이 완료된 시점부터 계산합니다. 24시간 제작은 MINI(1섹션 30,000원)에만 적용되고, STANDARD 랜딩은 3영업일, DELUXE 5페이지는 5영업일, PREMIUM 10페이지는 최대 2주가 기준입니다. 자료가 늦어지면 그만큼 일정도 뒤로 밀립니다.</p></div>
+        <button class="faq-q" type="button" aria-expanded="false">제작 기간은 언제부터 세나요?<span class="plus" aria-hidden="true"></span></button>
+        <div class="faq-a"><p>결제 및 상품별 필수 자료(문구·사진 등) 전달이 완료된 시점부터 산정합니다. MINI는 24시간 이내, ONE PAGE는 1~2영업일, STANDARD는 3영업일, DELUXE는 5영업일, PREMIUM은 최대 2주입니다. 고객 자료 전달이 지연되면 제작 일정도 조정됩니다.</p></div>
       </div>
       <div class="faq-item">
-        <button class="faq-q" type="button">홈페이지 소유권과 도메인·계정 명의는 어떻게 되나요?<span class="plus" aria-hidden="true"></span></button>
-        <div class="faq-a"><p>완성 후 결제가 끝나면 홈페이지 파일과 디자인 사용권은 고객님 것으로 인수됩니다. 도메인·아임웹·호스팅 계정은 고객님 명의로 만들고 직접 결제·관리하시는 것이 기본이며, 대행이 필요하면 별도로 안내드립니다. 진행은 상담 → 견적 확정 → 결제 → 자료 전달 → 시안 확인 → 수정 → 오픈 순서입니다.</p></div>
+        <button class="faq-q" type="button" aria-expanded="false">홈페이지 소유권과 도메인·계정 명의, 환불 기준은 어떻게 되나요?<span class="plus" aria-hidden="true"></span></button>
+        <div class="faq-a"><p>도메인·호스팅·관리 계정은 고객님 명의로 만들고 고객님이 직접 결제·관리하시는 것이 기본입니다(대행이 필요하면 별도 안내). 완성 후 결제가 끝나면 완성된 홈페이지 파일과 디자인 사용권은 고객님께 인수되며, 인수 범위는 해당 홈페이지의 사용 권한입니다. 제작에 사용된 폰트·이미지 등 외부 라이선스 자료는 각 라이선스 조건을 따릅니다. 자료 전달·제작 착수 전에는 전액 환불하고, 제작 착수 이후에는 진행된 작업 범위를 기준으로 별도 협의하여 안내드립니다. 유료 이미지·외부 서비스가 필요한 경우 사전에 안내드린 뒤 동의하에 진행합니다. 진행은 상담 → 견적 확정 → 결제 → 자료 전달 → 시안 확인 → 수정 → 오픈 순서입니다.</p></div>
       </div>
       <div class="faq-item">
-        <button class="faq-q" type="button">30,000원짜리 초간단 상품도 있나요?<span class="plus" aria-hidden="true"></span></button>
-        <div class="faq-a"><p>네. 1페이지·1섹션 초간단 랜딩페이지를 30,000원에 별도 상품으로 제공하며 24시간 이내 제작합니다. 스크롤 없이 한 화면에서 브랜드 소개·핵심 정보·상담 버튼이 끝나는 구성으로, 명함이나 인스타 대용 브랜드 허브로 많이 쓰입니다.</p></div>
+        <button class="faq-q" type="button" aria-expanded="false">30,000원짜리 초간단 상품도 있나요?<span class="plus" aria-hidden="true"></span></button>
+        <div class="faq-a"><p>네. MINI 상품은 1페이지 1섹션 명함형 초간단 홈페이지를 30,000원에 제공하며, 결제 및 필수 자료 전달 후 24시간 이내 제작합니다. 텍스트·링크 수정 1회와 기본 SEO 설정이 포함되고 오픈 후 지원은 없습니다. 스크롤 없이 한 화면에서 브랜드 소개·핵심 정보·상담 버튼이 끝나는 구성으로, 명함이나 인스타 대용 브랜드 허브로 많이 쓰입니다.</p></div>
       </div>
       <div class="faq-item">
-        <button class="faq-q" type="button">세금계산서 발행이나 안전결제가 가능한가요?<span class="plus" aria-hidden="true"></span></button>
-        <div class="faq-a"><p>간이과세자로 운영 중이라 자체 세금계산서 발행은 어렵지만, 현금영수증(사업자 지출증빙용 포함)은 발행해 드립니다. 세금계산서가 꼭 필요하신 경우에는 크몽(@도어릿) 안전결제를 이용해 주세요.</p></div>
+        <button class="faq-q" type="button" aria-expanded="false">세금계산서 발행이나 안전결제가 가능한가요?<span class="plus" aria-hidden="true"></span></button>
+        <div class="faq-a"><p>결제는 크몽(@도어릿) 안전결제 또는 계좌로 진행합니다. 현금영수증·세금계산서 발행 가능 여부와 카드결제는 상담 시 확인해 안내드립니다.</p></div>
       </div>
     </div>
   </div>
@@ -1282,7 +1485,7 @@ section[id],[id="faq"]{scroll-margin-top:84px}
             <div class="field">
               <label for="fContact">연락처</label>
               <input id="fContact" name="contact" type="text" placeholder="010-0000-0000 또는 메일">
-              <p class="err" id="fContactErr">연락받으실 번호나 메일을 적어 주세요.</p>
+              <p class="err" id="fContactErr">연락받으실 전화번호(예: 010-0000-0000) 또는 이메일 주소를 정확히 적어 주세요.</p>
             </div>
           </div>
           <div class="field">
@@ -1293,9 +1496,9 @@ section[id],[id="faq"]{scroll-margin-top:84px}
             <label for="fMsg">문의 내용</label>
             <textarea id="fMsg" name="message" placeholder="원하시는 분위기, 필요한 기능, 오픈 희망일 등을 자유롭게 적어 주세요."></textarea>
           </div>
-          <label class="agree"><input type="checkbox" id="fAgree"><span>상담을 위해 연락처를 수집·이용하는 데 동의합니다. 상담 목적으로만 사용하고 완료 후 파기합니다.</span></label>
-          <button class="agree-more" type="button" data-pp-open>개인정보 수집·이용 안내 자세히 보기</button>
-          <p class="err" id="fAgreeErr">동의해 주셔야 상담 신청이 완료됩니다.</p>
+          <label class="agree"><input type="checkbox" id="fAgree"><span>상담을 위해 업종·브랜드명, 연락처, 홈페이지 주소(선택), 문의 내용의 수집·이용에 동의합니다. 상담·견적 목적으로만 사용하고 완료 후 파기합니다.</span></label>
+          <button class="agree-more" type="button" data-pp-open>개인정보처리방침 보기</button>
+          <p class="err" id="fAgreeErr">개인정보 수집·이용에 동의해 주셔야 상담 신청이 완료됩니다.</p>
           <button class="btn btn--yellow" type="submit">무료 상담 신청</button>
         </form>
 
@@ -1304,14 +1507,14 @@ section[id],[id="faq"]{scroll-margin-top:84px}
           <p id="contactSummary" style="color:var(--ink-2)"></p>
           <div class="rbtns">
             <a class="btn btn--yellow" id="contactMail" href="#">메일로 보내기</a>
-            <a class="btn btn--ghost" href="https://open.kakao.com/o/sUJMxbYi" target="_blank" rel="noopener" style="border-color:var(--line);color:var(--ink)">카톡으로 보내기</a>
+            <a class="btn btn--ghost" href="https://open.kakao.com/o/sUJMxbYi" target="_blank" rel="noopener noreferrer" style="border-color:var(--line);color:var(--ink)">카톡으로 보내기</a>
             <button class="btn btn--ghost" type="button" id="contactCopy" style="border-color:var(--line);color:var(--ink)">내용 복사</button>
           </div>
         </div>
       </div>
 
       <div class="side-cards rv">
-        <a class="side-card" href="https://open.kakao.com/o/sUJMxbYi" target="_blank" rel="noopener">
+        <a class="side-card" href="https://open.kakao.com/o/sUJMxbYi" target="_blank" rel="noopener noreferrer">
           <span class="ic">톡</span>
           <span><b>카톡 상담하기</b><small>카카오톡 1:1 상담 · 가장 빠른 상담 창구입니다</small></span>
           <span class="arrow">↗</span>
@@ -1321,7 +1524,7 @@ section[id],[id="faq"]{scroll-margin-top:84px}
           <span><b>doorlit.studio@gmail.com</b><small>자료·견적서를 주고받을 때</small></span>
           <span class="arrow">↗</span>
         </a>
-        <a class="side-card" href="https://kmong.com/@%EB%8F%84%EC%96%B4%EB%A6%BF" target="_blank" rel="noopener">
+        <a class="side-card" href="https://kmong.com/@%EB%8F%84%EC%96%B4%EB%A6%BF" target="_blank" rel="noopener noreferrer">
           <span class="ic dark">K</span>
           <span><b>크몽 @도어릿</b><small>안전결제 · 세금계산서 필요 시</small></span>
           <span class="arrow">↗</span>
@@ -1331,8 +1534,8 @@ section[id],[id="faq"]{scroll-margin-top:84px}
           <dl>
             <dt>상호</dt><dd>도어릿컴퍼니</dd>
             <dt>대표</dt><dd>조은비</dd>
-            <dt>사업자등록번호</dt><dd>803-03-02733</dd>
-            <dt>통신판매업</dt><dd>2022-경기안산-3509</dd>
+            <dt>사업자등록번호</dt><dd>413-02-52724</dd>
+            <dt>통신판매업</dt><dd>제 2025-광주광산-0872 호</dd>
             <dt>이메일</dt><dd>doorlit.studio@gmail.com</dd>
           </dl>
         </div>
@@ -1354,16 +1557,16 @@ section[id],[id="faq"]{scroll-margin-top:84px}
           <a href="#faq">자주 묻는 질문</a>
           <a href="#geo">AI 진단 신청</a>
           <a href="#contact">상담 문의</a>
-          <a href="https://open.kakao.com/o/sUJMxbYi" target="_blank" rel="noopener">카톡 상담하기</a>
-          <a href="https://kmong.com/@%EB%8F%84%EC%96%B4%EB%A6%BF" target="_blank" rel="noopener">크몽 @도어릿</a>
+          <a href="https://open.kakao.com/o/sUJMxbYi" target="_blank" rel="noopener noreferrer">카톡 상담하기</a>
+          <a href="https://kmong.com/@%EB%8F%84%EC%96%B4%EB%A6%BF" target="_blank" rel="noopener noreferrer">크몽 @도어릿</a>
           <button type="button" class="f-pp" data-pp-open>개인정보처리방침</button>
         </div>
       </div>
       <div class="f-biz">
         <span>상호 <b>도어릿컴퍼니</b></span>
         <span>대표 <b>조은비</b></span>
-        <span>사업자등록번호 <b>803-03-02733</b></span>
-        <span>통신판매업신고 <b>2022-경기안산-3509</b></span>
+        <span>사업자등록번호 <b>413-02-52724</b></span>
+        <span>통신판매업신고 <b>제 2025-광주광산-0872 호</b></span>
         <span>이메일 <b>doorlit.studio@gmail.com</b></span>
       </div>
       <p class="f-copy">© 2026 DOORLIT. All rights reserved.</p>
@@ -1375,7 +1578,7 @@ section[id],[id="faq"]{scroll-margin-top:84px}
 
 <div class="mobar">
   <a class="btn btn--line" href="#pricing">예상 비용 계산</a>
-  <a class="btn btn--yellow" href="https://open.kakao.com/o/sUJMxbYi" target="_blank" rel="noopener">카톡 상담하기</a>
+  <a class="btn btn--yellow" href="https://open.kakao.com/o/sUJMxbYi" target="_blank" rel="noopener noreferrer">카톡 상담하기</a>
 </div>
 
 <button class="totop" id="toTop" type="button" aria-label="맨 위로">
@@ -1410,7 +1613,7 @@ section[id],[id="faq"]{scroll-margin-top:84px}
 
       <div class="pgrid pfmodal__grid" id="mGrid">
         <article class="pcard" data-mcat="pro" data-key="kim-law">
-          <a class="pcard-media" href="https://doorlit.kr/portfolio/kim-law/" target="_blank" rel="noopener">
+          <a class="pcard-media" href="https://doorlit.kr/portfolio/kim-law/" target="_blank" rel="noopener noreferrer">
             <span class="badge badge--real">실제 납품 사례</span>
             <img src="../assets/img/v2b/kim-law.webp" alt="김인규 법률사무소 실제 납품 사례 화면" width="1672" height="941" loading="lazy" decoding="async">
           </a>
@@ -1422,7 +1625,7 @@ section[id],[id="faq"]{scroll-margin-top:84px}
           </div>
         </article>
         <article class="pcard" data-mcat="beauty" data-key="salon">
-          <a class="pcard-media" href="https://doorlit.kr/portfolio/salon/" target="_blank" rel="noopener">
+          <a class="pcard-media" href="https://doorlit.kr/portfolio/salon/" target="_blank" rel="noopener noreferrer">
             <span class="badge">제작 샘플</span>
             <img src="../assets/img/v2b/salon.webp" alt="살롱 드 무드 헤어살롱 제작 샘플 화면" width="1672" height="941" loading="lazy" decoding="async">
           </a>
@@ -1435,7 +1638,7 @@ section[id],[id="faq"]{scroll-margin-top:84px}
         </article>
 
         <article class="pcard" data-mcat="beauty" data-key="pet-salon">
-          <a class="pcard-media" href="https://doorlit.kr/portfolio/pet-salon/" target="_blank" rel="noopener">
+          <a class="pcard-media" href="https://doorlit.kr/portfolio/pet-salon/" target="_blank" rel="noopener noreferrer">
             <span class="badge">제작 샘플</span>
             <img src="../assets/img/v2b/pet-salon.webp" alt="온숲 펫살롱 &amp; 호텔 제작 샘플 화면" width="1672" height="941" loading="lazy" decoding="async">
           </a>
@@ -1448,7 +1651,7 @@ section[id],[id="faq"]{scroll-margin-top:84px}
         </article>
 
         <article class="pcard" data-mcat="fitness" data-key="pt-studio">
-          <a class="pcard-media" href="https://doorlit.kr/portfolio/pt-studio/" target="_blank" rel="noopener">
+          <a class="pcard-media" href="https://doorlit.kr/portfolio/pt-studio/" target="_blank" rel="noopener noreferrer">
             <span class="badge">제작 샘플</span>
             <img src="../assets/img/v2b/pt-studio.webp" alt="볼트 랩 스튜디오 제작 샘플 화면" width="1672" height="941" loading="lazy" decoding="async">
           </a>
@@ -1461,7 +1664,7 @@ section[id],[id="faq"]{scroll-margin-top:84px}
         </article>
 
         <article class="pcard" data-mcat="space" data-key="aube-stay">
-          <a class="pcard-media" href="https://doorlit.kr/portfolio/aube-stay/" target="_blank" rel="noopener">
+          <a class="pcard-media" href="https://doorlit.kr/portfolio/aube-stay/" target="_blank" rel="noopener noreferrer">
             <span class="badge">제작 샘플</span>
             <img src="../assets/img/v2b/aube-stay.webp" alt="오브 스테이 프라이빗 풀빌라 제작 샘플 화면" width="1672" height="941" loading="lazy" decoding="async">
           </a>
@@ -1474,7 +1677,7 @@ section[id],[id="faq"]{scroll-margin-top:84px}
         </article>
 
         <article class="pcard" data-mcat="food" data-key="cafe">
-          <a class="pcard-media" href="https://doorlit.kr/portfolio/cafe/" target="_blank" rel="noopener">
+          <a class="pcard-media" href="https://doorlit.kr/portfolio/cafe/" target="_blank" rel="noopener noreferrer">
             <span class="badge">제작 샘플</span>
             <img src="../assets/img/v2b/cafe.webp" alt="밀과 아침 카페 제작 샘플 화면" width="1672" height="941" loading="lazy" decoding="async">
           </a>
@@ -1487,7 +1690,7 @@ section[id],[id="faq"]{scroll-margin-top:84px}
         </article>
 
         <article class="pcard" data-mcat="pro" data-key="tax-advisory">
-          <a class="pcard-media" href="https://doorlit.kr/portfolio/tax-advisory/" target="_blank" rel="noopener">
+          <a class="pcard-media" href="https://doorlit.kr/portfolio/tax-advisory/" target="_blank" rel="noopener noreferrer">
             <span class="badge">제작 샘플</span>
             <img src="../assets/img/v2b/tax-advisory.webp" alt="도원 세무·경영 파트너스 제작 샘플 화면" width="1672" height="941" loading="lazy" decoding="async">
           </a>
@@ -1500,7 +1703,7 @@ section[id],[id="faq"]{scroll-margin-top:84px}
         </article>
 
         <article class="pcard" data-mcat="beauty" data-key="spa-atelier">
-          <a class="pcard-media" href="https://doorlit.kr/portfolio/spa-atelier/" target="_blank" rel="noopener">
+          <a class="pcard-media" href="https://doorlit.kr/portfolio/spa-atelier/" target="_blank" rel="noopener noreferrer">
             <span class="badge">제작 샘플</span>
             <img src="../assets/img/v2b/spa-atelier.webp" alt="메종 드 루나 에스테틱·스파 제작 샘플 화면" width="1672" height="941" loading="lazy" decoding="async">
           </a>
@@ -1513,7 +1716,7 @@ section[id],[id="faq"]{scroll-margin-top:84px}
         </article>
 
         <article class="pcard" data-mcat="fitness" data-key="pop-studio">
-          <a class="pcard-media" href="https://doorlit.kr/portfolio/pop-studio/" target="_blank" rel="noopener">
+          <a class="pcard-media" href="https://doorlit.kr/portfolio/pop-studio/" target="_blank" rel="noopener noreferrer">
             <span class="badge">제작 샘플</span>
             <img src="../assets/img/v2b/pop-studio.webp" alt="피클리 스튜디오 제작 샘플 화면" width="1672" height="941" loading="lazy" decoding="async">
           </a>
@@ -1526,7 +1729,7 @@ section[id],[id="faq"]{scroll-margin-top:84px}
         </article>
 
         <article class="pcard" data-mcat="pro" data-key="bareun-leaders">
-          <a class="pcard-media" href="https://doorlit.kr/portfolio/bareun-leaders/" target="_blank" rel="noopener">
+          <a class="pcard-media" href="https://doorlit.kr/portfolio/bareun-leaders/" target="_blank" rel="noopener noreferrer">
             <span class="badge">제작 샘플</span>
             <img src="../assets/img/v2b/bareun-leaders.webp" alt="바른리더스정형외과 제작 샘플 화면" width="1672" height="941" loading="lazy" decoding="async">
           </a>
@@ -1539,7 +1742,7 @@ section[id],[id="faq"]{scroll-margin-top:84px}
         </article>
 
         <article class="pcard" data-mcat="space" data-key="interior">
-          <a class="pcard-media" href="https://doorlit.kr/portfolio/interior/" target="_blank" rel="noopener">
+          <a class="pcard-media" href="https://doorlit.kr/portfolio/interior/" target="_blank" rel="noopener noreferrer">
             <span class="badge">제작 샘플</span>
             <img src="../assets/img/v2b/interior.webp" alt="더결 인테리어 제작 샘플 화면" width="1672" height="941" loading="lazy" decoding="async">
           </a>
@@ -1552,7 +1755,7 @@ section[id],[id="faq"]{scroll-margin-top:84px}
         </article>
 
         <article class="pcard" data-mcat="pro" data-key="clinic">
-          <a class="pcard-media" href="https://doorlit.kr/portfolio/clinic/" target="_blank" rel="noopener">
+          <a class="pcard-media" href="https://doorlit.kr/portfolio/clinic/" target="_blank" rel="noopener noreferrer">
             <span class="badge">제작 샘플</span>
             <img src="../assets/img/v2b/clinic.webp" alt="단아한 한의원 제작 샘플 화면" width="1672" height="941" loading="lazy" decoding="async">
           </a>
@@ -1565,7 +1768,7 @@ section[id],[id="faq"]{scroll-margin-top:84px}
         </article>
 
         <article class="pcard" data-mcat="fitness" data-key="pilates">
-          <a class="pcard-media" href="https://doorlit.kr/portfolio/pilates/" target="_blank" rel="noopener">
+          <a class="pcard-media" href="https://doorlit.kr/portfolio/pilates/" target="_blank" rel="noopener noreferrer">
             <span class="badge">제작 샘플</span>
             <img src="../assets/img/v2b/pilates.webp" alt="온유 필라테스 제작 샘플 화면" width="1672" height="941" loading="lazy" decoding="async">
           </a>
@@ -1578,7 +1781,7 @@ section[id],[id="faq"]{scroll-margin-top:84px}
         </article>
 
         <article class="pcard" data-mcat="edu" data-key="academy">
-          <a class="pcard-media" href="https://doorlit.kr/portfolio/academy/" target="_blank" rel="noopener">
+          <a class="pcard-media" href="https://doorlit.kr/portfolio/academy/" target="_blank" rel="noopener noreferrer">
             <span class="badge">제작 샘플</span>
             <img src="../assets/img/v2b/academy.webp" alt="이룸 영수학원 제작 샘플 화면" width="1672" height="941" loading="lazy" decoding="async">
           </a>
@@ -1591,7 +1794,7 @@ section[id],[id="faq"]{scroll-margin-top:84px}
         </article>
 
         <article class="pcard" data-mcat="edu" data-key="math-academy">
-          <a class="pcard-media" href="https://doorlit.kr/portfolio/math-academy/" target="_blank" rel="noopener">
+          <a class="pcard-media" href="https://doorlit.kr/portfolio/math-academy/" target="_blank" rel="noopener noreferrer">
             <span class="badge">제작 샘플</span>
             <img src="../assets/img/v2b/math-academy.webp" alt="결수학학원 제작 샘플 화면" width="1280" height="720" loading="lazy" decoding="async">
           </a>
@@ -1604,7 +1807,7 @@ section[id],[id="faq"]{scroll-margin-top:84px}
         </article>
 
         <article class="pcard" data-mcat="food" data-key="damon-food">
-          <a class="pcard-media" href="https://doorlit.kr/portfolio/damon-food/" target="_blank" rel="noopener">
+          <a class="pcard-media" href="https://doorlit.kr/portfolio/damon-food/" target="_blank" rel="noopener noreferrer">
             <span class="badge">제작 샘플</span>
             <img src="../assets/img/v2b/damon-food.webp" alt="담온식품 제작 샘플 화면" width="1672" height="941" loading="lazy" decoding="async">
           </a>
@@ -1617,7 +1820,7 @@ section[id],[id="faq"]{scroll-margin-top:84px}
         </article>
 
         <article class="pcard" data-mcat="food" data-key="sootdam">
-          <a class="pcard-media" href="https://doorlit.kr/portfolio/sootdam/" target="_blank" rel="noopener">
+          <a class="pcard-media" href="https://doorlit.kr/portfolio/sootdam/" target="_blank" rel="noopener noreferrer">
             <span class="badge">제작 샘플</span>
             <img src="../assets/img/v2b/sootdam.webp" alt="솥담 한식 솥밥 프랜차이즈 제작 샘플 화면" width="1672" height="941" loading="lazy" decoding="async">
           </a>
@@ -1630,7 +1833,7 @@ section[id],[id="faq"]{scroll-margin-top:84px}
         </article>
 
         <article class="pcard" data-mcat="food" data-key="roastery">
-          <a class="pcard-media" href="https://doorlit.kr/portfolio/roastery/" target="_blank" rel="noopener">
+          <a class="pcard-media" href="https://doorlit.kr/portfolio/roastery/" target="_blank" rel="noopener noreferrer">
             <span class="badge">제작 샘플</span>
             <img src="../assets/img/v2b/roastery.webp" alt="로스터리 모노 제작 샘플 화면" width="1672" height="941" loading="lazy" decoding="async">
           </a>
@@ -1643,7 +1846,7 @@ section[id],[id="faq"]{scroll-margin-top:84px}
         </article>
 
         <article class="pcard" data-mcat="pro" data-key="jeongan">
-          <a class="pcard-media" href="https://doorlit.kr/portfolio/jeongan/" target="_blank" rel="noopener">
+          <a class="pcard-media" href="https://doorlit.kr/portfolio/jeongan/" target="_blank" rel="noopener noreferrer">
             <span class="badge">제작 샘플</span>
             <img src="../assets/img/v2b/jeongan.webp" alt="정안 컨설팅 제작 샘플 화면" width="1672" height="941" loading="lazy" decoding="async">
           </a>
@@ -1656,7 +1859,7 @@ section[id],[id="faq"]{scroll-margin-top:84px}
         </article>
 
         <article class="pcard" data-mcat="space" data-key="atelier-doyeon">
-          <a class="pcard-media" href="https://doorlit.kr/portfolio/deluxe-studio/" target="_blank" rel="noopener">
+          <a class="pcard-media" href="https://doorlit.kr/portfolio/deluxe-studio/" target="_blank" rel="noopener noreferrer">
             <span class="badge">제작 샘플</span>
             <img src="../assets/img/v2b/deluxe-studio.webp" alt="아틀리에 도연 건축·인테리어 스튜디오 제작 샘플 화면" width="1672" height="941" loading="lazy" decoding="async">
           </a>
@@ -1669,7 +1872,7 @@ section[id],[id="faq"]{scroll-margin-top:84px}
         </article>
 
         <article class="pcard" data-mcat="space" data-key="cleaning">
-          <a class="pcard-media" href="https://doorlit.kr/portfolio/cleaning/" target="_blank" rel="noopener">
+          <a class="pcard-media" href="https://doorlit.kr/portfolio/cleaning/" target="_blank" rel="noopener noreferrer">
             <span class="badge">제작 샘플</span>
             <img src="../assets/img/v2b/cleaning.webp" alt="바른홈케어 제작 샘플 화면" width="1536" height="864" loading="lazy" decoding="async">
           </a>
@@ -1681,7 +1884,7 @@ section[id],[id="faq"]{scroll-margin-top:84px}
           </div>
         </article>
         <article class="pcard" data-mcat="space" data-key="architecture">
-          <a class="pcard-media" href="https://doorlit.kr/portfolio/architecture/" target="_blank" rel="noopener">
+          <a class="pcard-media" href="https://doorlit.kr/portfolio/architecture/" target="_blank" rel="noopener noreferrer">
             <span class="badge">제작 샘플</span>
             <img src="../assets/img/v2b/architecture.webp" alt="스튜디오 아크 제작 샘플 화면" width="1672" height="941" loading="lazy" decoding="async">
           </a>
@@ -1693,7 +1896,7 @@ section[id],[id="faq"]{scroll-margin-top:84px}
           </div>
         </article>
         <article class="pcard" data-mcat="auto" data-key="auto-detailing">
-          <a class="pcard-media" href="https://doorlit.kr/portfolio/auto-detailing/" target="_blank" rel="noopener">
+          <a class="pcard-media" href="https://doorlit.kr/portfolio/auto-detailing/" target="_blank" rel="noopener noreferrer">
             <span class="badge">제작 샘플</span>
             <img src="../assets/img/v2b/auto-detailing.webp" alt="모터스 랩 제작 샘플 화면" width="1672" height="941" loading="lazy" decoding="async">
           </a>
@@ -1705,7 +1908,7 @@ section[id],[id="faq"]{scroll-margin-top:84px}
           </div>
         </article>
         <article class="pcard" data-mcat="auto" data-key="flower-atelier">
-          <a class="pcard-media" href="https://doorlit.kr/portfolio/flower-atelier/" target="_blank" rel="noopener">
+          <a class="pcard-media" href="https://doorlit.kr/portfolio/flower-atelier/" target="_blank" rel="noopener noreferrer">
             <span class="badge">제작 샘플</span>
             <img src="../assets/img/v2b/flower-atelier.webp" alt="아틀리에 플로라 제작 샘플 화면" width="1672" height="941" loading="lazy" decoding="async">
           </a>
@@ -1725,7 +1928,7 @@ section[id],[id="faq"]{scroll-margin-top:84px}
           <p>같은 구성 그대로 표기된 금액에 제작해 드립니다. 카톡으로 바로 물어보셔도 되고, 문의폼에 업종과 연락처만 남겨 주셔도 바로 견적을 보내 드립니다.</p>
         </div>
         <div class="pfmodal__cta-actions">
-          <a class="btn btn--yellow" href="https://open.kakao.com/o/sUJMxbYi" target="_blank" rel="noopener">
+          <a class="btn btn--yellow" href="https://open.kakao.com/o/sUJMxbYi" target="_blank" rel="noopener noreferrer">
             <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3C6.9 3 3 6.2 3 10.1c0 2.5 1.5 4.7 3.7 6-.2.8-.8 2.5-.9 2.9-.1.5.2.5.4.4.3-.1 2.6-1.7 3.4-2.2.7.1 1.5.2 2.4.2 5.1 0 9-3.2 9-7.3S17.1 3 12 3z"/></svg>
             카톡 상담하기
           </a>
@@ -1735,13 +1938,13 @@ section[id],[id="faq"]{scroll-margin-top:84px}
           </button>
         </div>
       </div>
-      <p class="pfmodal__foot"><a href="https://doorlit.kr/portfolio/" target="_blank" rel="noopener">doorlit.kr/portfolio 전체 목록 <span aria-hidden="true">↗</span></a></p>
+      <p class="pfmodal__foot"><a href="https://doorlit.kr/portfolio/" target="_blank" rel="noopener noreferrer">doorlit.kr/portfolio 전체 목록 <span aria-hidden="true">↗</span></a></p>
       </div>
 
       <div class="pfmodal__bar">
         <p class="pfmodal__bar-note"><b>샘플 이름만 알려주세요</b><span>같은 구성·같은 금액으로 바로 견적 드립니다.</span></p>
         <div class="pfmodal__bar-actions">
-          <a class="btn btn--yellow" href="https://open.kakao.com/o/sUJMxbYi" target="_blank" rel="noopener">
+          <a class="btn btn--yellow" href="https://open.kakao.com/o/sUJMxbYi" target="_blank" rel="noopener noreferrer">
             <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3C6.9 3 3 6.2 3 10.1c0 2.5 1.5 4.7 3.7 6-.2.8-.8 2.5-.9 2.9-.1.5.2.5.4.4.3-.1 2.6-1.7 3.4-2.2.7.1 1.5.2 2.4.2 5.1 0 9-3.2 9-7.3S17.1 3 12 3z"/></svg>
             카톡 상담하기
           </a>
@@ -1770,12 +1973,13 @@ section[id],[id="faq"]{scroll-margin-top:84px}
     </div>
     <div class="ppmodal__scroll">
       <dl class="pp-list">
-        <div><dt>수집 항목</dt><dd>업종·브랜드명, 연락처, 홈페이지 주소, 문의 내용</dd></div>
-        <div><dt>이용 목적</dt><dd>홈페이지 제작 상담 및 견적·진단 안내</dd></div>
-        <div><dt>보유 및 이용 기간</dt><dd>상담 종료 후 지체 없이 파기. 단, 관계 법령에서 보존 기간을 정한 경우에는 해당 기간 동안 보관합니다.</dd></div>
+        <div><dt>수집 항목</dt><dd><b>일반 상담 신청</b>: 업종·브랜드명, 연락처, 홈페이지 주소(선택), 문의 내용<br><b>AI 노출 진단 신청</b>: 홈페이지 주소, 연락처, 업종·궁금한 점(선택)</dd></div>
+        <div><dt>이용 목적</dt><dd>홈페이지 제작 상담·견적 안내<br>AI 노출 진단 확인 및 결과 안내</dd></div>
+        <div><dt>수집 방법</dt><dd>홈페이지 상담 신청 폼, AI 노출 진단 신청 폼</dd></div>
+        <div><dt>보유 및 이용 기간</dt><dd>상담·진단 종료 후 지체 없이 파기. 단, 관계 법령에서 보존 기간을 정한 경우에는 해당 기간 동안 보관합니다.</dd></div>
         <div><dt>문의처</dt><dd><a href="mailto:doorlit.studio@gmail.com">doorlit.studio@gmail.com</a></dd></div>
       </dl>
-      <p class="pp-note"><b>동의를 거부하실 수 있습니다.</b> 다만 연락처 수집·이용에 동의하지 않으시면 상담·견적 안내가 어려울 수 있습니다. 수집한 정보는 상담 목적으로만 사용하며, 제3자에게 제공하거나 판매하지 않습니다.</p>
+      <p class="pp-note"><b>동의를 거부하실 수 있습니다.</b> 다만 연락처 수집·이용에 동의하지 않으시면 상담·견적·진단 안내가 어려울 수 있습니다. 수집한 정보는 상담·진단 목적으로만 사용하며, 제3자에게 제공하거나 판매하지 않습니다.</p>
     </div>
     <div class="ppmodal__bar">
       <p>시행일 2026-12-18 · 도어릿컴퍼니</p>
@@ -2095,31 +2299,84 @@ section[id],[id="faq"]{scroll-margin-top:84px}
   });
 
   /* ---------- calculator ---------- */
+  var TIER_ORDER = ['mini','onepage','standard','deluxe','premium'];
   var PRODUCTS = {
-    mini:     {label:'1섹션 (MINI)',        price:30000,  popupFree:false},
-    onepage:  {label:'원페이지',            price:59000,  popupFree:false},
-    standard: {label:'STANDARD · 랜딩페이지', price:99000,  popupFree:false},
-    deluxe:   {label:'DELUXE · 5페이지',    price:299000, popupFree:true},
-    premium:  {label:'PREMIUM · 10페이지',  price:649000, popupFree:true}
+    mini:     {name:'MINI',     label:'MINI · 1섹션 (1페이지 1섹션)', price:30000,  popupFree:false, pages:1,  sections:1},
+    onepage:  {name:'ONE PAGE', label:'ONE PAGE · 원페이지',            price:59000,  popupFree:false, pages:1,  sections:5},
+    standard: {name:'STANDARD', label:'STANDARD · 랜딩페이지',         price:99000,  popupFree:false, pages:1,  sections:5},
+    deluxe:   {name:'DELUXE',   label:'DELUXE · 5페이지',              price:299000, popupFree:true,  pages:5,  sections:25},
+    premium:  {name:'PREMIUM',  label:'PREMIUM · 10페이지',            price:649000, popupFree:true,  pages:10, sections:50}
   };
-  var state = {product:'standard', sections:0, pages:0, popup:false};
+  var state = {product:'standard', sections:0, pages3:0, pages5:0, popup:false};
   var totalNum = document.getElementById('totalNum');
   var ctList = document.getElementById('ctList');
   var ctMeta = document.getElementById('ctMeta');
   var popupRow = document.getElementById('popupRow');
+  var calcRec = document.getElementById('calcRec');
+  var calcRecTitle = document.getElementById('calcRecTitle');
+  var calcRecText = document.getElementById('calcRecText');
   var CT_META = {
-    short: '기본 포함 · <b>맞춤 디자인</b> · <b>검색 파일(robots·sitemap)</b> · PC·모바일&nbsp;검수',
-    full: '기본 포함 · <b>맞춤 디자인</b> · <b>검색 등록 증빙 4종</b>(개인 도메인 시) · PC·모바일&nbsp;검수'
+    short: '기본 포함 · <b>기본 SEO 설정</b> · PC·모바일&nbsp;검수',
+    full: '기본 포함 · <b>기획·문구·이미지 구성</b> · <b>검색 등록 대행</b>(개인 도메인 시, 4종 증빙) · PC·모바일&nbsp;검수'
   };
+  var QTY_MAX = 20;
 
   function won(n){ return n.toLocaleString('ko-KR') + '원'; }
+  function secCost(n){ return Math.floor(n / 2) * 35000 + (n % 2) * 20000; }
+  function page3Cost(n){ return n * 70000; }
+  function page5Cost(n){ return n * 90000; }
+
+  function calcTotals(){
+    var p = PRODUCTS[state.product];
+    var secAdd = secCost(state.sections);
+    var p3Add = page3Cost(state.pages3);
+    var p5Add = page5Cost(state.pages5);
+    var popupAdd = state.popup ? (p.popupFree ? 0 : 20000) : 0;
+    return {p:p, secAdd:secAdd, p3Add:p3Add, p5Add:p5Add, popupAdd:popupAdd, total:p.price + secAdd + p3Add + p5Add + popupAdd};
+  }
+
+  /* 상위 상품이 같은 요구사항(페이지·섹션·팝업)을 충족하면서 더 저렴한지 비교 — 강제 변경 없음 */
+  function findBetterProduct(t){
+    var p = t.p;
+    var reqPages = p.pages + state.pages3 + state.pages5;
+    var reqSections = p.sections + state.sections + state.pages3 * 3 + state.pages5 * 5;
+    var start = TIER_ORDER.indexOf(state.product);
+    var best = null;
+    for (var i = start + 1; i < TIER_ORDER.length; i++){
+      var cand = PRODUCTS[TIER_ORDER[i]];
+      if (cand.pages < reqPages || cand.sections < reqSections) continue;
+      var candExtra = (state.popup && !cand.popupFree) ? 20000 : 0;
+      var candCost = cand.price + candExtra;
+      if (candCost < t.total && (!best || candCost < best.cost)){
+        best = {key: TIER_ORDER[i], name: cand.name, price: cand.price, popupFree: cand.popupFree, cost: candCost, extra: candExtra};
+      }
+    }
+    return best;
+  }
+
+  function updateQtyUI(){
+    var rows = [
+      ['sections', document.getElementById('qtySections')],
+      ['pages3', document.getElementById('qtyPage3')],
+      ['pages5', document.getElementById('qtyPage5')]
+    ];
+    rows.forEach(function(pair){
+      var key = pair[0], row = pair[1];
+      if (!row) return;
+      var val = state[key];
+      var out = row.querySelector('.qty-val');
+      if (out) out.textContent = val;
+      var btns = row.querySelectorAll('.qty-btn');
+      if (btns[0]) btns[0].disabled = val <= 0;
+      if (btns[1]) btns[1].disabled = val >= QTY_MAX;
+    });
+    var secCostEl = document.getElementById('secCost');
+    if (secCostEl) secCostEl.textContent = won(secCost(state.sections));
+  }
 
   function renderCalc(){
-    var p = PRODUCTS[state.product];
-    var secAdd = Math.floor(state.sections / 2) * 35000 + (state.sections % 2) * 20000;
-    var pageAdd = state.pages === 1 ? 70000 : (state.pages === 2 ? 90000 : 0);
-    var popupAdd = state.popup ? (p.popupFree ? 0 : 20000) : 0;
-    var total = p.price + secAdd + pageAdd + popupAdd;
+    var t = calcTotals();
+    var p = t.p, total = t.total, secAdd = t.secAdd, popupAdd = t.popupAdd;
 
     totalNum.textContent = total.toLocaleString('ko-KR');
     totalNum.parentNode.classList.remove('pop');
@@ -2128,17 +2385,32 @@ section[id],[id="faq"]{scroll-margin-top:84px}
 
     var rows = '<li><span>' + p.label + '</span><b>' + won(p.price) + '</b></li>';
     if (state.sections > 0) rows += '<li><span>섹션 추가 ' + state.sections + '개</span><b>' + won(secAdd) + '</b></li>';
-    if (state.pages > 0) rows += '<li><span>페이지 추가 ' + (state.pages === 1 ? '1페이지(3섹션)' : '1페이지(5섹션)') + '</span><b>' + won(pageAdd) + '</b></li>';
+    if (state.pages3 > 0) rows += '<li><span>페이지 추가(최대 3섹션) × ' + state.pages3 + '</span><b>' + won(t.p3Add) + '</b></li>';
+    if (state.pages5 > 0) rows += '<li><span>페이지 추가(최대 5섹션) × ' + state.pages5 + '</span><b>' + won(t.p5Add) + '</b></li>';
     if (state.popup) rows += '<li' + (p.popupFree ? ' class="is-free"' : '') + '><span>이벤트·공지 팝업</span><b>' + (p.popupFree ? '포함 (무료)' : won(popupAdd)) + '</b></li>';
     ctList.innerHTML = rows;
 
     if (ctMeta){
       var basic = (state.product === 'mini' || state.product === 'onepage') ? CT_META.short : CT_META.full;
-      ctMeta.innerHTML = basic + '<br>섹션은 2개 묶음 35,000원 + 1개 20,000원으로 계산됩니다. 표에 없는 추가 비용은 청구하지 않습니다.';
+      ctMeta.innerHTML = basic + '<br>기본 상품의 제공 범위와 추가 옵션 가격을 투명하게 공개하며, 별도 협의 없이 추가 비용을 청구하지 않습니다.';
+    }
+
+    if (calcRec){
+      var rec = findBetterProduct(t);
+      if (rec){
+        calcRec.hidden = false;
+        calcRecTitle.textContent = '선택하신 구성은 ' + rec.name + ' 상품이 더 경제적입니다.';
+        var candDesc = rec.name + ' ' + won(rec.price) + (rec.extra ? ' + 팝업 ' + won(rec.extra) : ((state.popup && rec.popupFree) ? ' (팝업 1개 무료 포함)' : ''));
+        calcRecText.textContent = candDesc + ' · 현재 구성 ' + won(total) + '보다 ' + won(total - rec.cost) + ' 저렴합니다. 제공 범위를 비교해 보세요. (상품이 자동으로 바뀌지는 않습니다.)';
+      } else {
+        calcRec.hidden = true;
+      }
     }
 
     popupRow.classList.toggle('is-on', state.popup);
     popupRow.querySelector('small').textContent = p.popupFree ? '1개 · 이 상품은 무료 포함' : '1개 · +20,000원 (DELUXE부터 무료)';
+
+    updateQtyUI();
   }
 
   [].forEach.call(document.querySelectorAll('.opt'), function(btn){
@@ -2149,20 +2421,17 @@ section[id],[id="faq"]{scroll-margin-top:84px}
       renderCalc();
     });
   });
-  [].forEach.call(document.querySelectorAll('#segSections button'), function(btn){
-    btn.addEventListener('click', function(){
-      [].forEach.call(document.querySelectorAll('#segSections button'), function(b){ b.classList.remove('is-on'); });
-      btn.classList.add('is-on');
-      state.sections = parseInt(btn.getAttribute('data-add'), 10) || 0;
-      renderCalc();
-    });
-  });
-  [].forEach.call(document.querySelectorAll('#segPages button'), function(btn){
-    btn.addEventListener('click', function(){
-      [].forEach.call(document.querySelectorAll('#segPages button'), function(b){ b.classList.remove('is-on'); });
-      btn.classList.add('is-on');
-      state.pages = parseInt(btn.getAttribute('data-add'), 10) || 0;
-      renderCalc();
+  [].forEach.call(document.querySelectorAll('.qty-row'), function(row){
+    var key = row.id === 'qtySections' ? 'sections' : (row.id === 'qtyPage3' ? 'pages3' : (row.id === 'qtyPage5' ? 'pages5' : null));
+    if (!key) return;
+    [].forEach.call(row.querySelectorAll('.qty-btn'), function(btn){
+      btn.addEventListener('click', function(){
+        var step = parseInt(btn.getAttribute('data-step'), 10) || 0;
+        var next = Math.max(0, Math.min(QTY_MAX, state[key] + step));
+        if (next === state[key]) return;
+        state[key] = next;
+        renderCalc();
+      });
     });
   });
   if (popupRow){
@@ -2215,16 +2484,14 @@ section[id],[id="faq"]{scroll-margin-top:84px}
   var brandInput = document.getElementById('fBrand');
   if (calcCta && msg){
     calcCta.addEventListener('click', function(){
-      var p = PRODUCTS[state.product];
-      var secAdd = Math.floor(state.sections / 2) * 35000 + (state.sections % 2) * 20000;
-      var pageAdd = state.pages === 1 ? 70000 : (state.pages === 2 ? 90000 : 0);
-      var popupAdd = state.popup ? (p.popupFree ? 0 : 20000) : 0;
-      var total = p.price + secAdd + pageAdd + popupAdd;
+      var t = calcTotals();
+      var p = t.p;
       var lines = ['[견적 계산기로 만든 예상 금액]', '· 상품: ' + p.label + ' — ' + won(p.price)];
-      if (state.sections > 0) lines.push('· 섹션 추가 ' + state.sections + '개 — ' + won(secAdd));
-      if (state.pages > 0) lines.push('· 페이지 추가 ' + (state.pages === 1 ? '1페이지(3섹션)' : '1페이지(5섹션)') + ' — ' + won(pageAdd));
-      if (state.popup) lines.push('· 이벤트·공지 팝업 — ' + (p.popupFree ? '포함(무료)' : won(popupAdd)));
-      lines.push('· 예상 합계: ' + won(total), '', '· 업종/브랜드:', '· 오픈 희망일:', '· 궁금한 점:');
+      if (state.sections > 0) lines.push('· 섹션 추가 ' + state.sections + '개 — ' + won(t.secAdd));
+      if (state.pages3 > 0) lines.push('· 페이지 추가(최대 3섹션) × ' + state.pages3 + ' — ' + won(t.p3Add));
+      if (state.pages5 > 0) lines.push('· 페이지 추가(최대 5섹션) × ' + state.pages5 + ' — ' + won(t.p5Add));
+      if (state.popup) lines.push('· 이벤트·공지 팝업 — ' + (p.popupFree ? '포함(무료)' : won(t.popupAdd)));
+      lines.push('· 예상 합계: ' + won(t.total), '', '· 업종/브랜드:', '· 오픈 희망일:', '· 궁금한 점:');
       msg.value = lines.join('\n');
       setTimeout(function(){ if (brandInput) brandInput.focus({preventScroll:true}); }, 600);
     });
@@ -2263,31 +2530,68 @@ section[id],[id="faq"]{scroll-margin-top:84px}
     return v;
   }
 
+  /* 연락처 유효성 검증: 전화번호 또는 이메일 (AI 진단 폼은 카톡 ID·닉네임 허용) */
+  function isValidPhone(v){
+    var d = (v || '').replace(/[\s\-().]/g, '');
+    if (!/^0\d{8,10}$/.test(d)) return false;
+    if (/^01[016789]/.test(d)) return /^01[016789]\d{7,8}$/.test(d);
+    return d.length >= 9 && d.length <= 11;
+  }
+  function isValidEmail(v){ return /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test((v || '').trim()); }
+  function isValidContact(v, allowKakao){
+    var s = (v || '').trim();
+    if (!s) return false;
+    var cleaned = s.replace(/^(카카오톡|카카오|카톡)\s*/i, '').trim();
+    if (isValidEmail(s) || isValidPhone(s) || isValidEmail(cleaned) || isValidPhone(cleaned)) return true;
+    if (allowKakao && /^[A-Za-z0-9._-]{3,20}$/.test(cleaned) && /[A-Za-z]/.test(cleaned)) return true;
+    if (allowKakao && /^[가-힣][가-힣A-Za-z0-9._-]{1,19}$/.test(cleaned)) return true;
+    return false;
+  }
+
   var diagForm = document.getElementById('diagForm');
   if (diagForm){
     var dUrl = document.getElementById('diagUrl');
     var dContact = document.getElementById('diagContact');
     var dNote = document.getElementById('diagNote');
+    var dAgree = document.getElementById('diagAgree');
     var dUrlErr = document.getElementById('diagUrlErr');
     var dContactErr = document.getElementById('diagContactErr');
+    var dAgreeErr = document.getElementById('diagAgreeErr');
     var dMsg = document.getElementById('diagMsg');
     var dDone = document.getElementById('diagDone');
     var dDoneSub = document.getElementById('diagDoneSub');
     var dStart = document.getElementById('diagStart');
     var dAgain = document.getElementById('diagAgain');
     var dSending = false;
+    var dLastSig = '', dLastAt = 0, dCoolUntil = 0;
 
     diagForm.addEventListener('submit', function(e){
       e.preventDefault();
       if (dSending) return;
+      if (Date.now() < dCoolUntil){
+        showErr(dMsg, true);
+        if (dMsg) dMsg.textContent = '이미 접수된 신청이 있습니다. 잠시 후 다시 시도해 주세요.';
+        return;
+      }
       var url = normUrl(dUrl.value);
       var contact = dContact.value.trim();
-      showErr(dUrlErr, !url);
-      showErr(dContactErr, contact.length < 2);
+      var okUrl = !!url;
+      var okContact = isValidContact(contact, true);
+      var agree = !!(dAgree && dAgree.checked);
+      showErr(dUrlErr, !okUrl);
+      showErr(dContactErr, !okContact);
+      showErr(dAgreeErr, !agree);
       showErr(dMsg, false);
-      if (!url || contact.length < 2){
-        if (!url && dUrl) dUrl.focus({preventScroll:true});
-        else if (dContact) dContact.focus({preventScroll:true});
+      if (!okUrl || !okContact || !agree){
+        if (!okUrl && dUrl) dUrl.focus({preventScroll:true});
+        else if (!okContact && dContact) dContact.focus({preventScroll:true});
+        else if (!agree && dAgree) dAgree.focus({preventScroll:true});
+        return;
+      }
+      var sig = url + '|' + contact;
+      if (sig === dLastSig && Date.now() - dLastAt < 60000){
+        showErr(dMsg, true);
+        if (dMsg) dMsg.textContent = '같은 내용의 신청이 이미 접수됐습니다. 중복 접수는 잠시 후 다시 시도해 주세요.';
         return;
       }
       if (dUrl) dUrl.value = url;
@@ -2299,8 +2603,10 @@ section[id],[id="faq"]{scroll-margin-top:84px}
         _captcha: 'false',
         '홈페이지 주소': url,
         '연락처': contact,
-        '업종·궁금한 점': dNote.value.trim() || '없음'
+        '업종·궁금한 점': dNote.value.trim() || '없음',
+        '개인정보 수집·이용 동의': '동의'
       }).then(function(){
+        dLastSig = sig; dLastAt = Date.now(); dCoolUntil = Date.now() + 15000;
         if (dDoneSub) dDoneSub.innerHTML = '<b>' + url.replace(/^https?:\/\//i, '') + '</b> 진단을 신청하셨습니다. 대표가 직접 확인한 뒤 영업일 기준 1일 이내에 연락드립니다.';
         diagForm.hidden = true;
         if (dDone) dDone.hidden = false;
@@ -2320,7 +2626,9 @@ section[id],[id="faq"]{scroll-margin-top:84px}
         dUrl.value = '';
         dContact.value = '';
         dNote.value = '';
+        if (dAgree) dAgree.checked = false;
         showErr(dMsg, false);
+        showErr(dAgreeErr, false);
         dUrl.focus({preventScroll:true});
       });
     }
@@ -2345,19 +2653,42 @@ section[id],[id="faq"]{scroll-margin-top:84px}
     var cSubmitText = cSubmit ? cSubmit.textContent : '무료 상담 신청';
     var cSending = false;
     var cText = '';
+    var cLastSig = '', cLastAt = 0, cCoolUntil = 0;
 
     cForm.addEventListener('submit', function(e){
       e.preventDefault();
       if (cSending) return;
+      if (Date.now() < cCoolUntil){
+        if (cTitle) cTitle.textContent = '잠시 후 다시 시도해 주세요';
+        cSummary.textContent = '이미 상담이 접수돼 잠시 뒤 다시 시도할 수 있습니다. 급하시면 카톡 상담을 이용해 주세요.';
+        cResult.classList.add('show');
+        cResult.classList.remove('is-ok');
+        cResult.classList.add('is-fail');
+        return;
+      }
       var brand = cBrand.value.trim();
       var contact = cContact.value.trim();
-      var agree = cAgree.checked;
+      var agree = !!(cAgree && cAgree.checked);
       var okBrand = brand.length > 0;
-      var okContact = contact.length > 1;
+      var okContact = isValidContact(contact, false);
       showErr(cBrandErr, !okBrand);
       showErr(cContactErr, !okContact);
       showErr(cAgreeErr, !agree);
-      if (!okBrand || !okContact || !agree) return;
+      if (!okBrand || !okContact || !agree){
+        if (!okBrand && cBrand) cBrand.focus({preventScroll:true});
+        else if (!okContact && cContact) cContact.focus({preventScroll:true});
+        else if (!agree && cAgree) cAgree.focus({preventScroll:true});
+        return;
+      }
+      var sig = brand + '|' + contact + '|' + msg.value.trim();
+      if (sig === cLastSig && Date.now() - cLastAt < 60000){
+        if (cTitle) cTitle.textContent = '이미 접수된 상담입니다';
+        cSummary.textContent = '같은 내용의 상담이 이미 접수됐습니다. 중복 접수는 잠시 후 다시 시도해 주세요.';
+        cResult.classList.add('show');
+        cResult.classList.remove('is-ok');
+        cResult.classList.add('is-fail');
+        return;
+      }
 
       var productLabel = PRODUCTS[state.product] ? PRODUCTS[state.product].label : '미선택';
       cText = ['[도어릿 상담 신청]', '· 업종/브랜드: ' + brand, '· 연락처: ' + contact,
@@ -2375,8 +2706,10 @@ section[id],[id="faq"]{scroll-margin-top:84px}
         '연락처': contact,
         '홈페이지': cSite.value.trim() || '없음',
         '관심 상품': productLabel,
-        '문의 내용': msg.value.trim() || '(작성 안 함)'
+        '문의 내용': msg.value.trim() || '(작성 안 함)',
+        '개인정보 수집·이용 동의': '동의'
       }).then(function(){
+        cLastSig = sig; cLastAt = Date.now(); cCoolUntil = Date.now() + 15000;
         if (cTitle) cTitle.textContent = '상담 신청이 접수됐습니다';
         cSummary.textContent = brand + ' · ' + contact + ' — 접수됐습니다. 대표가 확인 후 카톡이나 남겨 주신 연락처로 답변드립니다.';
         cResult.classList.add('show');
