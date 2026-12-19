@@ -183,6 +183,8 @@
     var prev = currentSlide;
     currentSlide = index;
     heroSlides.forEach(function (s, i) { s.classList.toggle("is-active", i === index); });
+    var heroRoot = $(".hero");
+    if (heroRoot) heroRoot.classList.toggle("is-slide-1", index === 1);
     pagerBtns.forEach(function (b, i) {
       var on = i === index;
       b.classList.toggle("is-active", on);
